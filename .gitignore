@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+preview-desktop.png
+preview-mobile.png
+merged-export-check.png
+.DS_Store
+Thumbs.db

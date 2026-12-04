@@ -1,0 +1,10 @@
+{
+  "checkpoints/e2e_ca_event_net.pt": "3bf7b11bbe61c75880bba261de54241f2de040da37bbe6bdd100fd676b06687f",
+  "checkpoints/person_edge_gat.pt": "35186d13e2da285825596f9d6bf1cd169ac55b9f3d3a959ac9cb8abbb898fa37",
+  "checkpoints/face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "checkpoints/plog_v4_critic.pt": "b1f50f3215cc07427eed55ff78eae28dcffabbd91222c4e8f5a15dc7df1ffacc",
+  "checkpoints/plog_style_layout_net.pt": "6482fff912739778ca673d678676ed2413b14e9a5764990b5e7e1eb347daa04f",
+  "backend/models/parametric_plog_engine.py": "6cf64e7992a82be70d84983d64e7cf909ddd380da970a8661c2c5d175f1e96d7",
+  "backend/models/plog_joint_bsp.py": "4e4f8c629ba93cccf00af77883ceb22f2251e2fc369abbacae96e1b889a43d54",
+  "backend/models/plog_compact_packing.py": "831c1243a80401ad5e55c6ed2578d63b02aeb5ad397db258c34bd8a1044d8eab"
+}

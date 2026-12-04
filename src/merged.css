@@ -1,0 +1,31 @@
+.merged-journal { padding: 10px 16px 110px; }
+.merged-toolbar { max-width: 680px; margin: 0 auto 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px; border-radius: 32px; }
+.merged-view-switch { display: flex; gap: 2px; background: #27231e07; border-radius: 24px; padding: 3px; }
+.merged-view-switch button { border-radius: 20px; padding: 7px 13px; font-size: 13px; color: #78716c; white-space: nowrap; }
+.merged-view-switch button[aria-pressed=true] { background: #fff; color: #292524; box-shadow: 0 1px 5px #00000012; }
+.merged-actions { display: flex; align-items: center; gap: 3px; }
+.merged-actions button { display: flex; align-items: center; gap: 5px; font-size: 13px; padding: 9px 10px; border-radius: 20px; }
+.merged-actions button:hover { background: #00000008; }
+.merged-actions button:disabled { opacity: .4; }
+.merged-intent { display: flex; max-width: 650px; margin: 0 auto 18px; align-items: center; padding: 5px 6px 5px 16px; border: 1px solid #0000000b; border-radius: 24px; background: #ffffff90; }
+.merged-intent input { min-width: 0; flex: 1; outline: none; background: transparent; font-size: 14px; }
+.merged-intent button { padding: 7px 14px; background: #333b32; color: white; border-radius: 20px; font-size: 13px; }
+.merged-intent button:disabled { opacity: .4; }
+.merged-pagination { display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 12px; font-size: 13px; color: #78716c; }
+.merged-pagination button { padding: 8px; border-radius: 50%; background: #ffffffa0; }
+.merged-pagination button:disabled { opacity: .35; }
+.merged-placeholder { min-height: 430px; max-width: 680px; margin: 24px auto; border: 1px dashed #beb7aa; border-radius: 18px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; padding: 30px; color: #646b5c; text-align: center; }
+.merged-placeholder h2 { font-size: 17px; font-weight: 550; }
+.merged-placeholder p { font-size: 14px; line-height: 1.8; max-width: 440px; }
+.merged-placeholder button,.merged-auto-theme { background: #fff; border-radius: 20px; padding: 10px 18px; font-size: 14px; }
+.merged-journal > div:has(> .merged-generated-board) { padding: 0 0 10px; min-height: 0; }
+.merged-engine-status { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin: 14px auto 0; color: #78716c; font-size: 12px; }
+.merged-auto-theme { margin-top: 20px; }
+@media(max-width: 500px) {
+  .merged-journal { padding-inline: 10px; }
+  .merged-toolbar { gap: 0; }
+  .merged-view-switch button { padding: 7px 10px; font-size: 12px; }
+  .merged-actions button { padding: 8px; gap: 4px; font-size: 12px; }
+  .merged-intent { padding-left: 12px; }
+  .merged-intent input { font-size: 16px; }
+}

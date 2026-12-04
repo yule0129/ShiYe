@@ -1,0 +1,32 @@
+拾页 ShiYe V6.1 · 本地运行
+
+1. 准备 Python 3.10+（推荐 3.11 或 3.12，当前锁定的模型依赖以 3.10–3.12 为准）。
+   Node.js 请使用 20+。Vite 支持 Node 18+，交付锁定的 Playwright 要求 Node 20+。
+   以下 Bash 命令适用于 macOS/Linux；Windows 可用 WSL，并需验证手机可访问宿主机的端口。
+
+2. 进入解压后的源码目录。初次安装依赖需联网，在终端逐条运行：
+   python3 -m venv .venv
+   .venv/bin/python -m pip install -r requirements.txt
+   npm ci
+   如系统未安装可用的 Chrome，运行 PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install chromium
+   chmod +x start.sh
+
+3. 局域网协作启动：
+   SHIYE_HOST=0.0.0.0 ./start.sh
+   首次启动会构建前端。出现「健康检查：ok」后，电脑访问 http://127.0.0.1:8000。
+   在电脑界面点「邀请好友」创建房间。手机与电脑连接同一可信 Wi-Fi，
+   用相机扫码，或在手机浏览器输入邀请卡给出的局域网链接，随后加入房间。
+   手机应使用局域网 IP 链接；系统防火墙需允许当前端口的局域网入站。
+   如端口被占用，使用 SHIYE_HOST=0.0.0.0 SHIYE_PORT=8001 ./start.sh。
+   只在电脑上使用时可直接运行 ./start.sh。按 Ctrl+C 停止服务。
+
+4. 在电脑可先点「用示例试试」验证生成。改动前端后先执行 npm run build。
+   手机普通局域网 HTTP 支持共创；断网关页后冷启动需先在 localhost 或
+   手机已信任的 HTTPS 下打开并完成模型、WASM 与字体缓存。
+
+5. 多机位评测原图与标注放在 dataset/real_cross_view_eval/，结构见资料包的采集说明。
+   冒烟命令为 .venv/bin/python backend/eval_cross_view_real.py --smoke-test。
+   标注完成后运行 .venv/bin/python backend/eval_cross_view_real.py。
+
+6. V6.1 默认本地看图与排版。打开「微调」可切换主体破框，查看「护栏详情」可核对标签与模型。
+   验收产物目录含总览、对比截图和可读的结果报告。

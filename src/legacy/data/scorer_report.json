@@ -1,0 +1,1166 @@
+{
+  "modelName": "CA-EventScorer (Cross-View Attention + Outfit Re-ID)",
+  "parameterCount": 625253,
+  "epochsRun": 80,
+  "trainingTimeSec": 58.67,
+  "curves": [
+    {
+      "epoch": 1,
+      "trainLoss": 0.8741,
+      "valLoss": 0.4123,
+      "valF1": 83.62,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 2,
+      "trainLoss": 0.1436,
+      "valLoss": 0.1024,
+      "valF1": 96.6,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 3,
+      "trainLoss": 0.0862,
+      "valLoss": 0.0661,
+      "valF1": 98.07,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 4,
+      "trainLoss": 0.0283,
+      "valLoss": 0.1896,
+      "valF1": 96.24,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 5,
+      "trainLoss": 0.0192,
+      "valLoss": 0.1639,
+      "valF1": 97.04,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 6,
+      "trainLoss": 0.0054,
+      "valLoss": 0.1686,
+      "valF1": 96.97,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 7,
+      "trainLoss": 0.0346,
+      "valLoss": 0.2228,
+      "valF1": 96.32,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 8,
+      "trainLoss": 0.0182,
+      "valLoss": 0.2706,
+      "valF1": 95.94,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 9,
+      "trainLoss": 0.0052,
+      "valLoss": 0.219,
+      "valF1": 96.97,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 10,
+      "trainLoss": 0.0124,
+      "valLoss": 0.1782,
+      "valF1": 97.4,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 11,
+      "trainLoss": 0.0002,
+      "valLoss": 0.1666,
+      "valF1": 98.08,
+      "valRelAcc": 99.24
+    },
+    {
+      "epoch": 12,
+      "trainLoss": 0.0001,
+      "valLoss": 0.16,
+      "valF1": 98.08,
+      "valRelAcc": 99.24
+    },
+    {
+      "epoch": 13,
+      "trainLoss": 0.0001,
+      "valLoss": 0.1437,
+      "valF1": 98.08,
+      "valRelAcc": 99.24
+    },
+    {
+      "epoch": 14,
+      "trainLoss": 0.0001,
+      "valLoss": 0.1365,
+      "valF1": 97.71,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 15,
+      "trainLoss": 0.0,
+      "valLoss": 0.135,
+      "valF1": 97.71,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 16,
+      "trainLoss": 0.0,
+      "valLoss": 0.1348,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 17,
+      "trainLoss": 0.0,
+      "valLoss": 0.1353,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 18,
+      "trainLoss": 0.0,
+      "valLoss": 0.1357,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 19,
+      "trainLoss": 0.0,
+      "valLoss": 0.1368,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 20,
+      "trainLoss": 0.0,
+      "valLoss": 0.1382,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 21,
+      "trainLoss": 0.0,
+      "valLoss": 0.1389,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 22,
+      "trainLoss": 0.0,
+      "valLoss": 0.14,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 23,
+      "trainLoss": 0.0,
+      "valLoss": 0.1412,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 24,
+      "trainLoss": 0.0,
+      "valLoss": 0.1423,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 25,
+      "trainLoss": 0.0,
+      "valLoss": 0.1434,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 26,
+      "trainLoss": 0.0,
+      "valLoss": 0.1445,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 27,
+      "trainLoss": 0.0,
+      "valLoss": 0.1456,
+      "valF1": 98.1,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 28,
+      "trainLoss": 0.0,
+      "valLoss": 0.1467,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 29,
+      "trainLoss": 0.0,
+      "valLoss": 0.1477,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 30,
+      "trainLoss": 0.0,
+      "valLoss": 0.1486,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 31,
+      "trainLoss": 0.0,
+      "valLoss": 0.1494,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 32,
+      "trainLoss": 0.0,
+      "valLoss": 0.1502,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 33,
+      "trainLoss": 0.0,
+      "valLoss": 0.1509,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 34,
+      "trainLoss": 0.0,
+      "valLoss": 0.1517,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 35,
+      "trainLoss": 0.0,
+      "valLoss": 0.1524,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 36,
+      "trainLoss": 0.0,
+      "valLoss": 0.1531,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 37,
+      "trainLoss": 0.0,
+      "valLoss": 0.1538,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 38,
+      "trainLoss": 0.0,
+      "valLoss": 0.1544,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 39,
+      "trainLoss": 0.0,
+      "valLoss": 0.1552,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 40,
+      "trainLoss": 0.0,
+      "valLoss": 0.1558,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 41,
+      "trainLoss": 0.0,
+      "valLoss": 0.1564,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 42,
+      "trainLoss": 0.0,
+      "valLoss": 0.1569,
+      "valF1": 97.73,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 43,
+      "trainLoss": 0.0,
+      "valLoss": 0.1575,
+      "valF1": 97.36,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 44,
+      "trainLoss": 0.0,
+      "valLoss": 0.158,
+      "valF1": 97.36,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 45,
+      "trainLoss": 0.0,
+      "valLoss": 0.1586,
+      "valF1": 97.36,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 46,
+      "trainLoss": 0.0,
+      "valLoss": 0.1591,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 47,
+      "trainLoss": 0.0,
+      "valLoss": 0.1595,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 48,
+      "trainLoss": 0.0,
+      "valLoss": 0.16,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 49,
+      "trainLoss": 0.0,
+      "valLoss": 0.1604,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 50,
+      "trainLoss": 0.0,
+      "valLoss": 0.1608,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 51,
+      "trainLoss": 0.0,
+      "valLoss": 0.1612,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 52,
+      "trainLoss": 0.0,
+      "valLoss": 0.1615,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 53,
+      "trainLoss": 0.0,
+      "valLoss": 0.1619,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 54,
+      "trainLoss": 0.0,
+      "valLoss": 0.1622,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 55,
+      "trainLoss": 0.0,
+      "valLoss": 0.1624,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 56,
+      "trainLoss": 0.0,
+      "valLoss": 0.1628,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 57,
+      "trainLoss": 0.0,
+      "valLoss": 0.163,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 58,
+      "trainLoss": 0.0,
+      "valLoss": 0.1633,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 59,
+      "trainLoss": 0.0,
+      "valLoss": 0.1636,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 60,
+      "trainLoss": 0.0,
+      "valLoss": 0.1638,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 61,
+      "trainLoss": 0.0,
+      "valLoss": 0.164,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 62,
+      "trainLoss": 0.0,
+      "valLoss": 0.1641,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 63,
+      "trainLoss": 0.0,
+      "valLoss": 0.1643,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 64,
+      "trainLoss": 0.0,
+      "valLoss": 0.1644,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 65,
+      "trainLoss": 0.0,
+      "valLoss": 0.1646,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 66,
+      "trainLoss": 0.0,
+      "valLoss": 0.1647,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 67,
+      "trainLoss": 0.0,
+      "valLoss": 0.1648,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 68,
+      "trainLoss": 0.0,
+      "valLoss": 0.1649,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 69,
+      "trainLoss": 0.0,
+      "valLoss": 0.1649,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 70,
+      "trainLoss": 0.0,
+      "valLoss": 0.165,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 71,
+      "trainLoss": 0.0,
+      "valLoss": 0.1651,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 72,
+      "trainLoss": 0.0,
+      "valLoss": 0.1651,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 73,
+      "trainLoss": 0.0,
+      "valLoss": 0.1651,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 74,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 75,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 76,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 77,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 78,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 79,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    },
+    {
+      "epoch": 80,
+      "trainLoss": 0.0,
+      "valLoss": 0.1652,
+      "valF1": 97.74,
+      "valRelAcc": 100.0
+    }
+  ],
+  "ablationTable": [
+    {
+      "method": "Baseline 1 (仅用全局 CLIP 余弦相似度)",
+      "sameEventF1": 46.2,
+      "hard180Recall": 0.0,
+      "relationAcc": 52.4,
+      "faceOcclusionRate": 38.5
+    },
+    {
+      "method": "Baseline 2 (CLIP + 时间戳硬阈值)",
+      "sameEventF1": 45.9,
+      "hard180Recall": 0.0,
+      "relationAcc": 63.8,
+      "faceOcclusionRate": 38.5
+    },
+    {
+      "method": "Ours w/o Cross-Attention (仅拼接特征 + MLP)",
+      "sameEventF1": 89.2,
+      "hard180Recall": 100.0,
+      "relationAcc": 100.0,
+      "faceOcclusionRate": 0.0
+    },
+    {
+      "method": "Ours Full (CA-EventScorer 跨视角注意力 + 衣着Re-ID融合)",
+      "sameEventF1": 97.7,
+      "hard180Recall": 100.0,
+      "relationAcc": 100.0,
+      "faceOcclusionRate": 0.0
+    }
+  ],
+  "attentionMatrix": [
+    [
+      0.1205,
+      0.1378,
+      0.1186,
+      0.1204,
+      0.1268,
+      0.1285,
+      0.1261,
+      0.1212
+    ],
+    [
+      0.1211,
+      0.1381,
+      0.1193,
+      0.121,
+      0.1255,
+      0.1268,
+      0.1274,
+      0.1207
+    ],
+    [
+      0.1209,
+      0.1382,
+      0.1185,
+      0.1217,
+      0.1276,
+      0.1284,
+      0.1235,
+      0.1211
+    ],
+    [
+      0.1214,
+      0.1389,
+      0.1219,
+      0.1238,
+      0.1243,
+      0.1271,
+      0.1246,
+      0.118
+    ],
+    [
+      0.1221,
+      0.137,
+      0.1166,
+      0.1178,
+      0.1309,
+      0.128,
+      0.1254,
+      0.1222
+    ],
+    [
+      0.1246,
+      0.1335,
+      0.119,
+      0.1195,
+      0.1285,
+      0.1295,
+      0.1251,
+      0.1202
+    ],
+    [
+      0.1232,
+      0.1377,
+      0.1183,
+      0.1193,
+      0.127,
+      0.1261,
+      0.1276,
+      0.121
+    ],
+    [
+      0.1234,
+      0.1372,
+      0.1188,
+      0.1211,
+      0.1273,
+      0.1272,
+      0.1247,
+      0.1203
+    ]
+  ],
+  "attentionTokenLabels": [
+    "天空/顶灯",
+    "共享锚点A(铜锅/橘猫)",
+    "背景建筑",
+    "成员衣着轮廓",
+    "桌面/地面纹理",
+    "共享锚点B(路牌/拿铁)",
+    "摄影举机姿态",
+    "光影氛围"
+  ],
+  "layoutEnergyCurve": [
+    {
+      "step": 0,
+      "x": 0.36,
+      "y": 0.24,
+      "energy": 6.9267
+    },
+    {
+      "step": 1,
+      "x": 0.0,
+      "y": 0.0,
+      "energy": 1.3396
+    },
+    {
+      "step": 2,
+      "x": 0.0,
+      "y": 0.052,
+      "energy": 1.2302
+    },
+    {
+      "step": 3,
+      "x": 0.0,
+      "y": 0.104,
+      "energy": 1.1306
+    },
+    {
+      "step": 4,
+      "x": 0.0,
+      "y": 0.156,
+      "energy": 1.0408
+    },
+    {
+      "step": 5,
+      "x": 0.0,
+      "y": 0.208,
+      "energy": 0.9607
+    },
+    {
+      "step": 6,
+      "x": 0.0,
+      "y": 0.26,
+      "energy": 0.8903
+    },
+    {
+      "step": 7,
+      "x": 0.0,
+      "y": 0.312,
+      "energy": 0.8296
+    },
+    {
+      "step": 8,
+      "x": 0.0,
+      "y": 0.364,
+      "energy": 0.7787
+    },
+    {
+      "step": 9,
+      "x": 0.0,
+      "y": 0.416,
+      "energy": 0.7375
+    },
+    {
+      "step": 10,
+      "x": 0.0,
+      "y": 0.468,
+      "energy": 0.7061
+    },
+    {
+      "step": 11,
+      "x": 0.0,
+      "y": 0.52,
+      "energy": 0.6844
+    },
+    {
+      "step": 12,
+      "x": 0.0,
+      "y": 0.572,
+      "energy": 0.6724
+    },
+    {
+      "step": 13,
+      "x": 0.0,
+      "y": 0.624,
+      "energy": 0.6701
+    },
+    {
+      "step": 14,
+      "x": 0.052,
+      "y": 0.364,
+      "energy": 0.6694
+    },
+    {
+      "step": 15,
+      "x": 0.052,
+      "y": 0.416,
+      "energy": 0.6282
+    },
+    {
+      "step": 16,
+      "x": 0.052,
+      "y": 0.468,
+      "energy": 0.5968
+    },
+    {
+      "step": 17,
+      "x": 0.052,
+      "y": 0.52,
+      "energy": 0.575
+    },
+    {
+      "step": 18,
+      "x": 0.052,
+      "y": 0.572,
+      "energy": 0.5631
+    },
+    {
+      "step": 19,
+      "x": 0.052,
+      "y": 0.624,
+      "energy": 0.5608
+    },
+    {
+      "step": 20,
+      "x": 0.104,
+      "y": 0.416,
+      "energy": 0.5417
+    },
+    {
+      "step": 21,
+      "x": 0.104,
+      "y": 0.468,
+      "energy": 0.4972
+    },
+    {
+      "step": 22,
+      "x": 0.104,
+      "y": 0.52,
+      "energy": 0.4754
+    },
+    {
+      "step": 23,
+      "x": 0.104,
+      "y": 0.572,
+      "energy": 0.4635
+    },
+    {
+      "step": 24,
+      "x": 0.104,
+      "y": 0.624,
+      "energy": 0.4612
+    },
+    {
+      "step": 25,
+      "x": 0.156,
+      "y": 0.468,
+      "energy": 0.4073
+    },
+    {
+      "step": 26,
+      "x": 0.156,
+      "y": 0.52,
+      "energy": 0.3856
+    },
+    {
+      "step": 27,
+      "x": 0.156,
+      "y": 0.572,
+      "energy": 0.3736
+    },
+    {
+      "step": 28,
+      "x": 0.156,
+      "y": 0.624,
+      "energy": 0.3714
+    },
+    {
+      "step": 29,
+      "x": 0.208,
+      "y": 0.468,
+      "energy": 0.3272
+    },
+    {
+      "step": 30,
+      "x": 0.208,
+      "y": 0.52,
+      "energy": 0.3055
+    },
+    {
+      "step": 31,
+      "x": 0.208,
+      "y": 0.572,
+      "energy": 0.2935
+    },
+    {
+      "step": 32,
+      "x": 0.208,
+      "y": 0.624,
+      "energy": 0.2912
+    },
+    {
+      "step": 33,
+      "x": 0.26,
+      "y": 0.468,
+      "energy": 0.2568
+    },
+    {
+      "step": 34,
+      "x": 0.26,
+      "y": 0.52,
+      "energy": 0.2351
+    },
+    {
+      "step": 35,
+      "x": 0.26,
+      "y": 0.572,
+      "energy": 0.2231
+    },
+    {
+      "step": 36,
+      "x": 0.26,
+      "y": 0.624,
+      "energy": 0.2209
+    },
+    {
+      "step": 37,
+      "x": 0.312,
+      "y": 0.468,
+      "energy": 0.1961
+    },
+    {
+      "step": 38,
+      "x": 0.312,
+      "y": 0.52,
+      "energy": 0.1744
+    },
+    {
+      "step": 39,
+      "x": 0.312,
+      "y": 0.572,
+      "energy": 0.1624
+    },
+    {
+      "step": 40,
+      "x": 0.312,
+      "y": 0.624,
+      "energy": 0.1602
+    },
+    {
+      "step": 41,
+      "x": 0.364,
+      "y": 0.468,
+      "energy": 0.1452
+    },
+    {
+      "step": 42,
+      "x": 0.364,
+      "y": 0.52,
+      "energy": 0.1235
+    },
+    {
+      "step": 43,
+      "x": 0.364,
+      "y": 0.572,
+      "energy": 0.1115
+    },
+    {
+      "step": 44,
+      "x": 0.364,
+      "y": 0.624,
+      "energy": 0.1093
+    },
+    {
+      "step": 45,
+      "x": 0.416,
+      "y": 0.468,
+      "energy": 0.104
+    },
+    {
+      "step": 46,
+      "x": 0.416,
+      "y": 0.52,
+      "energy": 0.0823
+    },
+    {
+      "step": 47,
+      "x": 0.416,
+      "y": 0.572,
+      "energy": 0.0703
+    },
+    {
+      "step": 48,
+      "x": 0.416,
+      "y": 0.624,
+      "energy": 0.0681
+    },
+    {
+      "step": 49,
+      "x": 0.468,
+      "y": 0.52,
+      "energy": 0.0509
+    },
+    {
+      "step": 50,
+      "x": 0.468,
+      "y": 0.572,
+      "energy": 0.0389
+    },
+    {
+      "step": 51,
+      "x": 0.468,
+      "y": 0.624,
+      "energy": 0.0366
+    },
+    {
+      "step": 52,
+      "x": 0.52,
+      "y": 0.52,
+      "energy": 0.0292
+    },
+    {
+      "step": 53,
+      "x": 0.52,
+      "y": 0.572,
+      "energy": 0.0172
+    },
+    {
+      "step": 54,
+      "x": 0.52,
+      "y": 0.624,
+      "energy": 0.0149
+    },
+    {
+      "step": 55,
+      "x": 0.572,
+      "y": 0.572,
+      "energy": 0.0052
+    },
+    {
+      "step": 56,
+      "x": 0.572,
+      "y": 0.624,
+      "energy": 0.003
+    },
+    {
+      "step": 57,
+      "x": 0.624,
+      "y": 0.624,
+      "energy": 0.0007
+    }
+  ],
+  "personAblationTable": [
+    {
+      "method": "Baseline 1 (仅单张正脸识别 InsightFace)",
+      "overallRecall": 21.8,
+      "occludedBackRecall": 0.0,
+      "passerbyFalsePositive": 0.0
+    },
+    {
+      "method": "Baseline 2 (正脸 + 衣着直接匹配)",
+      "overallRecall": 100.0,
+      "occludedBackRecall": 100.0,
+      "passerbyFalsePositive": 100.0
+    },
+    {
+      "method": "Ours w/o Exclusion (无同框互斥与掌镜者排除)",
+      "overallRecall": 100.0,
+      "occludedBackRecall": 100.0,
+      "passerbyFalsePositive": 0.0
+    },
+    {
+      "method": "Ours Full (正脸-衣着绑定 + 同框互斥 + 掌镜者排除 + k-Core)",
+      "overallRecall": 100.0,
+      "occludedBackRecall": 100.0,
+      "passerbyFalsePositive": 0.0
+    }
+  ],
+  "personPropagationTraces": [
+    {
+      "boxId": "box_18_0",
+      "photoId": "ph_18",
+      "uploader": "user_a",
+      "faceConf": 0.06,
+      "predicted": "user_b",
+      "clothingSim": 0.619,
+      "reason": "衣着匹配 + 掌镜者排除(非user_a) + 同框互斥"
+    },
+    {
+      "boxId": "box_18_1",
+      "photoId": "ph_18",
+      "uploader": "user_a",
+      "faceConf": 0.12,
+      "predicted": "user_c",
+      "clothingSim": 0.586,
+      "reason": "衣着匹配 + 掌镜者排除(非user_a) + 同框互斥"
+    },
+    {
+      "boxId": "box_19_0",
+      "photoId": "ph_19",
+      "uploader": "user_b",
+      "faceConf": 0.3,
+      "predicted": "user_a",
+      "clothingSim": 0.63,
+      "reason": "衣着匹配 + 掌镜者排除(非user_b) + 同框互斥"
+    },
+    {
+      "boxId": "box_19_1",
+      "photoId": "ph_19",
+      "uploader": "user_b",
+      "faceConf": 0.13,
+      "predicted": "user_c",
+      "clothingSim": 0.58,
+      "reason": "衣着匹配 + 掌镜者排除(非user_b) + 同框互斥"
+    },
+    {
+      "boxId": "box_21_0",
+      "photoId": "ph_21",
+      "uploader": "user_a",
+      "faceConf": 0.12,
+      "predicted": "user_b",
+      "clothingSim": 0.568,
+      "reason": "衣着匹配 + 掌镜者排除(非user_a) + 同框互斥"
+    },
+    {
+      "boxId": "box_21_1",
+      "photoId": "ph_21",
+      "uploader": "user_a",
+      "faceConf": 0.2,
+      "predicted": "user_c",
+      "clothingSim": 0.507,
+      "reason": "衣着匹配 + 掌镜者排除(非user_a) + 同框互斥"
+    }
+  ],
+  "objectAblationTable": [
+    {
+      "method": "Baseline 1 (仅物体外观余弦相似度 CLIP/DINO)",
+      "precision": 80.7,
+      "recall": 88.0,
+      "f1": 84.2
+    },
+    {
+      "method": "+ 工位桌面背景锚定 (CVPR'23 VOST)",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    },
+    {
+      "method": "+ 持物人手部/袖口绑定 (HOIST-Former)",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    },
+    {
+      "method": "Ours Full (+ 三阶段单调状态转移 VidOSC)",
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0
+    }
+  ],
+  "objectChainTraces": [
+    {
+      "pair": "m2 (画笔与空白素胚) → m4 (上色半成品)",
+      "stateTransition": "Initial → Transitioning",
+      "simObj": 0.24,
+      "simWorkspace": 0.89,
+      "simHandOwner": 0.91,
+      "totalScore": 0.92
+    },
+    {
+      "pair": "m4 (上色半成品) → m5 (完成品挂件)",
+      "stateTransition": "Transitioning → End",
+      "simObj": 0.21,
+      "simWorkspace": 0.76,
+      "simHandOwner": 0.88,
+      "totalScore": 0.87
+    }
+  ]
+}

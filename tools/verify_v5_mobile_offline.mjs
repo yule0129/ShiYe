@@ -1,0 +1,43 @@
+/** Actual Playwright runs; emulated viewports are not physical phone certification. */
+import {chromium} from 'playwright';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+const root=process.cwd(),base=process.env.SHIYE_TEST_URL??'http://127.0.0.1:8032',out=path.join(root,'results/v5_overnight'),screens=path.join(out,'screenshots');
+await fs.mkdir(screens,{recursive:true});const browser=await chromium.launch({headless:true,channel:'chrome'});const errors=[],evidence={hardware:'Playwright Chromium device emulation; physical iOS Safari/Android testing remains pending',views:[],offlineReports:[]};
+function track(page){page.setDefaultTimeout(120000);page.on('pageerror',e=>errors.push(e.message));}
+async function overflow(page,label){const m=await page.evaluate(()=>({scrollWidth:document.documentElement.scrollWidth,innerWidth}));assert(m.scrollWidth<=m.innerWidth,`${label}: horizontal overflow ${JSON.stringify(m)}`);evidence.views.push({label,...m});}
+async function ready(page){await page.waitForFunction(()=>{const im=document.querySelector('[data-v4-preview]');return im?.complete&&im.naturalWidth===1800});await page.waitForFunction(()=>!document.querySelector('[aria-label="V4 手账画布"] [aria-busy="true"]'));}
+async function sample(page){await page.getByRole('button',{name:'用示例试试',exact:true}).click();await page.getByRole('button',{name:'还原现场',exact:true}).click();await page.getByRole('button',{name:'编进手账',exact:true}).click();await ready(page);}
+try{
+ const desktop=await browser.newContext({viewport:{width:1440,height:900},deviceScaleFactor:1});const page=await desktop.newPage();track(page);await page.goto(base);await page.getByText('端边协同 · 5 模型就绪',{exact:true}).waitFor();await sample(page);await page.screenshot({path:path.join(screens,'desktop-journal.png'),fullPage:true});await overflow(page,'desktop');const onlineSource=await page.locator('[data-v4-preview]').getAttribute('src');await page.getByRole('button',{name:'离线单机',exact:true}).click();await page.locator('[data-offline-preview]').waitFor();await page.getByRole('button',{name:'恢复自动模式',exact:true}).click();await page.locator('[data-v4-preview]').waitFor();assert.equal(await page.locator('[data-v4-preview]').getAttribute('src'),onlineSource);evidence.workspacePreservedAcrossModes=true;
+ await page.getByRole('button',{name:'邀请好友',exact:true}).click();await page.locator('[data-room-qr] svg').waitFor();const joinUrl=await page.locator('.v5-join-url').innerText();const code=new URL(joinUrl).searchParams.get('room');assert(code?.length===6);evidence.roomCode=code;evidence.joinUrl=joinUrl;
+ await page.locator('[data-room-qr]').screenshot({path:path.join(screens,'room-qr.png')});const decoded=execFileSync(path.join(root,'.venv/bin/python'),['-c',"import cv2,sys;print(cv2.QRCodeDetector().detectAndDecode(cv2.imread(sys.argv[1]))[0])",path.join(screens,'room-qr.png')],{encoding:'utf8'}).trim();assert.equal(decoded,joinUrl);evidence.qrSvgRasterDecoded=decoded;await page.screenshot({path:path.join(screens,'desktop-invite.png'),fullPage:true});await overflow(page,'desktop-invite');
+ // Independent mobile client: uploads real local files to the shared room.
+ const iphone=await browser.newContext({viewport:{width:393,height:852},deviceScaleFactor:1,isMobile:true,hasTouch:true});const mobile=await iphone.newPage();track(mobile);await mobile.goto(base);await mobile.getByText('端边协同 · 5 模型就绪',{exact:true}).waitFor();await sample(mobile);await mobile.getByRole('button',{name:'放大查看',exact:true}).click();await mobile.getByRole('dialog',{name:'手账大图'}).waitFor();await mobile.getByRole('dialog',{name:'手账大图'}).getByRole('button',{name:'关闭',exact:true}).click();await overflow(mobile,'iphone-journal');await mobile.screenshot({path:path.join(screens,'iphone-journal.png'),fullPage:true});for(const width of [375,430]){await mobile.setViewportSize({width,height:852});await overflow(mobile,'mobile-'+width);await mobile.screenshot({path:path.join(screens,'mobile-'+width+'.png'),fullPage:true});}await mobile.setViewportSize({width:393,height:852});
+ await mobile.goto(base+'/?room='+code);await mobile.getByRole('textbox',{name:'你的昵称'}).fill('语乐');
+ await mobile.locator('[data-room-files]').setInputFiles(['market_stall.jpg','half_finished.jpg','friends_group.jpg'].map(n=>path.join(root,'public/photos',n)));
+ await mobile.waitForFunction(()=>document.querySelectorAll('.v5-room-photos img').length===3);await mobile.getByRole('button',{name:'合编多人手账',exact:true}).click();
+ await mobile.waitForFunction(()=>{const im=document.querySelector('[data-room-result]');return im?.complete&&im.naturalWidth===1800});await overflow(mobile,'iphone-room');await mobile.screenshot({path:path.join(screens,'iphone-room.png'),fullPage:true});await mobile.getByRole('button',{name:'离线单机',exact:true}).click();await mobile.locator('[data-offline-preview]').waitFor();await mobile.getByRole('button',{name:'恢复自动模式',exact:true}).click();await mobile.locator('[data-room-result]').waitFor();assert.equal(await mobile.getByRole('textbox',{name:'你的昵称'}).inputValue(),'语乐');evidence.roomWorkspacePreservedAcrossModes=true;
+ // Server-generated QR must decode from the actual SVG raster.
+ const android=await browser.newContext({viewport:{width:412,height:915},deviceScaleFactor:1,isMobile:true,hasTouch:true,acceptDownloads:true});const offline=await android.newPage();track(offline);await offline.goto(base);
+ await offline.evaluate(async()=>{await navigator.serviceWorker.ready;if(!navigator.serviceWorker.controller)await new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));});
+ await android.setOffline(true);await offline.reload({waitUntil:'domcontentloaded'});await offline.getByText('本地离线模式',{exact:true}).waitFor();assert.equal(await offline.evaluate(()=>navigator.onLine),false);
+ await offline.locator('[data-offline-files]').setInputFiles(['market_stall.jpg','half_finished.jpg','friends_group.jpg'].map(n=>path.join(root,'public/photos',n)));
+ await offline.locator('[data-offline-preview]').waitFor();
+ async function readReport(theme,carrier){await offline.waitForFunction(([t,c])=>{const im=document.querySelector('[data-offline-preview]');if(!im)return false;const r=JSON.parse(im.getAttribute('data-offline-report'));return r.theme===t&&r.carrierMode===c&&im.complete&&im.naturalWidth===1800;},[theme,carrier]);const r=JSON.parse(await offline.locator('[data-offline-preview]').getAttribute('data-offline-report'));assert.equal(r.journalPhotoOverlapCount,0);assert.equal(r.faceOcclusionRate,0);assert(r.minLowerDecileContrast>=4.5);assert.equal(r.modelForwardRan,false);evidence.offlineReports.push(r);}
+ const themes={warm_paper:'暖纸拼贴',dark_chalkboard:'墨绿黑板',bw_editorial:'黑白杂志',blur_cinema:'模糊电影',sunny_calendar:'晴日日历',sky_bleed:'天空留白'};
+ for(const [theme,label] of Object.entries(themes)){
+  await offline.getByRole('group',{name:'离线手账风格'}).getByRole('button',{name:label,exact:true}).click();await readReport(theme,'bare');
+  await offline.screenshot({path:path.join(screens,'android-offline-'+theme+'.png'),fullPage:true});
+ }
+ for(const [mode,label] of Object.entries({sticky_note:'便签',receipt:'票根',bare:'纯手写'})){
+  await offline.getByRole('group',{name:'离线文字载体'}).getByRole('button',{name:label,exact:true}).click();await readReport('sky_bleed',mode);
+ }
+ await offline.getByRole('button',{name:'放大离线手账',exact:true}).click();await offline.getByRole('dialog',{name:'离线手账大图'}).waitFor();await offline.getByRole('dialog',{name:'离线手账大图'}).getByRole('button',{name:'关闭',exact:true}).click();
+ const downloadEvent=offline.waitForEvent('download');await offline.getByRole('button',{name:'保存高清 PNG',exact:true}).click();const download=await downloadEvent;await download.saveAs(path.join(out,'offline_export.png'));const bytes=await fs.readFile(path.join(out,'offline_export.png'));assert(bytes.length>50000);assert.equal(bytes.readUInt32BE(16),1800);assert.equal(bytes.readUInt32BE(20),2400);
+ await overflow(offline,'android-real-offline');await offline.screenshot({path:path.join(screens,'android-offline-export.png'),fullPage:true});
+ evidence.offline={navigatorOnline:await offline.evaluate(()=>navigator.onLine),coldReloadFromServiceWorker:true,exportBytes:bytes.length,exportDimensions:[1800,2400]};
+ evidence.pageErrors=errors;assert.deepEqual(errors,[]);await fs.writeFile(path.join(out,'m4_mobile_offline_test.json'),JSON.stringify(evidence,null,2));console.log(JSON.stringify({views:evidence.views.length,offlineCases:evidence.offlineReports.length,pageErrors:errors,exportBytes:bytes.length}));
+}finally{await browser.close();}

@@ -1,0 +1,3146 @@
+{
+  "event": {
+    "modelName": "E2ECAEventNet",
+    "device": "mps",
+    "epochsRun": 12,
+    "selectedEpoch": 11,
+    "trainEvents": 74,
+    "validationEvents": [
+      "wiki_5k_antique_shop",
+      "wiki_5k_ceramic_kiln",
+      "wiki_5k_ferry_harbor",
+      "wiki_5k_picnic_blanket",
+      "wiki_picnic_park",
+      "wiki_sup_gallery",
+      "xhs_note_02",
+      "xhs_note_13",
+      "xhs_note_22"
+    ],
+    "holdoutEvents": [
+      "val_5k_campfire_night",
+      "val_autumn_park",
+      "val_botanical_garden",
+      "val_brunch_cafe",
+      "val_flea_market",
+      "val_graduation_ceremony",
+      "val_live_acoustic",
+      "val_sushi_bar",
+      "wiki_sup_beach",
+      "wiki_sup_boardgame",
+      "wiki_sup_library"
+    ],
+    "trainingTimeSec": 73.14251433301251,
+    "baselineHoldout": {
+      "relAcc": 85.6095325389551,
+      "relMacroRecall": 71.66818294878121,
+      "relationClasses": [
+        "Redundant",
+        "PopOut",
+        "BTS",
+        "Reverse180"
+      ],
+      "perClassRecall": [
+        30.76923076923077,
+        92.23021582733813,
+        76.17328519855594,
+        87.5
+      ],
+      "pairCount": 1636,
+      "positiveCount": 1091,
+      "confMat": [
+        [
+          12,
+          0,
+          25,
+          2
+        ],
+        [
+          0,
+          641,
+          22,
+          32
+        ],
+        [
+          0,
+          42,
+          211,
+          24
+        ],
+        [
+          0,
+          9,
+          1,
+          70
+        ]
+      ],
+      "rocAuc": 0.7730303820247395,
+      "prAuc": 0.8558977793687756
+    },
+    "baselineValidation": {
+      "relAcc": 89.23679060665361,
+      "relMacroRecall": 67.56327235817452,
+      "relationClasses": [
+        "Redundant",
+        "PopOut",
+        "BTS",
+        "Reverse180"
+      ],
+      "perClassRecall": [
+        0.0,
+        93.9209726443769,
+        78.83211678832117,
+        97.5
+      ],
+      "pairCount": 766,
+      "positiveCount": 511,
+      "confMat": [
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          309,
+          5,
+          15
+        ],
+        [
+          1,
+          16,
+          108,
+          12
+        ],
+        [
+          0,
+          1,
+          0,
+          39
+        ]
+      ],
+      "rocAuc": 0.8141360653850581,
+      "prAuc": 0.8797180177465735
+    },
+    "evaluationMode": "eval; Dropout disabled",
+    "rawHoldout": {
+      "mAP": 76.31600536419778,
+      "recall1": 95.63636363636364,
+      "recall5": 99.63636363636364,
+      "hard180Recall1": 94.11764705882352,
+      "NMI": 81.69043161535907,
+      "ARI": 61.54785688290269,
+      "imageCount": 275,
+      "relAcc": 86.52612282309808,
+      "relMacroRecall": 81.96086826734114,
+      "relationClasses": [
+        "Redundant",
+        "PopOut",
+        "BTS",
+        "Reverse180"
+      ],
+      "perClassRecall": [
+        58.97435897435898,
+        85.75539568345324,
+        90.61371841155234,
+        92.5
+      ],
+      "pairCount": 1636,
+      "positiveCount": 1091,
+      "confMat": [
+        [
+          23,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          596,
+          62,
+          37
+        ],
+        [
+          10,
+          7,
+          251,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          74
+        ]
+      ],
+      "rocAuc": 0.7730303820247395,
+      "prAuc": 0.8558977793687756
+    },
+    "diffusedHoldout": {
+      "mAP": 77.29623946858098,
+      "recall1": 96.36363636363636,
+      "recall5": 99.63636363636364,
+      "hard180Recall1": 94.11764705882352,
+      "NMI": 83.24199130016612,
+      "ARI": 64.28725579998195,
+      "imageCount": 275,
+      "relAcc": 86.52612282309808,
+      "relMacroRecall": 81.96086826734114,
+      "relationClasses": [
+        "Redundant",
+        "PopOut",
+        "BTS",
+        "Reverse180"
+      ],
+      "perClassRecall": [
+        58.97435897435898,
+        85.75539568345324,
+        90.61371841155234,
+        92.5
+      ],
+      "pairCount": 1636,
+      "positiveCount": 1091,
+      "confMat": [
+        [
+          23,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          596,
+          62,
+          37
+        ],
+        [
+          10,
+          7,
+          251,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          74
+        ]
+      ],
+      "rocAuc": 0.7730303820247395,
+      "prAuc": 0.8558977793687756
+    },
+    "e2eHoldout": {
+      "mAP": 77.29623946858098,
+      "recall1": 96.36363636363636,
+      "recall5": 99.63636363636364,
+      "hard180Recall1": 94.11764705882352,
+      "NMI": 83.24199130016612,
+      "ARI": 64.28725579998195,
+      "imageCount": 275,
+      "relAcc": 86.52612282309808,
+      "relMacroRecall": 81.96086826734114,
+      "relationClasses": [
+        "Redundant",
+        "PopOut",
+        "BTS",
+        "Reverse180"
+      ],
+      "perClassRecall": [
+        58.97435897435898,
+        85.75539568345324,
+        90.61371841155234,
+        92.5
+      ],
+      "pairCount": 1636,
+      "positiveCount": 1091,
+      "confMat": [
+        [
+          23,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          596,
+          62,
+          37
+        ],
+        [
+          10,
+          7,
+          251,
+          9
+        ],
+        [
+          0,
+          2,
+          4,
+          74
+        ]
+      ],
+      "rocAuc": 0.7730303820247395,
+      "prAuc": 0.8558977793687756
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "trainLoss": 0.6142627000808716,
+        "valRelAcc": 84.14872798434442,
+        "valRelMacroRecall": 67.18499711578994
+      },
+      {
+        "epoch": 2,
+        "trainLoss": 0.5982699394226074,
+        "valRelAcc": 85.71428571428571,
+        "valRelMacroRecall": 68.23541809952744
+      },
+      {
+        "epoch": 3,
+        "trainLoss": 0.5572510957717896,
+        "valRelAcc": 85.51859099804305,
+        "valRelMacroRecall": 68.79839371685932
+      },
+      {
+        "epoch": 4,
+        "trainLoss": 0.5840059518814087,
+        "valRelAcc": 77.10371819960861,
+        "valRelMacroRecall": 74.93642258114615
+      },
+      {
+        "epoch": 5,
+        "trainLoss": 0.5233529806137085,
+        "valRelAcc": 88.06262230919765,
+        "valRelMacroRecall": 72.22780267565949
+      },
+      {
+        "epoch": 6,
+        "trainLoss": 0.4964028298854828,
+        "valRelAcc": 88.25831702544032,
+        "valRelMacroRecall": 66.43787577929137
+      },
+      {
+        "epoch": 7,
+        "trainLoss": 0.6557912826538086,
+        "valRelAcc": 87.47553816046967,
+        "valRelMacroRecall": 68.59982694739645
+      },
+      {
+        "epoch": 8,
+        "trainLoss": 0.4856230318546295,
+        "valRelAcc": 79.6477495107632,
+        "valRelMacroRecall": 75.83431322521244
+      },
+      {
+        "epoch": 9,
+        "trainLoss": 0.4909524619579315,
+        "valRelAcc": 87.47553816046967,
+        "valRelMacroRecall": 78.23486344374682
+      },
+      {
+        "epoch": 10,
+        "trainLoss": 0.49967390298843384,
+        "valRelAcc": 85.51859099804305,
+        "valRelMacroRecall": 73.18993632551638
+      },
+      {
+        "epoch": 11,
+        "trainLoss": 0.4900376498699188,
+        "valRelAcc": 88.84540117416829,
+        "valRelMacroRecall": 74.03921139041111
+      },
+      {
+        "epoch": 12,
+        "trainLoss": 0.4159989058971405,
+        "valRelAcc": 88.25831702544032,
+        "valRelMacroRecall": 73.06579049541854
+      }
+    ],
+    "labelProvenance": "Manifest viewpoint labels are image-statistics proxies. Pair relation is not human-verified.",
+    "augmentation": "Center crop, mirror and local pixel occlusion on training only. Originals remain the source of labels.",
+    "holdoutProtocol": "Event-disjoint from this fit and prior training manifest, with pixel/near-duplicate filtering. Used in prior model evaluation.",
+    "architecture": "Specialized finetuned relationship attention; original event-affinity attention retained.",
+    "parameterCount": 6815708,
+    "checkpointVerification": {
+      "checkpointSha256": "3bf7b11bbe61c75880bba261de54241f2de040da37bbe6bdd100fd676b06687f",
+      "rawHoldout": {
+        "mAP": 76.31600536419778,
+        "recall1": 95.63636363636364,
+        "recall5": 99.63636363636364,
+        "hard180Recall1": 94.11764705882352,
+        "NMI": 81.69043161535907,
+        "ARI": 61.54785688290269,
+        "imageCount": 275,
+        "relAcc": 86.52612282309808,
+        "relMacroRecall": 81.96086826734114,
+        "relationClasses": [
+          "Redundant",
+          "PopOut",
+          "BTS",
+          "Reverse180"
+        ],
+        "perClassRecall": [
+          58.97435897435898,
+          85.75539568345324,
+          90.61371841155234,
+          92.5
+        ],
+        "pairCount": 1636,
+        "positiveCount": 1091,
+        "confMat": [
+          [
+            23,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            596,
+            62,
+            37
+          ],
+          [
+            10,
+            7,
+            251,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            74
+          ]
+        ],
+        "rocAuc": 0.7730303820247395,
+        "prAuc": 0.8558977793687756
+      },
+      "diffusedHoldout": {
+        "mAP": 77.29623946858098,
+        "recall1": 96.36363636363636,
+        "recall5": 99.63636363636364,
+        "hard180Recall1": 94.11764705882352,
+        "NMI": 83.24199130016612,
+        "ARI": 64.28725579998195,
+        "imageCount": 275,
+        "relAcc": 86.52612282309808,
+        "relMacroRecall": 81.96086826734114,
+        "relationClasses": [
+          "Redundant",
+          "PopOut",
+          "BTS",
+          "Reverse180"
+        ],
+        "perClassRecall": [
+          58.97435897435898,
+          85.75539568345324,
+          90.61371841155234,
+          92.5
+        ],
+        "pairCount": 1636,
+        "positiveCount": 1091,
+        "confMat": [
+          [
+            23,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            596,
+            62,
+            37
+          ],
+          [
+            10,
+            7,
+            251,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            74
+          ]
+        ],
+        "rocAuc": 0.7730303820247395,
+        "prAuc": 0.8558977793687756
+      },
+      "curatedPairsValidation": {
+        "status": "no_verified_pairs",
+        "pairCount": 0,
+        "note": "No human-verified curated validation pairs are available."
+      }
+    },
+    "curatedPairsValidation": {
+      "status": "no_verified_pairs",
+      "pairCount": 0,
+      "note": "No human-verified curated validation pairs are available."
+    }
+  },
+  "person": {
+    "parameters": 58410,
+    "weightBytes": 241096,
+    "trainSourcePhotos": 190,
+    "testSourcePhotos": 16,
+    "loss": [
+      0.9945605993270874,
+      0.753432035446167,
+      0.4517863690853119,
+      0.3281416893005371,
+      0.2198813557624817,
+      0.20144137740135193,
+      0.14902743697166443,
+      0.10183225572109222,
+      0.0691690593957901,
+      0.06586320698261261,
+      0.06110798567533493,
+      0.04552334547042847,
+      0.045136600732803345,
+      0.03562357276678085,
+      0.027711503207683563,
+      0.02137642726302147,
+      0.016815345734357834,
+      0.01091840211302042,
+      0.006801942829042673,
+      0.005474088713526726,
+      0.0035050418227910995,
+      0.002259822329506278,
+      0.0014744345098733902,
+      0.0012032313970848918,
+      0.0010612602345645428,
+      0.000805993564426899,
+      0.0009037026902660728,
+      0.0006658482598140836,
+      0.0005331824067980051,
+      0.0005483574932441115,
+      0.0004897519247606397,
+      0.00038826261879876256,
+      0.0003906766651198268,
+      0.00042584678158164024,
+      0.0003982020716648549
+    ],
+    "trainEvents": [
+      "wiki_5k_boba_tea",
+      "wiki_5k_carnival_parade",
+      "wiki_5k_fireworks_night",
+      "wiki_5k_food_truck",
+      "wiki_5k_graduation_prom",
+      "wiki_5k_marathon_run",
+      "wiki_5k_photography_walk",
+      "wiki_5k_potluck_lunch",
+      "wiki_5k_roller_skating",
+      "wiki_5k_sculpture_class",
+      "wiki_5k_sewing_studio",
+      "wiki_5k_vinyl_records",
+      "wiki_5k_wedding_party",
+      "wiki_birthday_party",
+      "wiki_campus_festival",
+      "wiki_farmers_market",
+      "wiki_people_art_class",
+      "wiki_people_band_rehearsal",
+      "wiki_people_cafe_chat",
+      "wiki_people_campus_students",
+      "wiki_people_festival_friends",
+      "wiki_people_friends_dinner",
+      "wiki_people_graduation_group",
+      "wiki_people_hiking_group",
+      "wiki_people_market_visitors",
+      "wiki_people_party_group",
+      "wiki_people_picnic_group",
+      "wiki_people_workshop_team",
+      "wiki_picnic_park",
+      "wiki_sup_bakery",
+      "wiki_sup_bookstore",
+      "wiki_sup_camping",
+      "wiki_sup_dinner",
+      "wiki_sup_festival",
+      "wiki_sup_gallery",
+      "wiki_sup_garden",
+      "wiki_sup_hiking",
+      "wiki_sup_lantern",
+      "wiki_sup_market",
+      "wiki_sup_tea",
+      "xhs_note_02",
+      "xhs_note_03",
+      "xhs_note_05",
+      "xhs_note_12",
+      "xhs_note_14",
+      "xhs_note_22"
+    ],
+    "testEvents": [
+      "val_flea_market",
+      "val_graduation_ceremony",
+      "val_potluck_feast",
+      "val_sushi_bar",
+      "xhs_note_25",
+      "xhs_note_27"
+    ],
+    "ablation": [
+      {
+        "method": "仅人脸，去掉图传播",
+        "pairCount": 384,
+        "precision": 59.183673469387756,
+        "recall": 90.625,
+        "f1": 71.60493827160494
+      },
+      {
+        "method": "脸与衣着，去掉图传播",
+        "pairCount": 384,
+        "precision": 84.40366972477065,
+        "recall": 95.83333333333334,
+        "f1": 89.75609756097562
+      },
+      {
+        "method": "PersonEdgeGAT",
+        "pairCount": 384,
+        "precision": 95.65217391304348,
+        "recall": 91.66666666666666,
+        "f1": 93.61702127659575
+      }
+    ],
+    "latencySamplePhotos": [
+      "dataset/multiview_social_benchmark/events/val/val_flea_market/val_flea_market_000.jpg",
+      "dataset/multiview_social_benchmark/events/val/val_graduation_ceremony/val_graduation_ceremony_027.jpg",
+      "dataset/multiview_social_benchmark/events/val/val_graduation_ceremony/val_graduation_ceremony_014.jpg"
+    ],
+    "labelProvenance": "Real YuNet/Haar head and torso crops. Positive pairs are held-out source-region repetitions after image occlusion and crop jitter. Negatives are real co-occurring people and visually similar clothing from other events. This measures occlusion robustness on proxy pairs."
+  },
+  "plog": {
+    "model": "ScrapbookAestheticLayoutNet v3",
+    "featureVersion": 7,
+    "visualSize": [
+      128,
+      256
+    ],
+    "parameterCount": 2021342,
+    "architecture": {
+      "encoder": "ImageNet-pretrained MobileNetV3-Small",
+      "fpnLevels": [
+        4,
+        8,
+        12
+      ],
+      "decoderLayers": 4,
+      "parentSlots": 16,
+      "decorationChildren": "retained in full layer JSON",
+      "criticRefinement": "160->48->1 zero-initialized residual; image only, no safety flags or design labels at inference"
+    },
+    "pretrainedWeights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+    "device": "mps",
+    "epochsRun": 30,
+    "selectedEpoch": 0,
+    "warmupEpochs": 8,
+    "trainingSeconds": 379.55249920801725,
+    "candidateCount": 6032,
+    "splitCandidateCounts": {
+      "train": 4640,
+      "validation": 696,
+      "test": 696
+    },
+    "splitEvents": {
+      "train": [
+        "wiki_5k_antique_shop",
+        "wiki_5k_bicycle_park",
+        "wiki_5k_boba_tea",
+        "wiki_5k_bowling_alley",
+        "wiki_5k_brunch_waffles",
+        "wiki_5k_calligraphy",
+        "wiki_5k_carnival_parade",
+        "wiki_5k_ceramic_kiln",
+        "wiki_5k_christmas_market",
+        "wiki_5k_cinema_theater",
+        "wiki_5k_ferry_harbor",
+        "wiki_5k_fireworks_night",
+        "wiki_5k_flower_shop",
+        "wiki_5k_food_truck",
+        "wiki_5k_graduation_prom",
+        "wiki_5k_ice_cream",
+        "wiki_5k_knitting_club",
+        "wiki_5k_lantern_walk",
+        "wiki_5k_marathon_run",
+        "wiki_5k_matcha_dessert",
+        "wiki_5k_origami_craft",
+        "wiki_5k_photography_walk",
+        "wiki_5k_picnic_blanket",
+        "wiki_5k_potluck_lunch",
+        "wiki_5k_ramen_shop",
+        "wiki_5k_roller_skating",
+        "wiki_5k_sculpture_class",
+        "wiki_5k_sewing_studio",
+        "wiki_5k_skatepark",
+        "wiki_5k_street_cafe",
+        "wiki_5k_temple_fair",
+        "wiki_5k_vinyl_records",
+        "wiki_5k_wedding_party",
+        "wiki_5k_woodworking",
+        "wiki_birthday_party",
+        "wiki_campus_festival",
+        "wiki_farmers_market",
+        "wiki_people_art_class",
+        "wiki_people_band_rehearsal",
+        "wiki_people_cafe_chat",
+        "wiki_people_campus_students",
+        "wiki_people_festival_friends",
+        "wiki_people_friends_dinner",
+        "wiki_people_graduation_group",
+        "wiki_people_hiking_group",
+        "wiki_people_market_visitors",
+        "wiki_people_picnic_group",
+        "wiki_people_workshop_team",
+        "wiki_picnic_park",
+        "wiki_pottery_workshop",
+        "wiki_sup_bakery",
+        "wiki_sup_bbq",
+        "wiki_sup_beach",
+        "wiki_sup_birthday",
+        "wiki_sup_boardgame",
+        "wiki_sup_bookstore",
+        "wiki_sup_camping",
+        "wiki_sup_coffee",
+        "wiki_sup_cooking",
+        "wiki_sup_dinner",
+        "wiki_sup_festival",
+        "wiki_sup_gallery",
+        "wiki_sup_garden",
+        "wiki_sup_hiking",
+        "wiki_sup_lantern",
+        "wiki_sup_library",
+        "wiki_sup_market",
+        "wiki_sup_painting",
+        "wiki_sup_picnic",
+        "wiki_sup_pottery",
+        "wiki_sup_streetfood",
+        "wiki_sup_tea",
+        "xhs_note_00",
+        "xhs_note_01",
+        "xhs_note_02",
+        "xhs_note_03",
+        "xhs_note_04",
+        "xhs_note_05",
+        "xhs_note_06",
+        "xhs_note_07",
+        "xhs_note_08",
+        "xhs_note_10",
+        "xhs_note_12",
+        "xhs_note_13",
+        "xhs_note_14",
+        "xhs_note_15",
+        "xhs_note_16",
+        "xhs_note_17",
+        "xhs_note_18",
+        "xhs_note_19",
+        "xhs_note_20",
+        "xhs_note_22"
+      ],
+      "validation": [
+        "val_5k_bakery_pastry",
+        "val_5k_pottery_wheel",
+        "val_autumn_park",
+        "val_botanical_garden",
+        "val_flea_market",
+        "val_live_acoustic",
+        "val_sushi_bar",
+        "xhs_note_27"
+      ],
+      "test": [
+        "val_5k_campfire_night",
+        "val_brunch_cafe",
+        "val_graduation_ceremony",
+        "val_potluck_feast",
+        "xhs_note_23",
+        "xhs_note_24",
+        "xhs_note_25",
+        "xhs_note_26"
+      ]
+    },
+    "holdoutRenderEvents": [
+      "val_5k_art_gallery",
+      "val_5k_night_market",
+      "val_5k_jazz_stage",
+      "val_5k_bookstore_cafe"
+    ],
+    "referenceCount": 529,
+    "referenceSplitsUsed": [
+      "train"
+    ],
+    "cleanCorpusSplitCounts": {
+      "test": 67,
+      "train": 529,
+      "val": 57
+    },
+    "preferenceSupervision": {
+      "generated": "Same-source measured score gaps; all-element labels from rendered layers.",
+      "references": "Training authors only. Log(1+source-reported likes) weighted original-vs-degraded/grid preferences; constructed labels, not human preference annotations.",
+      "missingLikes": "Canva uses neutral weight 1; no fabricated engagement.",
+      "scoreGapRegression": "相对排序分差回归。"
+    },
+    "critic_head": {
+      "pearson": 0.7537018425338947,
+      "spearman": 0.6758498558112943,
+      "sampleCount": 696,
+      "safeCandidates": {
+        "pearson": 0.5489391569659601,
+        "spearman": 0.5682198686570167,
+        "sampleCount": 360
+      },
+      "withinSource": {
+        "pearson": 0.7646864452381368,
+        "spearman": 0.6782895702741587,
+        "sampleCount": 696
+      },
+      "pairAccuracy": 0.8020063357972544,
+      "pairCount": 1894,
+      "rankingLoss": 0.48928117752075195
+    },
+    "test": {
+      "critic_head": {
+        "pearson": 0.7537018425338947,
+        "spearman": 0.6758498558112943,
+        "sampleCount": 696,
+        "safeCandidates": {
+          "pearson": 0.5489391569659601,
+          "spearman": 0.5682198686570167,
+          "sampleCount": 360
+        },
+        "withinSource": {
+          "pearson": 0.7646864452381368,
+          "spearman": 0.6782895702741587,
+          "sampleCount": 696
+        },
+        "pairAccuracy": 0.8020063357972544,
+        "pairCount": 1894,
+        "rankingLoss": 0.48928117752075195
+      },
+      "elementGeometryMAE": 0.1437987183518895,
+      "elementAttributeAccuracy": 0.8907326124968775,
+      "elementTypeAccuracy": 0.7680119872093201,
+      "styleAccuracy": 0.9899425287356322,
+      "dimensionMAE": [
+        3.086010578733833,
+        1.5375011933905633,
+        3.124950601926371,
+        1.7649611448588114
+      ]
+    },
+    "calibration": {
+      "scale": 99.81888632709949,
+      "offset": 0.28247514145719776,
+      "fitSplit": "calibration events only"
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5272932693362236,
+        "fineLoss": 0.4977611728012562,
+        "preferenceLoss": 1.234242632985115,
+        "validation": {
+          "pearson": 0.7020214107046173,
+          "spearman": 0.6112551516254232,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3593291837545786,
+            "spearman": 0.3462460595980904,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7053733642904968,
+            "spearman": 0.6400957757816732,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4996873140335083
+        }
+      },
+      {
+        "epoch": 2,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5264081291854381,
+        "fineLoss": 0.4993852525949478,
+        "preferenceLoss": 1.2104355797171593,
+        "validation": {
+          "pearson": 0.7079415086851852,
+          "spearman": 0.5896154961621882,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.226807786083927,
+            "spearman": 0.30314412762655507,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7121602292834045,
+            "spearman": 0.6193204728341603,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7856598016781083,
+          "pairCount": 1311,
+          "rankingLoss": 0.4884757697582245
+        }
+      },
+      {
+        "epoch": 3,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5163912408053875,
+        "fineLoss": 0.5378611199557781,
+        "preferenceLoss": 1.2532386943697928,
+        "validation": {
+          "pearson": 0.6967832977256146,
+          "spearman": 0.6064130419762036,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2982321409123314,
+            "spearman": 0.3299506498149301,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6997066867806261,
+            "spearman": 0.6322798376380898,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7955758962623951,
+          "pairCount": 1311,
+          "rankingLoss": 0.5067009329795837
+        }
+      },
+      {
+        "epoch": 4,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.4883368894457817,
+        "fineLoss": 0.47033837288618086,
+        "preferenceLoss": 1.2371375039219856,
+        "validation": {
+          "pearson": 0.7118645819983809,
+          "spearman": 0.6263767712982466,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3901998450951296,
+            "spearman": 0.38414319086179727,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7153176767999692,
+            "spearman": 0.6472266492649704,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7971014492753623,
+          "pairCount": 1311,
+          "rankingLoss": 0.49251535534858704
+        }
+      },
+      {
+        "epoch": 5,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5370506398379803,
+        "fineLoss": 0.5060279972851276,
+        "preferenceLoss": 1.2089847162365914,
+        "validation": {
+          "pearson": 0.7030315852516684,
+          "spearman": 0.6144170625095705,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3455878703738509,
+            "spearman": 0.3476723956946074,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7052238954128067,
+            "spearman": 0.6374318697904744,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7917620137299771,
+          "pairCount": 1311,
+          "rankingLoss": 0.501484751701355
+        }
+      },
+      {
+        "epoch": 6,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5102566249668599,
+        "fineLoss": 0.5180594176054001,
+        "preferenceLoss": 1.2632121175527573,
+        "validation": {
+          "pearson": 0.7153178091939921,
+          "spearman": 0.6228707238273159,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3514027771067013,
+            "spearman": 0.3782464083332607,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7186723279014902,
+            "spearman": 0.6368084356393433,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7902364607170099,
+          "pairCount": 1311,
+          "rankingLoss": 0.48752689361572266
+        }
+      },
+      {
+        "epoch": 7,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5641496002674102,
+        "fineLoss": 0.5248421147465706,
+        "preferenceLoss": 1.1674308881163598,
+        "validation": {
+          "pearson": 0.71221211682259,
+          "spearman": 0.6079669656691741,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.31629443175499405,
+            "spearman": 0.3385437227417766,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7146784086867002,
+            "spearman": 0.6356952477501628,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7909992372234935,
+          "pairCount": 1311,
+          "rankingLoss": 0.49825161695480347
+        }
+      },
+      {
+        "epoch": 8,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.495774644613266,
+        "fineLoss": 0.5092687636613846,
+        "preferenceLoss": 1.2551141113042832,
+        "validation": {
+          "pearson": 0.7158751325767078,
+          "spearman": 0.6222285611490894,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3256654879484297,
+            "spearman": 0.37190547712068367,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7185006231450543,
+            "spearman": 0.6375974411446383,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7917620137299771,
+          "pairCount": 1311,
+          "rankingLoss": 0.5017015337944031
+        }
+      },
+      {
+        "epoch": 9,
+        "weights": [
+          0.42500000000000004,
+          0.35,
+          0.22499999999999998
+        ],
+        "baseLoss": 0.21462500998750328,
+        "fineLoss": 0.690910355001688,
+        "preferenceLoss": 1.6786824733018875,
+        "validation": {
+          "pearson": 0.7012244793036083,
+          "spearman": 0.5618596430693106,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.22188558386047547,
+            "spearman": 0.19838844445676382,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7073593703487933,
+            "spearman": 0.6108062243219576,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.48718419671058655
+        }
+      },
+      {
+        "epoch": 10,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08145917975343764,
+        "fineLoss": 0.5738944448530674,
+        "preferenceLoss": 1.7286941200494765,
+        "validation": {
+          "pearson": 0.7056005071477006,
+          "spearman": 0.5833039846270534,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.27611435681890134,
+            "spearman": 0.2557598341495978,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7100792560315702,
+            "spearman": 0.6181113168352413,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7765064836003052,
+          "pairCount": 1311,
+          "rankingLoss": 0.4914361834526062
+        }
+      },
+      {
+        "epoch": 11,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.28756036292761566,
+        "fineLoss": 0.610836461931467,
+        "preferenceLoss": 1.4961727499961852,
+        "validation": {
+          "pearson": 0.6810988219229969,
+          "spearman": 0.5939009802171981,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.32705681371606293,
+            "spearman": 0.3174943673665707,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6872777961878871,
+            "spearman": 0.622338132042179,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7887109077040427,
+          "pairCount": 1311,
+          "rankingLoss": 0.5131366848945618
+        }
+      },
+      {
+        "epoch": 12,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.10356489913538099,
+        "fineLoss": 0.564522598683834,
+        "preferenceLoss": 1.4046026349067688,
+        "validation": {
+          "pearson": 0.6982923886774165,
+          "spearman": 0.6027113844773337,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3966364034642081,
+            "spearman": 0.30335172217276757,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7020714297898991,
+            "spearman": 0.6454939503166174,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7963386727688787,
+          "pairCount": 1311,
+          "rankingLoss": 0.4877845048904419
+        }
+      },
+      {
+        "epoch": 13,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.26647116113454106,
+        "fineLoss": 0.5522817313671112,
+        "preferenceLoss": 1.4112029373645782,
+        "validation": {
+          "pearson": 0.6909280522186034,
+          "spearman": 0.5462412991430132,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.14351922725004596,
+            "spearman": 0.18136569166734373,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6978755943818219,
+            "spearman": 0.599596600715319,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7749809305873379,
+          "pairCount": 1311,
+          "rankingLoss": 0.4997895061969757
+        }
+      },
+      {
+        "epoch": 14,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08133670866955071,
+        "fineLoss": 0.5252227671444416,
+        "preferenceLoss": 1.5392049998044968,
+        "validation": {
+          "pearson": 0.7001253893408076,
+          "spearman": 0.5810517619005201,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2440056844509269,
+            "spearman": 0.24850957176029279,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.706160879068894,
+            "spearman": 0.6294495166170371,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.4853014349937439
+        }
+      },
+      {
+        "epoch": 15,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.2608364584855735,
+        "fineLoss": 0.5760448262095451,
+        "preferenceLoss": 1.4749185785651207,
+        "validation": {
+          "pearson": 0.6942433955592018,
+          "spearman": 0.5810361097140284,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2698166903965676,
+            "spearman": 0.26318080571053115,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6993409174641652,
+            "spearman": 0.6064726419564495,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7902364607170099,
+          "pairCount": 1311,
+          "rankingLoss": 0.48642876744270325
+        }
+      },
+      {
+        "epoch": 16,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08871807930991053,
+        "fineLoss": 0.5393069379031659,
+        "preferenceLoss": 1.3787650659680366,
+        "validation": {
+          "pearson": 0.7014394038321381,
+          "spearman": 0.6117852531090104,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.38909980515182974,
+            "spearman": 0.33710458345738764,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7059286472030112,
+            "spearman": 0.6467245778618469,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7940503432494279,
+          "pairCount": 1311,
+          "rankingLoss": 0.4830828011035919
+        }
+      },
+      {
+        "epoch": 17,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.26884299498051406,
+        "fineLoss": 0.5600292913615703,
+        "preferenceLoss": 1.397971199452877,
+        "validation": {
+          "pearson": 0.6990021563311429,
+          "spearman": 0.5655813099849659,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.25240404202204264,
+            "spearman": 0.2103798492502422,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7034197582861444,
+            "spearman": 0.6099274517232458,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7841342486651411,
+          "pairCount": 1311,
+          "rankingLoss": 0.49693745374679565
+        }
+      },
+      {
+        "epoch": 18,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08843065425753593,
+        "fineLoss": 0.537264707684517,
+        "preferenceLoss": 1.4390133410692214,
+        "validation": {
+          "pearson": 0.7027632145866696,
+          "spearman": 0.5916349243420627,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3229553545261528,
+            "spearman": 0.267207408296317,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7060242015709377,
+            "spearman": 0.625352922752852,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7879481311975591,
+          "pairCount": 1311,
+          "rankingLoss": 0.4945369064807892
+        }
+      },
+      {
+        "epoch": 19,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.2772357502952218,
+        "fineLoss": 0.5604175351560116,
+        "preferenceLoss": 1.4433067053556443,
+        "validation": {
+          "pearson": 0.69530203602845,
+          "spearman": 0.586318722654972,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.287919040154987,
+            "spearman": 0.2632448216498918,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7017001825171515,
+            "spearman": 0.6254419305381479,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.4919428825378418
+        }
+      },
+      {
+        "epoch": 20,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08887774781323969,
+        "fineLoss": 0.5297437600791455,
+        "preferenceLoss": 1.401430757343769,
+        "validation": {
+          "pearson": 0.6970173188982304,
+          "spearman": 0.6164985071905174,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.37262943221351735,
+            "spearman": 0.32569511403647833,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7005129398504802,
+            "spearman": 0.643050117129157,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.8001525553012967,
+          "pairCount": 1311,
+          "rankingLoss": 0.4999925494194031
+        }
+      },
+      {
+        "epoch": 21,
+        "weights": [
+          0.15000000000000002,
+          0.375,
+          0.475
+        ],
+        "baseLoss": 0.6072579875588417,
+        "fineLoss": 0.44822403267025945,
+        "preferenceLoss": 1.0843110546469688,
+        "validation": {
+          "pearson": 0.7036702236347928,
+          "spearman": 0.5920544875464534,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.29017956390459554,
+            "spearman": 0.28468680811984315,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7069083348961657,
+            "spearman": 0.6249585043677734,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7887109077040427,
+          "pairCount": 1311,
+          "rankingLoss": 0.4891815483570099
+        }
+      },
+      {
+        "epoch": 22,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.41225503087043763,
+        "fineLoss": 0.49877614825963973,
+        "preferenceLoss": 1.0783900037407874,
+        "validation": {
+          "pearson": 0.7020268899028663,
+          "spearman": 0.599956472745177,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2847052920477101,
+            "spearman": 0.2949455148212929,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7059566751500634,
+            "spearman": 0.6304092820819897,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7963386727688787,
+          "pairCount": 1311,
+          "rankingLoss": 0.4927465319633484
+        }
+      },
+      {
+        "epoch": 23,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.606196328625083,
+        "fineLoss": 0.45174244344234465,
+        "preferenceLoss": 1.1261694446206092,
+        "validation": {
+          "pearson": 0.7041535598774137,
+          "spearman": 0.6011852962943945,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2901840471258673,
+            "spearman": 0.31340618754387606,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7075629850196228,
+            "spearman": 0.6281521965085125,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.49274492263793945
+        }
+      },
+      {
+        "epoch": 24,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.4975825633853674,
+        "fineLoss": 0.475077922642231,
+        "preferenceLoss": 0.9947937652468681,
+        "validation": {
+          "pearson": 0.7033222365034056,
+          "spearman": 0.5920342666136343,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.26716301676484777,
+            "spearman": 0.28115404278055395,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7071328969493934,
+            "spearman": 0.6236426233940687,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4918481111526489
+        }
+      },
+      {
+        "epoch": 25,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5732342597097159,
+        "fineLoss": 0.4599721148610115,
+        "preferenceLoss": 1.0927340671420098,
+        "validation": {
+          "pearson": 0.7069587375421278,
+          "spearman": 0.5996703338548264,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2972487732644253,
+            "spearman": 0.3079901342361574,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7104864159353804,
+            "spearman": 0.6277099417118106,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.49083322286605835
+        }
+      },
+      {
+        "epoch": 26,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.4602570738643408,
+        "fineLoss": 0.4748045042157173,
+        "preferenceLoss": 1.0385442197322845,
+        "validation": {
+          "pearson": 0.705828438368822,
+          "spearman": 0.6004505445611423,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2968853169947392,
+            "spearman": 0.30389316043583003,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7095479568962816,
+            "spearman": 0.6292233693483307,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4879572093486786
+        }
+      },
+      {
+        "epoch": 27,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5849515065550804,
+        "fineLoss": 0.4550606682896614,
+        "preferenceLoss": 1.0624271929264069,
+        "validation": {
+          "pearson": 0.7047947811468575,
+          "spearman": 0.5999365479348051,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2904528449732256,
+            "spearman": 0.3123548019493288,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7086688779441893,
+            "spearman": 0.6270469813546027,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7948131197559115,
+          "pairCount": 1311,
+          "rankingLoss": 0.4896666705608368
+        }
+      },
+      {
+        "epoch": 28,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.46038714349269866,
+        "fineLoss": 0.47131813392043115,
+        "preferenceLoss": 1.0176476076245309,
+        "validation": {
+          "pearson": 0.7018305918115394,
+          "spearman": 0.5957177337336085,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.28624104788502763,
+            "spearman": 0.29910106379921947,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7061015285992209,
+            "spearman": 0.6231770409645381,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.4916694164276123
+        }
+      },
+      {
+        "epoch": 29,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5773218870162964,
+        "fineLoss": 0.45477704256772994,
+        "preferenceLoss": 1.0320364654064178,
+        "validation": {
+          "pearson": 0.7058665772648138,
+          "spearman": 0.6087377300958728,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3192056085932888,
+            "spearman": 0.3431260446487743,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7095153961816922,
+            "spearman": 0.6339039977089234,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7948131197559115,
+          "pairCount": 1311,
+          "rankingLoss": 0.4930247664451599
+        }
+      },
+      {
+        "epoch": 30,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5048304926604033,
+        "fineLoss": 0.4670603260397911,
+        "preferenceLoss": 1.0330165073275566,
+        "validation": {
+          "pearson": 0.7030823713322393,
+          "spearman": 0.593203823370217,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2850583964254823,
+            "spearman": 0.2967285111513906,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7070301039680607,
+            "spearman": 0.624003126016409,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7879481311975591,
+          "pairCount": 1311,
+          "rankingLoss": 0.495336651802063
+        }
+      }
+    ],
+    "acceptance": {
+      "pearsonAtLeast075": true,
+      "safePearsonAtLeast055": false,
+      "safeSpearmanAtLeast055": true,
+      "pairAccuracyAtLeast082": false,
+      "top1SkeletonFracAtMost030": true
+    },
+    "sealedArtifactsUnchanged": true,
+    "initializeCheckpointSha256": "374ae1b082266715cfe6f04970f809f3d88087c295da8e1180f77d4c74294b40",
+    "sealedCoreAndYuNetUnchanged": true,
+    "samplingProtocol": "Per epoch: 512 actual 2–5-point safe pairs, 384 safe pairs, 384 whole-pool pairs; training events only.",
+    "regressionProtocol": {
+      "lossImplementation": "backend/plog_v3_training.py",
+      "referencePairType": "Source versus deterministic degradation; constructed preference, not human judgments."
+    },
+    "stagedTrainingProtocol": "30-epoch curriculum; failed paired-bootstrap gates restore incumbent weights and optimizer.",
+    "selectionProtocol": "1000 paired event-cluster bootstraps, empirical Bonferroni-adjusted lower bounds for both safe Pearson and safe pair win rate; failed candidates and optimizer state rolled back",
+    "safeCohortDefinition": "negative is None, not rejected, exactly zero measured protected-region occlusion; hard variants reported separately in corpus.",
+    "evaluationCorpus": {
+      "path": "results/plog_candidate_training_v21",
+      "tensorSha256": "d7e3ddb9ee4a5d4fd04ee298d4c8afccf4568625fe309da0d4c2715bdb06ad72",
+      "scoreRevision": "v2.1 alpha-aware coverage; actual frame centroid; short-copy rules",
+      "testImageCount": 696,
+      "testGroupCount": 24,
+      "testEventCount": 8,
+      "protocol": "Frozen rendered corpus; post-training production label placement corrections do not change these test images or targets.",
+      "calibrationIsolation": "Two validation events for temperature/score calibration, six distinct validation events for certification, original test events untouched."
+    },
+    "checkpointSha256": "6482fff912739778ca673d678676ed2413b14e9a5764990b5e7e1eb347daa04f",
+    "curriculumSchedule": [
+      {
+        "epoch": 1,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5272932693362236,
+        "fineLoss": 0.4977611728012562,
+        "preferenceLoss": 1.234242632985115,
+        "validation": {
+          "pearson": 0.7020214107046173,
+          "spearman": 0.6112551516254232,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3593291837545786,
+            "spearman": 0.3462460595980904,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7053733642904968,
+            "spearman": 0.6400957757816732,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4996873140335083
+        }
+      },
+      {
+        "epoch": 2,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5264081291854381,
+        "fineLoss": 0.4993852525949478,
+        "preferenceLoss": 1.2104355797171593,
+        "validation": {
+          "pearson": 0.7079415086851852,
+          "spearman": 0.5896154961621882,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.226807786083927,
+            "spearman": 0.30314412762655507,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7121602292834045,
+            "spearman": 0.6193204728341603,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7856598016781083,
+          "pairCount": 1311,
+          "rankingLoss": 0.4884757697582245
+        }
+      },
+      {
+        "epoch": 3,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5163912408053875,
+        "fineLoss": 0.5378611199557781,
+        "preferenceLoss": 1.2532386943697928,
+        "validation": {
+          "pearson": 0.6967832977256146,
+          "spearman": 0.6064130419762036,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2982321409123314,
+            "spearman": 0.3299506498149301,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6997066867806261,
+            "spearman": 0.6322798376380898,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7955758962623951,
+          "pairCount": 1311,
+          "rankingLoss": 0.5067009329795837
+        }
+      },
+      {
+        "epoch": 4,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.4883368894457817,
+        "fineLoss": 0.47033837288618086,
+        "preferenceLoss": 1.2371375039219856,
+        "validation": {
+          "pearson": 0.7118645819983809,
+          "spearman": 0.6263767712982466,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3901998450951296,
+            "spearman": 0.38414319086179727,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7153176767999692,
+            "spearman": 0.6472266492649704,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7971014492753623,
+          "pairCount": 1311,
+          "rankingLoss": 0.49251535534858704
+        }
+      },
+      {
+        "epoch": 5,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5370506398379803,
+        "fineLoss": 0.5060279972851276,
+        "preferenceLoss": 1.2089847162365914,
+        "validation": {
+          "pearson": 0.7030315852516684,
+          "spearman": 0.6144170625095705,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3455878703738509,
+            "spearman": 0.3476723956946074,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7052238954128067,
+            "spearman": 0.6374318697904744,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7917620137299771,
+          "pairCount": 1311,
+          "rankingLoss": 0.501484751701355
+        }
+      },
+      {
+        "epoch": 6,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5102566249668599,
+        "fineLoss": 0.5180594176054001,
+        "preferenceLoss": 1.2632121175527573,
+        "validation": {
+          "pearson": 0.7153178091939921,
+          "spearman": 0.6228707238273159,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3514027771067013,
+            "spearman": 0.3782464083332607,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7186723279014902,
+            "spearman": 0.6368084356393433,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7902364607170099,
+          "pairCount": 1311,
+          "rankingLoss": 0.48752689361572266
+        }
+      },
+      {
+        "epoch": 7,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.5641496002674102,
+        "fineLoss": 0.5248421147465706,
+        "preferenceLoss": 1.1674308881163598,
+        "validation": {
+          "pearson": 0.71221211682259,
+          "spearman": 0.6079669656691741,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.31629443175499405,
+            "spearman": 0.3385437227417766,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7146784086867002,
+            "spearman": 0.6356952477501628,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7909992372234935,
+          "pairCount": 1311,
+          "rankingLoss": 0.49825161695480347
+        }
+      },
+      {
+        "epoch": 8,
+        "weights": [
+          0.65,
+          0.25,
+          0.1
+        ],
+        "baseLoss": 0.495774644613266,
+        "fineLoss": 0.5092687636613846,
+        "preferenceLoss": 1.2551141113042832,
+        "validation": {
+          "pearson": 0.7158751325767078,
+          "spearman": 0.6222285611490894,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3256654879484297,
+            "spearman": 0.37190547712068367,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7185006231450543,
+            "spearman": 0.6375974411446383,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7917620137299771,
+          "pairCount": 1311,
+          "rankingLoss": 0.5017015337944031
+        }
+      },
+      {
+        "epoch": 9,
+        "weights": [
+          0.42500000000000004,
+          0.35,
+          0.22499999999999998
+        ],
+        "baseLoss": 0.21462500998750328,
+        "fineLoss": 0.690910355001688,
+        "preferenceLoss": 1.6786824733018875,
+        "validation": {
+          "pearson": 0.7012244793036083,
+          "spearman": 0.5618596430693106,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.22188558386047547,
+            "spearman": 0.19838844445676382,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7073593703487933,
+            "spearman": 0.6108062243219576,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.48718419671058655
+        }
+      },
+      {
+        "epoch": 10,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08145917975343764,
+        "fineLoss": 0.5738944448530674,
+        "preferenceLoss": 1.7286941200494765,
+        "validation": {
+          "pearson": 0.7056005071477006,
+          "spearman": 0.5833039846270534,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.27611435681890134,
+            "spearman": 0.2557598341495978,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7100792560315702,
+            "spearman": 0.6181113168352413,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7765064836003052,
+          "pairCount": 1311,
+          "rankingLoss": 0.4914361834526062
+        }
+      },
+      {
+        "epoch": 11,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.28756036292761566,
+        "fineLoss": 0.610836461931467,
+        "preferenceLoss": 1.4961727499961852,
+        "validation": {
+          "pearson": 0.6810988219229969,
+          "spearman": 0.5939009802171981,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.32705681371606293,
+            "spearman": 0.3174943673665707,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6872777961878871,
+            "spearman": 0.622338132042179,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7887109077040427,
+          "pairCount": 1311,
+          "rankingLoss": 0.5131366848945618
+        }
+      },
+      {
+        "epoch": 12,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.10356489913538099,
+        "fineLoss": 0.564522598683834,
+        "preferenceLoss": 1.4046026349067688,
+        "validation": {
+          "pearson": 0.6982923886774165,
+          "spearman": 0.6027113844773337,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3966364034642081,
+            "spearman": 0.30335172217276757,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7020714297898991,
+            "spearman": 0.6454939503166174,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7963386727688787,
+          "pairCount": 1311,
+          "rankingLoss": 0.4877845048904419
+        }
+      },
+      {
+        "epoch": 13,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.26647116113454106,
+        "fineLoss": 0.5522817313671112,
+        "preferenceLoss": 1.4112029373645782,
+        "validation": {
+          "pearson": 0.6909280522186034,
+          "spearman": 0.5462412991430132,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.14351922725004596,
+            "spearman": 0.18136569166734373,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6978755943818219,
+            "spearman": 0.599596600715319,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7749809305873379,
+          "pairCount": 1311,
+          "rankingLoss": 0.4997895061969757
+        }
+      },
+      {
+        "epoch": 14,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08133670866955071,
+        "fineLoss": 0.5252227671444416,
+        "preferenceLoss": 1.5392049998044968,
+        "validation": {
+          "pearson": 0.7001253893408076,
+          "spearman": 0.5810517619005201,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2440056844509269,
+            "spearman": 0.24850957176029279,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.706160879068894,
+            "spearman": 0.6294495166170371,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.4853014349937439
+        }
+      },
+      {
+        "epoch": 15,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.2608364584855735,
+        "fineLoss": 0.5760448262095451,
+        "preferenceLoss": 1.4749185785651207,
+        "validation": {
+          "pearson": 0.6942433955592018,
+          "spearman": 0.5810361097140284,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2698166903965676,
+            "spearman": 0.26318080571053115,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.6993409174641652,
+            "spearman": 0.6064726419564495,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7902364607170099,
+          "pairCount": 1311,
+          "rankingLoss": 0.48642876744270325
+        }
+      },
+      {
+        "epoch": 16,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08871807930991053,
+        "fineLoss": 0.5393069379031659,
+        "preferenceLoss": 1.3787650659680366,
+        "validation": {
+          "pearson": 0.7014394038321381,
+          "spearman": 0.6117852531090104,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.38909980515182974,
+            "spearman": 0.33710458345738764,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7059286472030112,
+            "spearman": 0.6467245778618469,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7940503432494279,
+          "pairCount": 1311,
+          "rankingLoss": 0.4830828011035919
+        }
+      },
+      {
+        "epoch": 17,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.26884299498051406,
+        "fineLoss": 0.5600292913615703,
+        "preferenceLoss": 1.397971199452877,
+        "validation": {
+          "pearson": 0.6990021563311429,
+          "spearman": 0.5655813099849659,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.25240404202204264,
+            "spearman": 0.2103798492502422,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7034197582861444,
+            "spearman": 0.6099274517232458,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7841342486651411,
+          "pairCount": 1311,
+          "rankingLoss": 0.49693745374679565
+        }
+      },
+      {
+        "epoch": 18,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08843065425753593,
+        "fineLoss": 0.537264707684517,
+        "preferenceLoss": 1.4390133410692214,
+        "validation": {
+          "pearson": 0.7027632145866696,
+          "spearman": 0.5916349243420627,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3229553545261528,
+            "spearman": 0.267207408296317,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7060242015709377,
+            "spearman": 0.625352922752852,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7879481311975591,
+          "pairCount": 1311,
+          "rankingLoss": 0.4945369064807892
+        }
+      },
+      {
+        "epoch": 19,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.2772357502952218,
+        "fineLoss": 0.5604175351560116,
+        "preferenceLoss": 1.4433067053556443,
+        "validation": {
+          "pearson": 0.69530203602845,
+          "spearman": 0.586318722654972,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.287919040154987,
+            "spearman": 0.2632448216498918,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7017001825171515,
+            "spearman": 0.6254419305381479,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.4919428825378418
+        }
+      },
+      {
+        "epoch": 20,
+        "weights": [
+          0.2,
+          0.45,
+          0.35
+        ],
+        "baseLoss": 0.08887774781323969,
+        "fineLoss": 0.5297437600791455,
+        "preferenceLoss": 1.401430757343769,
+        "validation": {
+          "pearson": 0.6970173188982304,
+          "spearman": 0.6164985071905174,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.37262943221351735,
+            "spearman": 0.32569511403647833,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7005129398504802,
+            "spearman": 0.643050117129157,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.8001525553012967,
+          "pairCount": 1311,
+          "rankingLoss": 0.4999925494194031
+        }
+      },
+      {
+        "epoch": 21,
+        "weights": [
+          0.15000000000000002,
+          0.375,
+          0.475
+        ],
+        "baseLoss": 0.6072579875588417,
+        "fineLoss": 0.44822403267025945,
+        "preferenceLoss": 1.0843110546469688,
+        "validation": {
+          "pearson": 0.7036702236347928,
+          "spearman": 0.5920544875464534,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.29017956390459554,
+            "spearman": 0.28468680811984315,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7069083348961657,
+            "spearman": 0.6249585043677734,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7887109077040427,
+          "pairCount": 1311,
+          "rankingLoss": 0.4891815483570099
+        }
+      },
+      {
+        "epoch": 22,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.41225503087043763,
+        "fineLoss": 0.49877614825963973,
+        "preferenceLoss": 1.0783900037407874,
+        "validation": {
+          "pearson": 0.7020268899028663,
+          "spearman": 0.599956472745177,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2847052920477101,
+            "spearman": 0.2949455148212929,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7059566751500634,
+            "spearman": 0.6304092820819897,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7963386727688787,
+          "pairCount": 1311,
+          "rankingLoss": 0.4927465319633484
+        }
+      },
+      {
+        "epoch": 23,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.606196328625083,
+        "fineLoss": 0.45174244344234465,
+        "preferenceLoss": 1.1261694446206092,
+        "validation": {
+          "pearson": 0.7041535598774137,
+          "spearman": 0.6011852962943945,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2901840471258673,
+            "spearman": 0.31340618754387606,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7075629850196228,
+            "spearman": 0.6281521965085125,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.49274492263793945
+        }
+      },
+      {
+        "epoch": 24,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.4975825633853674,
+        "fineLoss": 0.475077922642231,
+        "preferenceLoss": 0.9947937652468681,
+        "validation": {
+          "pearson": 0.7033222365034056,
+          "spearman": 0.5920342666136343,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.26716301676484777,
+            "spearman": 0.28115404278055395,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7071328969493934,
+            "spearman": 0.6236426233940687,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4918481111526489
+        }
+      },
+      {
+        "epoch": 25,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5732342597097159,
+        "fineLoss": 0.4599721148610115,
+        "preferenceLoss": 1.0927340671420098,
+        "validation": {
+          "pearson": 0.7069587375421278,
+          "spearman": 0.5996703338548264,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2972487732644253,
+            "spearman": 0.3079901342361574,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7104864159353804,
+            "spearman": 0.6277099417118106,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7894736842105263,
+          "pairCount": 1311,
+          "rankingLoss": 0.49083322286605835
+        }
+      },
+      {
+        "epoch": 26,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.4602570738643408,
+        "fineLoss": 0.4748045042157173,
+        "preferenceLoss": 1.0385442197322845,
+        "validation": {
+          "pearson": 0.705828438368822,
+          "spearman": 0.6004505445611423,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2968853169947392,
+            "spearman": 0.30389316043583003,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7095479568962816,
+            "spearman": 0.6292233693483307,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7932875667429443,
+          "pairCount": 1311,
+          "rankingLoss": 0.4879572093486786
+        }
+      },
+      {
+        "epoch": 27,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5849515065550804,
+        "fineLoss": 0.4550606682896614,
+        "preferenceLoss": 1.0624271929264069,
+        "validation": {
+          "pearson": 0.7047947811468575,
+          "spearman": 0.5999365479348051,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2904528449732256,
+            "spearman": 0.3123548019493288,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7086688779441893,
+            "spearman": 0.6270469813546027,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7948131197559115,
+          "pairCount": 1311,
+          "rankingLoss": 0.4896666705608368
+        }
+      },
+      {
+        "epoch": 28,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.46038714349269866,
+        "fineLoss": 0.47131813392043115,
+        "preferenceLoss": 1.0176476076245309,
+        "validation": {
+          "pearson": 0.7018305918115394,
+          "spearman": 0.5957177337336085,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.28624104788502763,
+            "spearman": 0.29910106379921947,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7061015285992209,
+            "spearman": 0.6231770409645381,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7925247902364607,
+          "pairCount": 1311,
+          "rankingLoss": 0.4916694164276123
+        }
+      },
+      {
+        "epoch": 29,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5773218870162964,
+        "fineLoss": 0.45477704256772994,
+        "preferenceLoss": 1.0320364654064178,
+        "validation": {
+          "pearson": 0.7058665772648138,
+          "spearman": 0.6087377300958728,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.3192056085932888,
+            "spearman": 0.3431260446487743,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7095153961816922,
+            "spearman": 0.6339039977089234,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7948131197559115,
+          "pairCount": 1311,
+          "rankingLoss": 0.4930247664451599
+        }
+      },
+      {
+        "epoch": 30,
+        "weights": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "baseLoss": 0.5048304926604033,
+        "fineLoss": 0.4670603260397911,
+        "preferenceLoss": 1.0330165073275566,
+        "validation": {
+          "pearson": 0.7030823713322393,
+          "spearman": 0.593203823370217,
+          "sampleCount": 522,
+          "safeCandidates": {
+            "pearson": 0.2850583964254823,
+            "spearman": 0.2967285111513906,
+            "sampleCount": 270
+          },
+          "withinSource": {
+            "pearson": 0.7070301039680607,
+            "spearman": 0.624003126016409,
+            "sampleCount": 522
+          },
+          "pairAccuracy": 0.7879481311975591,
+          "pairCount": 1311,
+          "rankingLoss": 0.495336651802063
+        }
+      }
+    ],
+    "certifiedGateLog": [
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.2647279510863678,
+        "deltaWinRateLCB": -0.09976155503329416,
+        "degradationPearsonUCB": 0.2647279510863678,
+        "degradationWinRateUCB": 0.09976155503329416,
+        "candidateSafePearson": 0.22680331289190472,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6512968299711815,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 2,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.04632013772754994,
+        "deltaWinRateLCB": -0.04560328521652563,
+        "degradationPearsonUCB": 0.04632013772754994,
+        "degradationWinRateUCB": 0.04560328521652563,
+        "candidateSafePearson": 0.3902063857379573,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6772334293948127,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 4,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.11128627513733548,
+        "deltaWinRateLCB": -0.0762142857142857,
+        "degradationPearsonUCB": 0.11128627513733548,
+        "degradationWinRateUCB": 0.0762142857142857,
+        "candidateSafePearson": 0.3514072158825093,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6714697406340058,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 6,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.12684583558633405,
+        "deltaWinRateLCB": -0.07730137617932893,
+        "degradationPearsonUCB": 0.12684583558633405,
+        "degradationWinRateUCB": 0.07730137617932893,
+        "candidateSafePearson": 0.3256517004882703,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6714697406340058,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 8,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.18441826827887206,
+        "deltaWinRateLCB": -0.15776242236024846,
+        "degradationPearsonUCB": 0.18441826827887206,
+        "degradationWinRateUCB": 0.15776242236024846,
+        "candidateSafePearson": 0.2761193032828024,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6282420749279539,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 10,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.13042820932216007,
+        "deltaWinRateLCB": -0.12011029411764705,
+        "degradationPearsonUCB": 0.13042820932216007,
+        "degradationWinRateUCB": 0.12011029411764705,
+        "candidateSafePearson": 0.3966435832211182,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6685878962536023,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 12,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.22453208125060267,
+        "deltaWinRateLCB": -0.10614285714285715,
+        "degradationPearsonUCB": 0.22453208125060267,
+        "degradationWinRateUCB": 0.10614285714285715,
+        "candidateSafePearson": 0.2440133110537445,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6570605187319885,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 14,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.04295385808603259,
+        "deltaWinRateLCB": -0.060052749434415256,
+        "degradationPearsonUCB": 0.04295385808603259,
+        "degradationWinRateUCB": 0.060052749434415256,
+        "candidateSafePearson": 0.3891013391373737,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6772334293948127,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 16,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.16581095059483128,
+        "deltaWinRateLCB": -0.18949176807444523,
+        "degradationPearsonUCB": 0.16581095059483128,
+        "degradationWinRateUCB": 0.18949176807444523,
+        "candidateSafePearson": 0.32294702812680365,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6340057636887608,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 18,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.10217315587816667,
+        "deltaWinRateLCB": -0.14607466546157516,
+        "degradationPearsonUCB": 0.10217315587816667,
+        "degradationWinRateUCB": 0.14607466546157516,
+        "candidateSafePearson": 0.3726232930160553,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.659942363112392,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 20,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.16422332026757214,
+        "deltaWinRateLCB": -0.08878110730593607,
+        "degradationPearsonUCB": 0.16422332026757214,
+        "degradationWinRateUCB": 0.08878110730593607,
+        "candidateSafePearson": 0.2846931201959262,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6426512968299711,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 22,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.19463890823872243,
+        "deltaWinRateLCB": -0.1030906425891182,
+        "degradationPearsonUCB": 0.19463890823872243,
+        "degradationWinRateUCB": 0.1030906425891182,
+        "candidateSafePearson": 0.2671591098226116,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6426512968299711,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 24,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.1594394512736302,
+        "deltaWinRateLCB": -0.11346861806923726,
+        "degradationPearsonUCB": 0.1594394512736302,
+        "degradationWinRateUCB": 0.11346861806923726,
+        "candidateSafePearson": 0.2968899383920592,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6455331412103746,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 26,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.1627078034515437,
+        "deltaWinRateLCB": -0.10628879911648453,
+        "degradationPearsonUCB": 0.1627078034515437,
+        "degradationWinRateUCB": 0.10628879911648453,
+        "candidateSafePearson": 0.2862469917549453,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6455331412103746,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 28,
+        "incumbentEpoch": 0
+      },
+      {
+        "accepted": false,
+        "resamples": 1000,
+        "unit": "event clusters, paired candidate/incumbent resamples",
+        "eventCount": 6,
+        "safePairCount": 347,
+        "nominalFamilyConfidence": 0.95,
+        "plannedLooks": 15,
+        "lowerQuantile": 0.0016666666666666668,
+        "deltaPearsonLCB": -0.16503831667607724,
+        "deltaWinRateLCB": -0.10598316210045662,
+        "degradationPearsonUCB": 0.16503831667607724,
+        "degradationWinRateUCB": 0.10598316210045662,
+        "candidateSafePearson": 0.2850767145347684,
+        "incumbentSafePearson": 0.38198354519819977,
+        "candidateSafeWinRate": 0.6368876080691642,
+        "incumbentSafeWinRate": 0.6772334293948127,
+        "claim": "Empirical finite bootstrap evidence; not an anytime-valid or formal distribution-free certificate.",
+        "epoch": 30,
+        "incumbentEpoch": 0
+      }
+    ],
+    "T_cal": 0.9974266496994881,
+    "temperatureCalibration": {
+      "T_cal": 0.9974266496994881,
+      "center": 0.9281622171401978,
+      "sigma": 0.04485199972987175,
+      "fitPairCount": 422,
+      "nllBefore": 0.41627030681956845,
+      "nllAfter": 0.4162697618185228,
+      "fitSplit": "calibration events only",
+      "mapping": "100*sigmoid((raw-safeMean)/(safeStd*T_cal)); relative preference score, not an objective-score estimate"
+    },
+    "calibrationEvents": [
+      "val_sushi_bar",
+      "xhs_note_27"
+    ],
+    "certificationEvents": [
+      "val_5k_bakery_pastry",
+      "val_5k_pottery_wheel",
+      "val_autumn_park",
+      "val_botanical_garden",
+      "val_flea_market",
+      "val_live_acoustic"
+    ],
+    "certifiedGateProtocol": "1000 paired event-cluster bootstraps, empirical Bonferroni-adjusted lower bounds for both safe Pearson and safe pair win rate; failed candidates and optimizer state rolled back",
+    "baseSafetyMeasurements": {
+      "matteAssetCount": 7227,
+      "unsafeCount": 1745,
+      "rules": [
+        "zero protected-region occlusion",
+        "WCAG >=4.5",
+        "actual alpha component fragmentation",
+        "Chinese kinsoku"
+      ]
+    },
+    "initialIncumbentAssumedPreviouslyApproved": true,
+    "modelPublication": {
+      "newWeightsAccepted": false,
+      "incumbentRetained": true
+    },
+    "previousVersionBaseline": {
+      "validation": {
+        "critic_head": {
+          "pearson": 0.7153480973115622,
+          "spearman": 0.5866171831760048,
+          "sampleCount": 696,
+          "safeCandidates": {
+            "pearson": 0.28071224394125843,
+            "spearman": 0.29982573873808616,
+            "sampleCount": 360
+          },
+          "withinSource": {
+            "pearson": 0.730103906116464,
+            "spearman": 0.6451644144210023,
+            "sampleCount": 696
+          },
+          "pairAccuracy": 0.7882285054818234,
+          "pairCount": 1733,
+          "rankingLoss": 0.4860917925834656
+        },
+        "elementGeometryMAE": 0.13973838274694167,
+        "elementAttributeAccuracy": 0.9086374818858896,
+        "elementTypeAccuracy": 0.7961783409118652,
+        "styleAccuracy": 0.992816091954023,
+        "dimensionMAE": [
+          3.48976181706431,
+          1.1978242410343565,
+          3.0929321397902085,
+          1.5434040932058044
+        ]
+      },
+      "test": {
+        "critic_head": {
+          "pearson": 0.7588168746297849,
+          "spearman": 0.6845459713481775,
+          "sampleCount": 696,
+          "safeCandidates": {
+            "pearson": 0.5551365529723353,
+            "spearman": 0.568202378633563,
+            "sampleCount": 360
+          },
+          "withinSource": {
+            "pearson": 0.7705756457975255,
+            "spearman": 0.6942772881691274,
+            "sampleCount": 696
+          },
+          "pairAccuracy": 0.8072861668426611,
+          "pairCount": 1894,
+          "rankingLoss": 0.4733133912086487
+        },
+        "elementGeometryMAE": 0.14365193602130394,
+        "elementAttributeAccuracy": 0.8960496734824965,
+        "elementTypeAccuracy": 0.7781822085380554,
+        "styleAccuracy": 0.9885057471264368,
+        "dimensionMAE": [
+          3.209135282556416,
+          1.481867767488572,
+          3.1992953465200418,
+          1.7699738032036478
+        ]
+      },
+      "testEvaluatedAfterEpochSelection": true
+    },
+    "calibrationValidation": {
+      "critic_head": {
+        "pearson": 0.7909785390674078,
+        "spearman": 0.6058162399784296,
+        "sampleCount": 174,
+        "safeCandidates": {
+          "pearson": 0.5124837725092383,
+          "spearman": 0.42570644585295864,
+          "sampleCount": 90
+        },
+        "withinSource": {
+          "pearson": 0.8052392753599977,
+          "spearman": 0.6940755636760632,
+          "sampleCount": 174
+        },
+        "pairAccuracy": 0.7606635071090048,
+        "pairCount": 422,
+        "rankingLoss": 0.4924267530441284
+      },
+      "elementGeometryMAE": 0.13698040573268136,
+      "elementAttributeAccuracy": 0.8990580627020948,
+      "elementTypeAccuracy": 0.8089413642883301,
+      "styleAccuracy": 1.0,
+      "dimensionMAE": [
+        3.1879000686291747,
+        1.2605394674900416,
+        3.0230623609603207,
+        1.4495295695245556
+      ]
+    },
+    "skeletonDiversity": {
+      "sampleCount": 20,
+      "prototypeCount": 15,
+      "uniqueSkeletons": 9,
+      "top1SkeletonFrac": 0.3,
+      "counts": {
+        "reviewed-3-4-011": 2,
+        "reviewed-3-4-040": 2,
+        "reviewed-3-4-006": 1,
+        "reviewed-7-8-028": 2,
+        "reviewed-7-8-041": 1,
+        "reviewed-7-8-031": 2,
+        "reviewed-5-6-030": 6,
+        "reviewed-5-6-044": 3,
+        "reviewed-5-6-029": 1
+      },
+      "uniqueGeometrySignatures": 20,
+      "unconstrainedStyleWinners": {
+        "counts": {
+          "reviewed-3-4-011": 3,
+          "reviewed-3-4-040": 2,
+          "reviewed-7-8-028": 2,
+          "reviewed-7-8-041": 1,
+          "reviewed-7-8-031": 2,
+          "reviewed-5-6-030": 7,
+          "reviewed-5-6-044": 2,
+          "reviewed-5-6-029": 1
+        },
+        "uniqueSkeletons": 8,
+        "top1SkeletonFrac": 0.35
+      },
+      "scope": "Four actual held-out scenes x five styles, not a training-distribution estimate. Diversity constraint affects presentation only; the critic scores are unchanged."
+    },
+    "rawCriticHead": {
+      "pearson": 0.7537018425338947,
+      "spearman": 0.6758498558112943,
+      "sampleCount": 696,
+      "safeCandidates": {
+        "pearson": 0.5489391569659601,
+        "spearman": 0.5682198686570167,
+        "sampleCount": 360
+      },
+      "withinSource": {
+        "pearson": 0.7646864452381368,
+        "spearman": 0.6782895702741587,
+        "sampleCount": 696
+      },
+      "pairAccuracy": 0.8020063357972544,
+      "pairCount": 1894,
+      "rankingLoss": 0.48928117752075195
+    },
+    "relativePreferenceHead": {
+      "pearson": 0.544181609306788,
+      "spearman": 0.6758498558112943,
+      "sampleCount": 696,
+      "safeCandidates": {
+        "pearson": 0.5562129751053406,
+        "spearman": 0.5682198686570167,
+        "sampleCount": 360
+      }
+    },
+    "criticMetricDefinition": "critic_head is untransformed image-only network output. scoreCalibratedCriticHead is the legacy affine objective-score estimate clipped to [0,100]. relativePreferenceHead is temperature-scaled relative preference used by the UI; it is not an objective-score estimate. Acceptance uses raw network output, not a transform selected to increase correlation.",
+    "scoreCalibratedCriticHead": {
+      "pearson": 0.7550700329918284,
+      "spearman": 0.675890492203743,
+      "sampleCount": 696,
+      "safeCandidates": {
+        "pearson": 0.5511360712847059,
+        "spearman": 0.5689197644664444,
+        "sampleCount": 360
+      },
+      "withinSource": {
+        "pearson": 0.7658731480736624,
+        "spearman": 0.6776607011958623,
+        "sampleCount": 696
+      },
+      "pairAccuracy": 0.8020063357972544,
+      "pairCount": 1894,
+      "rankingLoss": 0.48928117752075195
+    },
+    "referencePrototypeProtocol": {
+      "count": 15,
+      "usedSplits": [
+        "train"
+      ],
+      "weakSupportReferenceCount": 366,
+      "frequencyMethod": "Nearest reviewed prototype to OCR-filtered OpenCV weak photo-region boxes; support frequency is an estimate, not manually labeled true photo-count frequency.",
+      "retrieval": "Source aspect ratios and style geometry; no semantic scene-embedding retriever is claimed."
+    }
+  }
+}

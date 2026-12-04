@@ -1,0 +1,11 @@
+* text=auto
+*.onnx -text
+*.pt -text
+*.wasm -text
+*.ttf -text
+*.woff2 -text
+*.png -text
+*.jpg -text
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf

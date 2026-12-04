@@ -1,0 +1,4180 @@
+{
+  "version": "6.1",
+  "sealedFilesUnchanged": true,
+  "sealedFilesChecked": 8,
+  "buildPassed": true,
+  "sceneTaggerParity": {
+    "bytes": 10181043,
+    "sizeMB": 10.181043,
+    "sizeMiB": 9.709399223327637,
+    "maxAbsDiff": 4.315376281738281e-05,
+    "torchVsOnnxMaxAbsDiff": 4.1961669921875e-05,
+    "torchVsBrowserMaxAbsDiff": 4.315376281738281e-05,
+    "onnxVsBrowserMaxAbsDiff": 1.5497207641601562e-05,
+    "browserMeanSingleImageMs": 9.224999994039536,
+    "samples": [
+      {
+        "photo": "public/photos/campus_library.jpg",
+        "ms": 16,
+        "torchVsBrowser": 1.0967254638671875e-05,
+        "onnxVsBrowser": 6.198883056640625e-06
+      },
+      {
+        "photo": "public/photos/craft_tools.jpg",
+        "ms": 7.399999976158142,
+        "torchVsBrowser": 3.0517578125e-05,
+        "onnxVsBrowser": 1.1444091796875e-05
+      },
+      {
+        "photo": "public/photos/finished_charm.jpg",
+        "ms": 7.300000071525574,
+        "torchVsBrowser": 4.315376281738281e-05,
+        "onnxVsBrowser": 1.4066696166992188e-05
+      },
+      {
+        "photo": "public/photos/friends_group.jpg",
+        "ms": 7.099999904632568,
+        "torchVsBrowser": 4.100799560546875e-05,
+        "onnxVsBrowser": 1.1086463928222656e-05
+      },
+      {
+        "photo": "public/photos/half_finished.jpg",
+        "ms": 14.899999976158142,
+        "torchVsBrowser": 3.4809112548828125e-05,
+        "onnxVsBrowser": 1.3828277587890625e-05
+      },
+      {
+        "photo": "public/photos/market_stall.jpg",
+        "ms": 7.300000071525574,
+        "torchVsBrowser": 3.337860107421875e-05,
+        "onnxVsBrowser": 1.430511474609375e-05
+      },
+      {
+        "photo": "public/photos/market_wide_alt.jpg",
+        "ms": 7.5,
+        "torchVsBrowser": 3.4332275390625e-05,
+        "onnxVsBrowser": 1.2874603271484375e-05
+      },
+      {
+        "photo": "public/photos/oct_coffee.jpg",
+        "ms": 8.100000023841858,
+        "torchVsBrowser": 2.7418136596679688e-05,
+        "onnxVsBrowser": 1.2636184692382812e-05
+      },
+      {
+        "photo": "public/photos/oct_sunset.jpg",
+        "ms": 8.599999904632568,
+        "torchVsBrowser": 2.5331974029541016e-05,
+        "onnxVsBrowser": 1.0967254638671875e-05
+      },
+      {
+        "photo": "public/photos/painting_detail.jpg",
+        "ms": 10.300000071525574,
+        "torchVsBrowser": 2.765655517578125e-05,
+        "onnxVsBrowser": 1.5497207641601562e-05
+      },
+      {
+        "photo": "public/photos/rain_cafe.jpg",
+        "ms": 7.299999952316284,
+        "torchVsBrowser": 2.491474151611328e-05,
+        "onnxVsBrowser": 1.0967254638671875e-05
+      },
+      {
+        "photo": "public/photos/rain_walk.jpg",
+        "ms": 8.899999976158142,
+        "torchVsBrowser": 1.9073486328125e-05,
+        "onnxVsBrowser": 6.556510925292969e-06
+      }
+    ],
+    "scope": "Shared preprocessed tensors; raw class logits; warm browser forward only"
+  },
+  "zeroInputVisualAlbums": [
+    {
+      "fixture": "graduation",
+      "files": [
+        "dataset/multiview_social_benchmark/events/train/wiki_people_graduation_group/wiki_people_graduation_group_006.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_people_graduation_group/wiki_people_graduation_group_003.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_people_graduation_group/wiki_people_graduation_group_009.jpg"
+      ],
+      "userIntentSupplied": false,
+      "online": {
+        "report": {
+          "journalPhotoOverlapCount": 0,
+          "notePhotoOverlapCount": 0,
+          "contrastPaperCount": 0,
+          "copyfitting": [
+            {
+              "fontSize": 28,
+              "lineHeight": 1.28,
+              "columns": 9,
+              "pocket": {
+                "x": 575,
+                "y": 245,
+                "w": 275,
+                "h": 190
+              },
+              "renderedBounds": {
+                "x": 577.3423461914062,
+                "y": 247.05174255371094,
+                "w": 244.5809326171875,
+                "h": 112.17774963378906
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            },
+            {
+              "fontSize": 25.5,
+              "lineHeight": 1.32,
+              "columns": 12,
+              "pocket": {
+                "x": 45,
+                "y": 560,
+                "w": 320,
+                "h": 235
+              },
+              "renderedBounds": {
+                "x": 47.00447082519531,
+                "y": 561.9990844726562,
+                "w": 294.3192138671875,
+                "h": 111.6893310546875
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            }
+          ],
+          "captionOrderPassed": true,
+          "captionReadingOrder": [
+            {
+              "text": "01 / 学位服入镜",
+              "x": 239.70521545410156,
+              "y": 494.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "text": "02 / 记住这身衣服",
+              "x": 271.7102355957031,
+              "y": 798.142333984375,
+              "w": 107.36077880859375,
+              "h": 22.18408203125
+            }
+          ],
+          "pageCounterSingleLine": true,
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "renderedCaptionCount": 2,
+          "recOverlapCount": 0,
+          "blurCinemaJournalBoxCount": 0,
+          "skyBleedJournalPhotoOverlap": false,
+          "journalBounds": [
+            {
+              "x": 577.3423461914062,
+              "y": 247.05174255371094,
+              "w": 244.5809326171875,
+              "h": 112.17774963378906
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            }
+          ],
+          "photoFrames": [
+            {
+              "x": 25.525798797607422,
+              "y": 78.24759674072266,
+              "w": 522.9483642578125,
+              "h": 397.48919677734375
+            },
+            {
+              "x": 408.4259948730469,
+              "y": 462.4522705078125,
+              "w": 463.1479797363281,
+              "h": 400.064208984375
+            },
+            {
+              "x": 138.40501403808594,
+              "y": 842.0460815429688,
+              "w": 619.15869140625,
+              "h": 312.90789794921875
+            }
+          ],
+          "maxPhotoAspectRatio": 2.0592390572390573,
+          "minPhotoEdgePx": 297,
+          "arrowTextCollisionCount": 0,
+          "arrowPhotoInteriorStabCount": 0,
+          "roughNotationCount": 2,
+          "uniqueStickerCount": 2,
+          "duplicateStickerCount": 0,
+          "stickerIds": [
+            "tape",
+            "clip"
+          ],
+          "arrows": [],
+          "contrastMeasurements": [
+            {
+              "text": "今天 · 01",
+              "meanRelativeLuminance": 0.9060930419795153,
+              "luminanceStd": 0.0012734452220371111,
+              "sampledPixels": 297,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 17.66105239219522,
+              "lowerDecileContrast": 17.657477037508798,
+              "carrier": "bare"
+            },
+            {
+              "text": "Graduation学位服",
+              "meanRelativeLuminance": 0.6666181901914615,
+              "luminanceStd": 0.015150039391530284,
+              "sampledPixels": 10385,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.23744745173314,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "学位服把画面衬得很庄重，值得单独留一页。",
+              "meanRelativeLuminance": 0.6685826607218649,
+              "luminanceStd": 0.0036243879371120344,
+              "sampledPixels": 4231,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.273735360374902,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "这身衣服，过一阵再看也会记得。12.03·当天记录·3P原片",
+              "meanRelativeLuminance": 0.6683208336208911,
+              "luminanceStd": 0.0031434625951095615,
+              "sampledPixels": 3388,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.268898862309378,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "01 / 学位服入镜",
+              "meanRelativeLuminance": 0.6657619546874767,
+              "luminanceStd": 0.005165848654023032,
+              "sampledPixels": 414,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.221630978406834,
+              "lowerDecileContrast": 13.125682973152855,
+              "carrier": "bare"
+            },
+            {
+              "text": "02 / 记住这身衣服",
+              "meanRelativeLuminance": 0.6678181685859945,
+              "luminanceStd": 0.001802313222687538,
+              "sampledPixels": 486,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.259613580305178,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            }
+          ],
+          "minTextContrastRatio": 13.221630978406834,
+          "minLowerDecileContrast": 13.125682973152855,
+          "mirror": false,
+          "paletteVariant": 0,
+          "variationSignature": "warm_paper:bare:0:0",
+          "displayTitle": "Graduation · 学位服",
+          "theme": "warm_paper",
+          "photoCoverage": 0.47679351851851853,
+          "textBlockAreaRate": 0.09463888888888888,
+          "photoCoverageDefinition": "raster union of rotated image apertures after shape and face protection; no borders or shadows",
+          "faceCount": 14,
+          "faceOcclusionRate": 0,
+          "faceCollisions": [],
+          "croppedFaceCount": 0,
+          "grayBorderCount": 0,
+          "chineseCount": 53,
+          "bodyChineseCount": 31,
+          "journalText": "学位服把画面衬得很庄重，值得单独留一页。这身衣服，过一阵再看也会记得。",
+          "halfSentence": false,
+          "kinsokuPassed": true,
+          "rectangleTextBoxCount": 0,
+          "handArrowCount": 0,
+          "carrierStyles": [],
+          "carrierMode": "bare",
+          "handwritingFonts": [
+            "ZCOOLKuaiLe",
+            "ZCOOLKuaiLe"
+          ],
+          "fontStatus": "loaded",
+          "handwritingFontLoaded": true,
+          "annotationStyles": [
+            {
+              "text": "01 / 学位服入镜",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "text": "02 / 记住这身衣服",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ],
+          "textPhotoOverlap": false,
+          "safePhotoEdgeOverlapAllowed": true,
+          "blocks": [
+            {
+              "x": 558.154052734375,
+              "y": 34.711669921875,
+              "w": 308.69189453125,
+              "h": 121.68603515625
+            },
+            {
+              "x": 577.3423461914062,
+              "y": 247.05174255371094,
+              "w": 244.5809326171875,
+              "h": 112.17774963378906
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            },
+            {
+              "x": 239.70521545410156,
+              "y": 494.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "x": 271.7102355957031,
+              "y": 798.142333984375,
+              "w": 107.36077880859375,
+              "h": 22.18408203125
+            }
+          ],
+          "faces": [
+            {
+              "owner": 0,
+              "x": 350.2042348116163,
+              "y": 162.99406721773977,
+              "w": 36.116984151838324,
+              "h": 47.793264661434876
+            },
+            {
+              "owner": 0,
+              "x": 61.92734672293792,
+              "y": 156.85449889214414,
+              "w": 39.885495406059356,
+              "h": 51.80831415952093
+            },
+            {
+              "owner": 0,
+              "x": 426.94485150177945,
+              "y": 169.2516405646912,
+              "w": 35.49374088453851,
+              "h": 44.33447608833532
+            },
+            {
+              "owner": 0,
+              "x": 148.92991966754215,
+              "y": 153.11502034275492,
+              "w": 36.241147404398816,
+              "h": 45.23761175297773
+            },
+            {
+              "owner": 0,
+              "x": 263.12757514750956,
+              "y": 138.40912425097298,
+              "w": 40.8748787838536,
+              "h": 56.53343133364885
+            },
+            {
+              "owner": 0,
+              "x": 510.2807294271358,
+              "y": 166.16443054502025,
+              "w": 20.5456388243951,
+              "h": 44.95918284812694
+            },
+            {
+              "owner": 1,
+              "x": 745.6341211929564,
+              "y": 539.271158908437,
+              "w": 47.297872632790586,
+              "h": 70.39991020832178
+            },
+            {
+              "owner": 1,
+              "x": 420.03546341428415,
+              "y": 565.4959058362371,
+              "w": 39.13593662144643,
+              "h": 65.0438897034968
+            },
+            {
+              "owner": 1,
+              "x": 787.0444422446034,
+              "y": 519.9760451213635,
+              "w": 54.43731724239262,
+              "h": 86.14061693380086
+            },
+            {
+              "owner": 1,
+              "x": 540.992663908066,
+              "y": 612.2516760052874,
+              "w": 12.262138440853164,
+              "h": 15.97700776257409
+            },
+            {
+              "owner": 2,
+              "x": 624.3569461757224,
+              "y": 1007.9287987738163,
+              "w": 95.57455309667978,
+              "h": 134.41150708376006
+            },
+            {
+              "owner": 2,
+              "x": 472.08644985363327,
+              "y": 927.8902662713083,
+              "w": 60.89540906005885,
+              "h": 93.70350376838383
+            },
+            {
+              "owner": 2,
+              "x": 220.60150135744414,
+              "y": 875.8183640275734,
+              "w": 17.36560324027107,
+              "h": 22.432559696328212
+            },
+            {
+              "owner": 2,
+              "x": 346.2320946625241,
+              "y": 956.5940102048414,
+              "w": 37.08694775330673,
+              "h": 59.417421016797334
+            }
+          ],
+          "imageApertures": [
+            {
+              "width": 492,
+              "height": 336,
+              "sourceWidth": 768,
+              "sourceHeight": 512,
+              "objectFit": "cover"
+            },
+            {
+              "width": 446,
+              "height": 381,
+              "sourceWidth": 768,
+              "sourceHeight": 512,
+              "objectFit": "cover"
+            },
+            {
+              "width": 612,
+              "height": 297,
+              "sourceWidth": 768,
+              "sourceHeight": 511,
+              "objectFit": "cover"
+            }
+          ],
+          "depthPop": {
+            "mode": "auto",
+            "enabled": false,
+            "reason": "no_safe_top_edge",
+            "overlapPixels": 0
+          },
+          "horizontalOverflow": false,
+          "sceneConcepts": [
+            {
+              "id": "graduation",
+              "label": "学位服",
+              "confidence": 0.9978543892502785,
+              "source": "scene_tagger",
+              "support": 1
+            },
+            {
+              "id": "group",
+              "label": "多人同框合影",
+              "confidence": null,
+              "source": "yunet",
+              "faces": 4,
+              "support": 3
+            }
+          ],
+          "roboticBlacklistHits": 0,
+          "pageErrors": [],
+          "output": "results/plog_v4/runtime/jobs/d5107a367b8a4c559c75b1b9fdcbcad1/warm_paper__bare__0_0.png",
+          "sourcePhotoCount": 3,
+          "sourcePhotoPaths": [
+            "results/plog_v4/runtime/sources/3fcfb768831e948f4c9e8ceedcdffa827d84b74987b7a59321afbb689883bb95.jpg",
+            "results/plog_v4/runtime/sources/b4131b1810a500b84f89690c6cd71d94454cc36520258da703dda46c09fa7c12.jpg",
+            "results/plog_v4/runtime/sources/8948e0a284bf96e46b2de7f1c2dee5a2b2caadad34bdde346f6678f04971ed86.jpg"
+          ],
+          "deduplication": {
+            "kept": [
+              0,
+              1,
+              2
+            ],
+            "removed": [],
+            "inputCount": 3,
+            "uniqueCount": 3
+          },
+          "foregroundSourceIndices": [
+            0,
+            1,
+            2
+          ],
+          "backgroundPhotoPath": null,
+          "kinsoku": true,
+          "textTarget": [
+            0.13,
+            0.2
+          ],
+          "textTargetPassed": false,
+          "renderTimings": {
+            "loadAssetsMs": 124.09533399999964,
+            "geometryTypographyDoodlesMs": 77.75704100000075,
+            "contrastSamplingMs": 271.3869169999998,
+            "auditMs": 36.48033299999952,
+            "exportPngMs": 296.81208400000105
+          },
+          "browserLaunchMode": "darwin-native-arm64",
+          "renderMs": 806.5357920000006,
+          "htmlBytes": 11507
+        },
+        "copy": {
+          "displayTitle": "Graduation · 学位服",
+          "lead": {
+            "long": "学位服把画面衬得很庄重，值得单独留一页。",
+            "short": "学位服把画面衬得很庄重，值得单独留一页。"
+          },
+          "body": "这身衣服，过一阵再看也会记得。",
+          "photoCaptions": [
+            "01 / 学位服入镜",
+            "02 / 记住这身衣服"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 87,
+            "leadLongCharacters": 20,
+            "leadShortCharacters": 20,
+            "metaStripCharacters": 15
+          },
+          "long": "学位服把画面衬得很庄重，值得单独留一页。这身衣服，过一阵再看也会记得。",
+          "short": "学位服把画面衬得很庄重，值得单独留一页。这身衣服，过一阵再看也会记得。",
+          "notes": [
+            "01 / 学位服入镜",
+            "02 / 记住这身衣服"
+          ],
+          "scene": "campus",
+          "sceneName": "校园",
+          "evidence": {
+            "totalFaces": 14,
+            "faceBearingPhotos": 3,
+            "faceCounts": [
+              6,
+              4,
+              4
+            ],
+            "brightness": 0.4912457764148712,
+            "warmth": 0.058711301535367966,
+            "saturation": 0.23433434963226318,
+            "skyEligiblePhotoRate": 0,
+            "upperBluePixelRate": 0.06195533769063181,
+            "greenPixelRate": 0.023003472222222224,
+            "warmColourPixelRate": 0.2619900173611111,
+            "scenePhotos": [
+              {
+                "top": [
+                  {
+                    "label": "academic gown",
+                    "probability": 0.9135680198669434
+                  },
+                  {
+                    "label": "mortarboard",
+                    "probability": 0.08428636938333511
+                  },
+                  {
+                    "label": "abaya",
+                    "probability": 0.0007310853688977659
+                  },
+                  {
+                    "label": "vestment",
+                    "probability": 0.0002757486654445529
+                  },
+                  {
+                    "label": "Windsor tie",
+                    "probability": 0.00015312315372284502
+                  }
+                ],
+                "ms": 12.11337500717491,
+                "faces": 6,
+                "cues": {
+                  "upperBlue": 0.1766748366013072,
+                  "green": 0,
+                  "brightness": 0.5156601051879085
+                },
+                "observations": [
+                  {
+                    "id": "graduation",
+                    "label": "学位服",
+                    "confidence": 0.9978543892502785,
+                    "source": "scene_tagger"
+                  },
+                  {
+                    "id": "group",
+                    "label": "多人同框合影",
+                    "confidence": null,
+                    "source": "yunet",
+                    "faces": 6
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "toyshop",
+                    "probability": 0.22236956655979156
+                  },
+                  {
+                    "label": "library",
+                    "probability": 0.1597897857427597
+                  },
+                  {
+                    "label": "kimono",
+                    "probability": 0.1144522875547409
+                  },
+                  {
+                    "label": "grocery store",
+                    "probability": 0.061642859131097794
+                  },
+                  {
+                    "label": "bubble",
+                    "probability": 0.052675195038318634
+                  }
+                ],
+                "ms": 8.91495798714459,
+                "faces": 4,
+                "cues": {
+                  "upperBlue": 0.00857843137254902,
+                  "green": 0.008382161458333334,
+                  "brightness": 0.5055734272875817
+                },
+                "observations": [
+                  {
+                    "id": "group",
+                    "label": "多人同框合影",
+                    "confidence": null,
+                    "source": "yunet",
+                    "faces": 4
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "barber chair",
+                    "probability": 0.14245030283927917
+                  },
+                  {
+                    "label": "restaurant",
+                    "probability": 0.13854821026325226
+                  },
+                  {
+                    "label": "barbershop",
+                    "probability": 0.10031700134277344
+                  },
+                  {
+                    "label": "groom",
+                    "probability": 0.0830276682972908
+                  },
+                  {
+                    "label": "potter's wheel",
+                    "probability": 0.0696793720126152
+                  }
+                ],
+                "ms": 13.387166894972324,
+                "faces": 4,
+                "cues": {
+                  "upperBlue": 0.0006127450980392157,
+                  "green": 0.060628255208333336,
+                  "brightness": 0.6169829324959151
+                },
+                "observations": [
+                  {
+                    "id": "group",
+                    "label": "多人同框合影",
+                    "confidence": null,
+                    "source": "yunet",
+                    "faces": 4
+                  }
+                ]
+              }
+            ],
+            "visualEvidenceScope": "YuNet, local ImageNet Top-5 and measured pixel cues",
+            "sceneConcepts": [
+              {
+                "id": "graduation",
+                "label": "学位服",
+                "confidence": 0.9978543892502785,
+                "source": "scene_tagger",
+                "support": 1
+              },
+              {
+                "id": "group",
+                "label": "多人同框合影",
+                "confidence": null,
+                "source": "yunet",
+                "faces": 4,
+                "support": 3
+              }
+            ]
+          },
+          "captureMetadata": {
+            "dateLabel": "2026.12.03",
+            "timeSpan": "",
+            "dateSource": "current_local_date",
+            "pageIndex": 0,
+            "pageCount": 1
+          },
+          "userIntentAccepted": false,
+          "userIntentRejected": false,
+          "portraitLanguageAllowed": true,
+          "vlmStatus": "local_no_key",
+          "explicitUserContext": ""
+        }
+      },
+      "offline": {
+        "depthPop": {
+          "mode": "auto",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "mode": "offline_ondevice_onnx",
+        "theme": "sunny_calendar",
+        "carrierMode": "receipt",
+        "photoCount": 3,
+        "photoCoverage": 0.32136986301369863,
+        "modelForwardRan": true,
+        "deduplication": {
+          "inputCount": 3,
+          "uniqueCount": 3,
+          "removed": 0
+        },
+        "journalPhotoOverlapCount": 0,
+        "notePhotoOverlapCount": 0,
+        "contrastPaperCount": 0,
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "faces": [
+          {
+            "x": 66.39547216058048,
+            "y": 309.62822429568934,
+            "w": 44.07179967656711,
+            "h": 55.43757025021864,
+            "owner": 0
+          },
+          {
+            "x": 374.95129948300985,
+            "y": 315.3954471995556,
+            "w": 43.12929165406496,
+            "h": 53.281365799833566,
+            "owner": 0
+          },
+          {
+            "x": 284.68099746981784,
+            "y": 290.44080341015746,
+            "w": 41.85499504302152,
+            "h": 60.137138563155816,
+            "owner": 0
+          },
+          {
+            "x": 458.2247252450076,
+            "y": 322.9435156867743,
+            "w": 41.25935924426415,
+            "h": 46.420205328664395,
+            "owner": 0
+          },
+          {
+            "x": 158.2677174550102,
+            "y": 303.27512250577786,
+            "w": 42.46185098835721,
+            "h": 50.471235751958886,
+            "owner": 0
+          },
+          {
+            "x": 547.7354754256739,
+            "y": 316.5516300303789,
+            "w": 22.40782074991671,
+            "h": 51.28729601082165,
+            "owner": 0
+          },
+          {
+            "x": 674.3868280206331,
+            "y": 832.2905832102109,
+            "w": 31.182417836750574,
+            "h": 43.95192804840258,
+            "owner": 1
+          },
+          {
+            "x": 468.6775528131608,
+            "y": 848.7127395646472,
+            "w": 26.11927932243293,
+            "h": 40.53154796382751,
+            "owner": 1
+          },
+          {
+            "x": 701.323283755893,
+            "y": 822.1239627349515,
+            "w": 30.46350882574518,
+            "h": 46.6811451475304,
+            "owner": 1
+          },
+          {
+            "x": 655.1101095973851,
+            "y": 860.0420567062365,
+            "w": 23.701359074038237,
+            "h": 30.6197051208851,
+            "owner": 1
+          },
+          {
+            "x": 588.7175945968638,
+            "y": 886.755784186563,
+            "w": 5.813980022207716,
+            "h": 7.060351054352623,
+            "owner": 1
+          },
+          {
+            "x": 286.67088754121625,
+            "y": 983.8576747417118,
+            "w": 49.86335021110017,
+            "h": 64.63854973402943,
+            "owner": 2
+          },
+          {
+            "x": 206.26725683274105,
+            "y": 940.8435790252012,
+            "w": 33.69009410656096,
+            "h": 49.31611681713605,
+            "owner": 2
+          },
+          {
+            "x": 76.50117581003204,
+            "y": 916.028377640201,
+            "w": 9.774940508428884,
+            "h": 12.24552637445936,
+            "owner": 2
+          },
+          {
+            "x": 142.44350346180437,
+            "y": 956.4642906456559,
+            "w": 19.25761353894785,
+            "h": 29.219025385949976,
+            "owner": 2
+          }
+        ],
+        "portraitLanguageAllowed": true,
+        "copy": {
+          "displayTitle": "Graduation · 学位服",
+          "lead": {
+            "long": "学位服把画面衬得很庄重，值得单独留一页。",
+            "short": "学位服把画面衬得很庄重，值得单独留一页。"
+          },
+          "body": "这身衣服，过一阵再看也会记得。",
+          "photoCaptions": [
+            "01 / 学位服入镜",
+            "02 / 记住这身衣服"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 87,
+            "leadLongCharacters": 20,
+            "leadShortCharacters": 20,
+            "metaStripCharacters": 15
+          }
+        },
+        "metaStrip": "12.03·当天记录·3P原片",
+        "pageLabel": "",
+        "minPhotoEdgePx": 210,
+        "faceProtection": "yunet_onnx_on_device",
+        "minLowerDecileContrast": 8.581404717551255,
+        "renderMs": 3612.7999999523163,
+        "sceneTaggerMs": 20.200000047683716,
+        "scenePhotos": [
+          {
+            "top": [
+              {
+                "label": "academic gown",
+                "probability": 0.7607791098134201
+              },
+              {
+                "label": "mortarboard",
+                "probability": 0.22917858650073436
+              },
+              {
+                "label": "abaya",
+                "probability": 0.0035535059389753248
+              },
+              {
+                "label": "military uniform",
+                "probability": 0.000964278485821334
+              },
+              {
+                "label": "bow tie",
+                "probability": 0.0007653560048210936
+              }
+            ],
+            "ms": 7.5,
+            "observations": [
+              {
+                "id": "graduation",
+                "label": "学位服",
+                "confidence": 0.9899576963141545,
+                "source": "scene_tagger"
+              },
+              {
+                "id": "group",
+                "label": "多人同框合影",
+                "confidence": null,
+                "source": "yunet",
+                "faces": 6
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "toyshop",
+                "probability": 0.17705640296542374
+              },
+              {
+                "label": "kimono",
+                "probability": 0.14431152676525708
+              },
+              {
+                "label": "library",
+                "probability": 0.07810284429445541
+              },
+              {
+                "label": "puck",
+                "probability": 0.04098772132005692
+              },
+              {
+                "label": "bubble",
+                "probability": 0.03218898601062077
+              }
+            ],
+            "ms": 6.600000023841858,
+            "observations": [
+              {
+                "id": "group",
+                "label": "多人同框合影",
+                "confidence": null,
+                "source": "yunet",
+                "faces": 5
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "groom",
+                "probability": 0.1405376473934623
+              },
+              {
+                "label": "barber chair",
+                "probability": 0.1284223668490796
+              },
+              {
+                "label": "restaurant",
+                "probability": 0.10143700840088132
+              },
+              {
+                "label": "barbershop",
+                "probability": 0.05490241653786672
+              },
+              {
+                "label": "potter's wheel",
+                "probability": 0.054391584705414
+              }
+            ],
+            "ms": 6.100000023841858,
+            "observations": [
+              {
+                "id": "group",
+                "label": "多人同框合影",
+                "confidence": null,
+                "source": "yunet",
+                "faces": 4
+              }
+            ]
+          }
+        ],
+        "sceneConcepts": [
+          {
+            "id": "graduation",
+            "label": "学位服",
+            "confidence": 0.9899576963141545,
+            "source": "scene_tagger",
+            "support": 1
+          },
+          {
+            "id": "group",
+            "label": "多人同框合影",
+            "confidence": null,
+            "source": "yunet",
+            "faces": 4,
+            "support": 3
+          }
+        ],
+        "modelsExecuted": [
+          "face_detection_yunet_2023mar.onnx",
+          "scene_tagger_mnv3.onnx",
+          "plog_v4_critic.onnx"
+        ],
+        "yunetMs": 95.89999997615814,
+        "criticMs": 24.600000023841858,
+        "modelLoadMs": 134.19999992847443,
+        "detectedFaces": 15,
+        "sourceFaces": [
+          [
+            {
+              "x": 0.07132221955474638,
+              "y": 0.1609676182098394,
+              "w": 0.07817229234344913,
+              "h": 0.14999236150071937,
+              "score": 0.9270206570798881,
+              "landmarks": [
+                {
+                  "x": 0.10066916663199663,
+                  "y": 0.22219117631398544
+                },
+                {
+                  "x": 0.12996323704719542,
+                  "y": 0.22206422149157914
+                },
+                {
+                  "x": 0.11717050224542618,
+                  "y": 0.242301914116817
+                },
+                {
+                  "x": 0.10057883700355888,
+                  "y": 0.26212350769400317
+                },
+                {
+                  "x": 0.12668488323688507,
+                  "y": 0.26296604433439374
+                }
+              ]
+            },
+            {
+              "x": 0.6420030500156731,
+              "y": 0.2068060919357935,
+              "w": 0.07656340387204263,
+              "h": 0.14408352929001647,
+              "score": 0.9247126298381082,
+              "landmarks": [
+                {
+                  "x": 0.663776370882988,
+                  "y": 0.2659923310023002
+                },
+                {
+                  "x": 0.6911068812012673,
+                  "y": 0.26349631963904063
+                },
+                {
+                  "x": 0.6760772258043289,
+                  "y": 0.28487681616664773
+                },
+                {
+                  "x": 0.6666186347603797,
+                  "y": 0.3044157765229915
+                },
+                {
+                  "x": 0.6904231131076812,
+                  "y": 0.30365532511012056
+                }
+              ]
+            },
+            {
+              "x": 0.47655386437828096,
+              "y": 0.12863186343312139,
+              "w": 0.07375511234293874,
+              "h": 0.16328605212098024,
+              "score": 0.9238945711725534,
+              "landmarks": [
+                {
+                  "x": 0.5050723820924758,
+                  "y": 0.1993477238425047
+                },
+                {
+                  "x": 0.5293511644005775,
+                  "y": 0.19839843598126808
+                },
+                {
+                  "x": 0.5197196818888188,
+                  "y": 0.22201428312886795
+                },
+                {
+                  "x": 0.5059007860720157,
+                  "y": 0.23887788383966307
+                },
+                {
+                  "x": 0.5273219838738441,
+                  "y": 0.24361586514904013
+                }
+              ]
+            },
+            {
+              "x": 0.7956350192630315,
+              "y": 0.235674713327633,
+              "w": 0.07353873546838285,
+              "h": 0.1251715686554704,
+              "score": 0.9236155146194245,
+              "landmarks": [
+                {
+                  "x": 0.8236529039219022,
+                  "y": 0.2840190882984313
+                },
+                {
+                  "x": 0.8477284982800484,
+                  "y": 0.28403340011346534
+                },
+                {
+                  "x": 0.8387439951300621,
+                  "y": 0.3032917596696411
+                },
+                {
+                  "x": 0.8276415219530463,
+                  "y": 0.3211864621075311
+                },
+                {
+                  "x": 0.847099769115448,
+                  "y": 0.3215720826624707
+                }
+              ]
+            },
+            {
+              "x": 0.24176620494310586,
+              "y": 0.1520978082587766,
+              "w": 0.0755071977578694,
+              "h": 0.1363281797336554,
+              "score": 0.915117865385756,
+              "landmarks": [
+                {
+                  "x": 0.2713040322065353,
+                  "y": 0.20845263009886553
+                },
+                {
+                  "x": 0.2984801299870014,
+                  "y": 0.20738654602886084
+                },
+                {
+                  "x": 0.2881437912583351,
+                  "y": 0.2267238004983728
+                },
+                {
+                  "x": 0.27422613054513933,
+                  "y": 0.2410906985995362
+                },
+                {
+                  "x": 0.2981118276715279,
+                  "y": 0.24407401520418617
+                }
+              ]
+            },
+            {
+              "x": 0.961750771815607,
+              "y": 0.2247614825208869,
+              "w": 0.038249228184393025,
+              "h": 0.14054801097263386,
+              "score": 0.8482848957513887,
+              "landmarks": [
+                {
+                  "x": 0.9785120703279973,
+                  "y": 0.28585325247789156
+                },
+                {
+                  "x": 0.9963742300868035,
+                  "y": 0.2845918783259336
+                },
+                {
+                  "x": 0.9899712264537811,
+                  "y": 0.30972617906485567
+                },
+                {
+                  "x": 0.982366532087326,
+                  "y": 0.32738316645387744
+                },
+                {
+                  "x": 0.9968967080116272,
+                  "y": 0.3284602198723608
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "x": 0.6753703050027234,
+              "y": 0.16682730049762826,
+              "w": 0.08250520682137352,
+              "h": 0.17892294326761107,
+              "score": 0.8818971654109,
+              "landmarks": [
+                {
+                  "x": 0.6937674596905709,
+                  "y": 0.23999133545565102
+                },
+                {
+                  "x": 0.7075964614748955,
+                  "y": 0.2387567381668984
+                },
+                {
+                  "x": 0.6897223606705666,
+                  "y": 0.26373939575579464
+                },
+                {
+                  "x": 0.6971740471199155,
+                  "y": 0.29822017660744016
+                },
+                {
+                  "x": 0.7090175032615662,
+                  "y": 0.2932090312591481
+                }
+              ]
+            },
+            {
+              "x": 0.10558093027255054,
+              "y": 0.26514088556089666,
+              "w": 0.06874756989913948,
+              "h": 0.16538331351186503,
+              "score": 0.8783163743388817,
+              "landmarks": [
+                {
+                  "x": 0.15073612034320832,
+                  "y": 0.3336969407436719
+                },
+                {
+                  "x": 0.1566702291369438,
+                  "y": 0.3324036743378472
+                },
+                {
+                  "x": 0.16391394436359405,
+                  "y": 0.35621386668721183
+                },
+                {
+                  "x": 0.15122703462839127,
+                  "y": 0.37897542377266447
+                },
+                {
+                  "x": 0.15247539728879927,
+                  "y": 0.3823216324388562
+                }
+              ]
+            },
+            {
+              "x": 0.7494299679180388,
+              "y": 0.1205612303683065,
+              "w": 0.08023935572695651,
+              "h": 0.19042030065431226,
+              "score": 0.8610143459854154,
+              "landmarks": [
+                {
+                  "x": 0.7719504931941629,
+                  "y": 0.20087124313068613
+                },
+                {
+                  "x": 0.7811019971966744,
+                  "y": 0.20200207529358338
+                },
+                {
+                  "x": 0.7679044604301453,
+                  "y": 0.2250808340604188
+                },
+                {
+                  "x": 0.7755051954649389,
+                  "y": 0.24657686309457105
+                },
+                {
+                  "x": 0.7829209178686142,
+                  "y": 0.2572433775426074
+                }
+              ]
+            },
+            {
+              "x": 0.6232781087666227,
+              "y": 0.2852575717319108,
+              "w": 0.06298205598007167,
+              "h": 0.12436079882639317,
+              "score": 0.6879020730812707,
+              "landmarks": [
+                {
+                  "x": 0.6584983937442302,
+                  "y": 0.340369211147764
+                },
+                {
+                  "x": 0.673411175608635,
+                  "y": 0.3407862527029855
+                },
+                {
+                  "x": 0.6758251190185547,
+                  "y": 0.3583903968752966
+                },
+                {
+                  "x": 0.6618844099342823,
+                  "y": 0.37762357144500946
+                },
+                {
+                  "x": 0.6703261628746986,
+                  "y": 0.37765442627096063
+                }
+              ]
+            },
+            {
+              "x": 0.4393304364568826,
+              "y": 0.4062680076293702,
+              "w": 0.01549339558942392,
+              "h": 0.028624499102155254,
+              "score": 0.6727619378879781,
+              "landmarks": [
+                {
+                  "x": 0.4448188692331314,
+                  "y": 0.4193738517493219
+                },
+                {
+                  "x": 0.4496124550700188,
+                  "y": 0.4196601595197405
+                },
+                {
+                  "x": 0.44692182540893555,
+                  "y": 0.4229394535270173
+                },
+                {
+                  "x": 0.4443855121731758,
+                  "y": 0.4280627963135337
+                },
+                {
+                  "x": 0.4492856651544571,
+                  "y": 0.42539661327067246
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "x": 0.7895722803065807,
+              "y": 0.47718488049819296,
+              "w": 0.1511115855793893,
+              "h": 0.3000593478224548,
+              "score": 0.9346564031585327,
+              "landmarks": [
+                {
+                  "x": 0.8306397646665573,
+                  "y": 0.6119232328844743
+                },
+                {
+                  "x": 0.8871688604354858,
+                  "y": 0.610089102821171
+                },
+                {
+                  "x": 0.8546411782503128,
+                  "y": 0.6580688315378108
+                },
+                {
+                  "x": 0.835573473572731,
+                  "y": 0.6872230941700823
+                },
+                {
+                  "x": 0.8842850811779499,
+                  "y": 0.6905318425854606
+                }
+              ]
+            },
+            {
+              "x": 0.5397931518418596,
+              "y": 0.2565164515853492,
+              "w": 0.10147278263906512,
+              "h": 0.2296561329071375,
+              "score": 0.8688484955990456,
+              "landmarks": [
+                {
+                  "x": 0.5664139300584793,
+                  "y": 0.3470693328570872
+                },
+                {
+                  "x": 0.5791120238602161,
+                  "y": 0.34850970120497154
+                },
+                {
+                  "x": 0.557409456372261,
+                  "y": 0.37401672540136344
+                },
+                {
+                  "x": 0.5658067725598812,
+                  "y": 0.4129695310279237
+                },
+                {
+                  "x": 0.5763542890548706,
+                  "y": 0.4150423891667469
+                }
+              ]
+            },
+            {
+              "x": 0.13172381342472828,
+              "y": 0.11309136738232811,
+              "w": 0.029670300165371172,
+              "h": 0.05679036813304117,
+              "score": 0.8559249809474961,
+              "landmarks": [
+                {
+                  "x": 0.13930115308612584,
+                  "y": 0.13994088587066936
+                },
+                {
+                  "x": 0.1523424804210663,
+                  "y": 0.14043785540710593
+                },
+                {
+                  "x": 0.14542393535375595,
+                  "y": 0.14792758981946488
+                },
+                {
+                  "x": 0.14151311963796614,
+                  "y": 0.1599100497966641
+                },
+                {
+                  "x": 0.15169276893138886,
+                  "y": 0.15532228308664242
+                }
+              ]
+            },
+            {
+              "x": 0.33602279459467654,
+              "y": 0.31796407219627515,
+              "w": 0.05788880815046776,
+              "h": 0.13618481042478908,
+              "score": 0.8272466555741048,
+              "landmarks": [
+                {
+                  "x": 0.349814766459167,
+                  "y": 0.38097510203509266
+                },
+                {
+                  "x": 0.3590560518205166,
+                  "y": 0.3817720564318375
+                },
+                {
+                  "x": 0.34617244116961954,
+                  "y": 0.39719897256770603
+                },
+                {
+                  "x": 0.35200739502906797,
+                  "y": 0.41396132097557675
+                },
+                {
+                  "x": 0.35847733318805697,
+                  "y": 0.4162012825549488
+                }
+              ]
+            }
+          ]
+        ],
+        "candidateScores": [
+          {
+            "id": "warm_paper:bare:0",
+            "theme": "warm_paper",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.6532167196273804,
+            "score": 23.837654764746723,
+            "criticMs": 6.699999928474426,
+            "preprocessMs": 97.30000007152557,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "dark_chalkboard:bare:1",
+            "theme": "dark_chalkboard",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.6789811253547668,
+            "score": 31.477993865189195,
+            "criticMs": 5.900000095367432,
+            "preprocessMs": 96.20000004768372,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "bw_editorial:sticky_note:2",
+            "theme": "bw_editorial",
+            "carrierMode": "sticky_note",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.7647088170051575,
+            "score": 62.2214896382768,
+            "criticMs": 6,
+            "preprocessMs": 99,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "sunny_calendar:receipt:3",
+            "theme": "sunny_calendar",
+            "carrierMode": "receipt",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 1.0647671222686768,
+            "score": 99.30911651515787,
+            "criticMs": 6,
+            "preprocessMs": 88.60000002384186,
+            "guardrailsPassed": true
+          }
+        ],
+        "selectedCriticScore": 99.30911651515787,
+        "rejectedCandidates": []
+      },
+      "uiWidth": {
+        "scrollWidth": 412,
+        "innerWidth": 412
+      }
+    },
+    {
+      "fixture": "pottery",
+      "files": [
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+      ],
+      "userIntentSupplied": false,
+      "online": {
+        "report": {
+          "journalPhotoOverlapCount": 0,
+          "notePhotoOverlapCount": 0,
+          "contrastPaperCount": 0,
+          "copyfitting": [
+            {
+              "fontSize": 28,
+              "lineHeight": 1.28,
+              "columns": 9,
+              "pocket": {
+                "x": 575,
+                "y": 245,
+                "w": 275,
+                "h": 190
+              },
+              "renderedBounds": {
+                "x": 578.072265625,
+                "y": 247.05296325683594,
+                "w": 270.21484375,
+                "h": 77.62843322753906
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            },
+            {
+              "fontSize": 25.5,
+              "lineHeight": 1.32,
+              "columns": 12,
+              "pocket": {
+                "x": 45,
+                "y": 560,
+                "w": 320,
+                "h": 235
+              },
+              "renderedBounds": {
+                "x": 47.00447082519531,
+                "y": 561.9990844726562,
+                "w": 294.3192138671875,
+                "h": 111.6893310546875
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            }
+          ],
+          "captionOrderPassed": true,
+          "captionReadingOrder": [
+            {
+              "text": "01 / 器物的轮廓",
+              "x": 239.70521545410156,
+              "y": 686.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "text": "02 / 台面留一点白",
+              "x": 270.7414855957031,
+              "y": 809.407958984375,
+              "w": 107.36077880859375,
+              "h": 22.18408203125
+            }
+          ],
+          "pageCounterSingleLine": true,
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "renderedCaptionCount": 2,
+          "recOverlapCount": 0,
+          "blurCinemaJournalBoxCount": 0,
+          "skyBleedJournalPhotoOverlap": false,
+          "journalBounds": [
+            {
+              "x": 578.072265625,
+              "y": 247.05296325683594,
+              "w": 270.21484375,
+              "h": 77.62843322753906
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            }
+          ],
+          "photoFrames": [
+            {
+              "x": 23.604963302612305,
+              "y": 23.249876022338867,
+              "w": 526.7900390625,
+              "h": 507.500244140625
+            },
+            {
+              "x": 408.2444152832031,
+              "y": 457.2679138183594,
+              "w": 463.5111999511719,
+              "h": 410.4641418457031
+            },
+            {
+              "x": 134.6406707763672,
+              "y": 841.947509765625,
+              "w": 626.6873779296875,
+              "h": 313.10498046875
+            }
+          ],
+          "maxPhotoAspectRatio": 2.1799450549450547,
+          "minPhotoEdgePx": 273,
+          "arrowTextCollisionCount": 0,
+          "arrowPhotoInteriorStabCount": 0,
+          "roughNotationCount": 2,
+          "uniqueStickerCount": 1,
+          "duplicateStickerCount": 0,
+          "stickerIds": [
+            "clip"
+          ],
+          "arrows": [],
+          "contrastMeasurements": [
+            {
+              "text": "今天 · 01",
+              "meanRelativeLuminance": 0.9058994877301786,
+              "luminanceStd": 1.5543122344752192e-15,
+              "sampledPixels": 297,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 17.657477037508826,
+              "lowerDecileContrast": 17.657477037508798,
+              "carrier": "bare"
+            },
+            {
+              "text": "Objects器物",
+              "meanRelativeLuminance": 0.6682718503050998,
+              "luminanceStd": 0.004867035636393165,
+              "sampledPixels": 10230,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.267994037288643,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "器物的轮廓很耐看，留白里也有它的位置。",
+              "meanRelativeLuminance": 0.6685521146497669,
+              "luminanceStd": 0.0035726079606582762,
+              "sampledPixels": 4101,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.273171110081247,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "台面空一点，形状就看得更清楚。12.03·当天记录·3P原片",
+              "meanRelativeLuminance": 0.6682539400812002,
+              "luminanceStd": 0.00300462965332874,
+              "sampledPixels": 3388,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.267663197727263,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "01 / 器物的轮廓",
+              "meanRelativeLuminance": 0.6690904324845165,
+              "luminanceStd": 0.004365504653851639,
+              "sampledPixels": 414,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.283114974397508,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "02 / 台面留一点白",
+              "meanRelativeLuminance": 0.6685176602911574,
+              "luminanceStd": 0.003512968395802774,
+              "sampledPixels": 486,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.27253466550334,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            }
+          ],
+          "minTextContrastRatio": 13.267663197727263,
+          "minLowerDecileContrast": 13.255306551905852,
+          "mirror": false,
+          "paletteVariant": 0,
+          "variationSignature": "warm_paper:bare:0:0",
+          "displayTitle": "Objects · 器物",
+          "theme": "warm_paper",
+          "photoCoverage": 0.512612962962963,
+          "textBlockAreaRate": 0.08858518518518518,
+          "photoCoverageDefinition": "raster union of rotated image apertures after shape and face protection; no borders or shadows",
+          "faceCount": 0,
+          "faceOcclusionRate": 0,
+          "faceCollisions": [],
+          "croppedFaceCount": 0,
+          "grayBorderCount": 0,
+          "chineseCount": 51,
+          "bodyChineseCount": 30,
+          "journalText": "器物的轮廓很耐看，留白里也有它的位置。台面空一点，形状就看得更清楚。",
+          "halfSentence": false,
+          "kinsokuPassed": true,
+          "rectangleTextBoxCount": 0,
+          "handArrowCount": 0,
+          "carrierStyles": [],
+          "carrierMode": "bare",
+          "handwritingFonts": [
+            "ZCOOLKuaiLe",
+            "ZCOOLKuaiLe"
+          ],
+          "fontStatus": "loaded",
+          "handwritingFontLoaded": true,
+          "annotationStyles": [
+            {
+              "text": "01 / 器物的轮廓",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "text": "02 / 台面留一点白",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ],
+          "textPhotoOverlap": false,
+          "safePhotoEdgeOverlapAllowed": true,
+          "blocks": [
+            {
+              "x": 558.154052734375,
+              "y": 34.711669921875,
+              "w": 308.69189453125,
+              "h": 121.68603515625
+            },
+            {
+              "x": 578.072265625,
+              "y": 247.05296325683594,
+              "w": 270.21484375,
+              "h": 77.62843322753906
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            },
+            {
+              "x": 239.70521545410156,
+              "y": 686.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "x": 270.7414855957031,
+              "y": 809.407958984375,
+              "w": 107.36077880859375,
+              "h": 22.18408203125
+            }
+          ],
+          "faces": [],
+          "imageApertures": [
+            {
+              "width": 492,
+              "height": 446,
+              "sourceWidth": 257,
+              "sourceHeight": 384,
+              "objectFit": "cover"
+            },
+            {
+              "width": 446,
+              "height": 391,
+              "sourceWidth": 384,
+              "sourceHeight": 267,
+              "objectFit": "cover"
+            },
+            {
+              "width": 595,
+              "height": 273,
+              "sourceWidth": 285,
+              "sourceHeight": 384,
+              "objectFit": "cover"
+            }
+          ],
+          "depthPop": {
+            "mode": "auto",
+            "enabled": false,
+            "reason": "no_safe_top_edge",
+            "overlapPixels": 0
+          },
+          "horizontalOverflow": false,
+          "sceneConcepts": [
+            {
+              "id": "pottery",
+              "label": "器物与陶艺",
+              "confidence": 0.9617125022923574,
+              "source": "scene_tagger",
+              "support": 3
+            }
+          ],
+          "roboticBlacklistHits": 0,
+          "pageErrors": [],
+          "output": "results/plog_v4/runtime/jobs/5ba75e5e04e34160823188e6cc104716/warm_paper__bare__0_0.png",
+          "sourcePhotoCount": 3,
+          "sourcePhotoPaths": [
+            "results/plog_v4/runtime/sources/36baad5a0cdbf063a0e53141d7b75f079c7d06025c651c38d51e971178c2610c.jpg",
+            "results/plog_v4/runtime/sources/e67b769412467f0214dc514ace467ba79a657296df86de1bae2aee1f2bd28b36.jpg",
+            "results/plog_v4/runtime/sources/507afd1a7121df2b11db772726a616626193e1857318325a2826a91b63133bb0.jpg"
+          ],
+          "deduplication": {
+            "kept": [
+              0,
+              1,
+              2
+            ],
+            "removed": [],
+            "inputCount": 3,
+            "uniqueCount": 3
+          },
+          "foregroundSourceIndices": [
+            0,
+            1,
+            2
+          ],
+          "backgroundPhotoPath": null,
+          "kinsoku": true,
+          "textTarget": [
+            0.13,
+            0.2
+          ],
+          "textTargetPassed": false,
+          "renderTimings": {
+            "loadAssetsMs": 105.15999999999985,
+            "geometryTypographyDoodlesMs": 57.47620800000004,
+            "contrastSamplingMs": 49.71299999999974,
+            "auditMs": 26.19024999999965,
+            "exportPngMs": 148.83654199999728
+          },
+          "browserLaunchMode": "darwin-native-arm64",
+          "renderMs": 387.37720799999806,
+          "htmlBytes": 10331
+        },
+        "copy": {
+          "displayTitle": "Objects · 器物",
+          "lead": {
+            "long": "器物的轮廓很耐看，留白里也有它的位置。",
+            "short": "器物的轮廓很耐看，留白里也有它的位置。"
+          },
+          "body": "台面空一点，形状就看得更清楚。",
+          "photoCaptions": [
+            "01 / 器物的轮廓",
+            "02 / 台面留一点白"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 82,
+            "leadLongCharacters": 19,
+            "leadShortCharacters": 19,
+            "metaStripCharacters": 15
+          },
+          "long": "器物的轮廓很耐看，留白里也有它的位置。台面空一点，形状就看得更清楚。",
+          "short": "器物的轮廓很耐看，留白里也有它的位置。台面空一点，形状就看得更清楚。",
+          "notes": [
+            "01 / 器物的轮廓",
+            "02 / 台面留一点白"
+          ],
+          "scene": "craft",
+          "sceneName": "手作市集与小物",
+          "evidence": {
+            "totalFaces": 0,
+            "faceBearingPhotos": 0,
+            "faceCounts": [
+              0,
+              0,
+              0
+            ],
+            "brightness": 0.4947306215763092,
+            "warmth": 0.12002889066934586,
+            "saturation": 0.22624994814395905,
+            "skyEligiblePhotoRate": 0,
+            "upperBluePixelRate": 0,
+            "greenPixelRate": 0,
+            "warmColourPixelRate": 0.3280164930555555,
+            "scenePhotos": [
+              {
+                "top": [
+                  {
+                    "label": "vase",
+                    "probability": 0.8604310154914856
+                  },
+                  {
+                    "label": "pitcher",
+                    "probability": 0.06226607784628868
+                  },
+                  {
+                    "label": "whiskey jug",
+                    "probability": 0.03671611472964287
+                  },
+                  {
+                    "label": "shield",
+                    "probability": 0.016401836648583412
+                  },
+                  {
+                    "label": "teapot",
+                    "probability": 0.00938951876014471
+                  }
+                ],
+                "ms": 8.360791951417923,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0,
+                  "green": 0,
+                  "brightness": 0.5997105417687908
+                },
+                "observations": [
+                  {
+                    "id": "pottery",
+                    "label": "器物与陶艺",
+                    "confidence": 0.932086612097919,
+                    "source": "scene_tagger"
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "potter's wheel",
+                    "probability": 0.9560365676879883
+                  },
+                  {
+                    "label": "eel",
+                    "probability": 0.00784771516919136
+                  },
+                  {
+                    "label": "mortar",
+                    "probability": 0.004042999353259802
+                  },
+                  {
+                    "label": "teapot",
+                    "probability": 0.001632935251109302
+                  },
+                  {
+                    "label": "ladle",
+                    "probability": 0.001378683722577989
+                  }
+                ],
+                "ms": 6.5039589535444975,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0,
+                  "green": 0,
+                  "brightness": 0.5756443397671569
+                },
+                "observations": [
+                  {
+                    "id": "pottery",
+                    "label": "器物与陶艺",
+                    "confidence": 0.9617125022923574,
+                    "source": "scene_tagger"
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "potter's wheel",
+                    "probability": 0.8365936875343323
+                  },
+                  {
+                    "label": "barber chair",
+                    "probability": 0.023117274045944214
+                  },
+                  {
+                    "label": "barbershop",
+                    "probability": 0.018138017505407333
+                  },
+                  {
+                    "label": "plunger",
+                    "probability": 0.010632205754518509
+                  },
+                  {
+                    "label": "military uniform",
+                    "probability": 0.009403523989021778
+                  }
+                ],
+                "ms": 7.266749977134168,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0,
+                  "green": 0,
+                  "brightness": 0.5015605851715687
+                },
+                "observations": [
+                  {
+                    "id": "pottery",
+                    "label": "器物与陶艺",
+                    "confidence": 0.8365936875343323,
+                    "source": "scene_tagger"
+                  }
+                ]
+              }
+            ],
+            "visualEvidenceScope": "YuNet, local ImageNet Top-5 and measured pixel cues",
+            "sceneConcepts": [
+              {
+                "id": "pottery",
+                "label": "器物与陶艺",
+                "confidence": 0.9617125022923574,
+                "source": "scene_tagger",
+                "support": 3
+              }
+            ]
+          },
+          "captureMetadata": {
+            "dateLabel": "2026.12.03",
+            "timeSpan": "",
+            "dateSource": "current_local_date",
+            "pageIndex": 0,
+            "pageCount": 1
+          },
+          "userIntentAccepted": false,
+          "userIntentRejected": false,
+          "portraitLanguageAllowed": false,
+          "vlmStatus": "local_no_key",
+          "explicitUserContext": ""
+        }
+      },
+      "offline": {
+        "depthPop": {
+          "mode": "auto",
+          "enabled": true,
+          "sourceIndex": 0,
+          "foregroundFraction": 0.5524609375,
+          "protrusionPx": 27,
+          "overlapPixels": 0,
+          "model": "U2NetP",
+          "bounds": {
+            "x": 160.30127988224686,
+            "y": 226.10732369229262,
+            "w": 272.4878850445459,
+            "h": 85.37656696312652
+          }
+        },
+        "mode": "offline_ondevice_onnx",
+        "theme": "sunny_calendar",
+        "carrierMode": "receipt",
+        "photoCount": 3,
+        "photoCoverage": 0.2114103796631438,
+        "modelForwardRan": true,
+        "deduplication": {
+          "inputCount": 3,
+          "uniqueCount": 3,
+          "removed": 0
+        },
+        "journalPhotoOverlapCount": 0,
+        "notePhotoOverlapCount": 0,
+        "contrastPaperCount": 0,
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "faces": [],
+        "portraitLanguageAllowed": false,
+        "copy": {
+          "displayTitle": "Objects · 器物",
+          "lead": {
+            "long": "器物的轮廓很耐看，留白里也有它的位置。",
+            "short": "器物的轮廓很耐看，留白里也有它的位置。"
+          },
+          "body": "台面空一点，形状就看得更清楚。",
+          "photoCaptions": [
+            "01 / 器物的轮廓",
+            "02 / 台面留一点白"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 82,
+            "leadLongCharacters": 19,
+            "leadShortCharacters": 19,
+            "metaStripCharacters": 15
+          }
+        },
+        "metaStrip": "12.03·当天记录·3P原片",
+        "pageLabel": "",
+        "minPhotoEdgePx": 210,
+        "faceProtection": "yunet_onnx_on_device",
+        "minLowerDecileContrast": 8.581404717551255,
+        "renderMs": 3389.5999999046326,
+        "sceneTaggerMs": 18.90000009536743,
+        "scenePhotos": [
+          {
+            "top": [
+              {
+                "label": "vase",
+                "probability": 0.8571800545435998
+              },
+              {
+                "label": "pitcher",
+                "probability": 0.06465865255600944
+              },
+              {
+                "label": "whiskey jug",
+                "probability": 0.038248713161602305
+              },
+              {
+                "label": "shield",
+                "probability": 0.015446318373163941
+              },
+              {
+                "label": "teapot",
+                "probability": 0.009760665238082373
+              }
+            ],
+            "ms": 6.5,
+            "observations": [
+              {
+                "id": "pottery",
+                "label": "器物与陶艺",
+                "confidence": 0.9315993723376916,
+                "source": "scene_tagger"
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "potter's wheel",
+                "probability": 0.9660599404168168
+              },
+              {
+                "label": "eel",
+                "probability": 0.005099840348729204
+              },
+              {
+                "label": "mortar",
+                "probability": 0.0035225293917879553
+              },
+              {
+                "label": "teapot",
+                "probability": 0.0011790294991029255
+              },
+              {
+                "label": "ladle",
+                "probability": 0.0011363535551040856
+              }
+            ],
+            "ms": 6.200000047683716,
+            "observations": [
+              {
+                "id": "pottery",
+                "label": "器物与陶艺",
+                "confidence": 0.9707614993077077,
+                "source": "scene_tagger"
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "potter's wheel",
+                "probability": 0.7905695594685513
+              },
+              {
+                "label": "barber chair",
+                "probability": 0.01808524004003119
+              },
+              {
+                "label": "plunger",
+                "probability": 0.014390943855881126
+              },
+              {
+                "label": "barbershop",
+                "probability": 0.014300348084194954
+              },
+              {
+                "label": "military uniform",
+                "probability": 0.0112998425052999
+              }
+            ],
+            "ms": 6.200000047683716,
+            "observations": [
+              {
+                "id": "pottery",
+                "label": "器物与陶艺",
+                "confidence": 0.7905695594685513,
+                "source": "scene_tagger"
+              }
+            ]
+          }
+        ],
+        "sceneConcepts": [
+          {
+            "id": "pottery",
+            "label": "器物与陶艺",
+            "confidence": 0.9707614993077077,
+            "source": "scene_tagger",
+            "support": 3
+          }
+        ],
+        "modelsExecuted": [
+          "face_detection_yunet_2023mar.onnx",
+          "scene_tagger_mnv3.onnx",
+          "plog_v4_critic.onnx"
+        ],
+        "yunetMs": 77.19999992847443,
+        "criticMs": 23.59999990463257,
+        "modelLoadMs": 67.39999997615814,
+        "detectedFaces": 0,
+        "sourceFaces": [
+          [],
+          [],
+          []
+        ],
+        "candidateScores": [
+          {
+            "id": "warm_paper:bare:0",
+            "theme": "warm_paper",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.3434847295284271,
+            "score": 0.3095388026362648,
+            "criticMs": 6,
+            "preprocessMs": 78.10000002384186,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "dark_chalkboard:bare:1",
+            "theme": "dark_chalkboard",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": -0.1729719638824463,
+            "score": 0.0001417186075955078,
+            "criticMs": 5.899999976158142,
+            "preprocessMs": 81,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "bw_editorial:sticky_note:2",
+            "theme": "bw_editorial",
+            "carrierMode": "sticky_note",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": -0.626758337020874,
+            "score": 1.6450095882353176e-07,
+            "criticMs": 5.799999952316284,
+            "preprocessMs": 75,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "sunny_calendar:receipt:3",
+            "theme": "sunny_calendar",
+            "carrierMode": "receipt",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.36750611662864685,
+            "score": 0.44209591841598195,
+            "criticMs": 5.899999976158142,
+            "preprocessMs": 78,
+            "guardrailsPassed": true
+          }
+        ],
+        "selectedCriticScore": 0.44209591841598195,
+        "rejectedCandidates": []
+      },
+      "uiWidth": {
+        "scrollWidth": 412,
+        "innerWidth": 412
+      }
+    },
+    {
+      "fixture": "coffee",
+      "files": [
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_000.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_004.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_011.jpg"
+      ],
+      "userIntentSupplied": false,
+      "online": {
+        "report": {
+          "journalPhotoOverlapCount": 0,
+          "notePhotoOverlapCount": 0,
+          "contrastPaperCount": 0,
+          "copyfitting": [
+            {
+              "fontSize": 28,
+              "lineHeight": 1.28,
+              "columns": 9,
+              "pocket": {
+                "x": 575,
+                "y": 245,
+                "w": 275,
+                "h": 190
+              },
+              "renderedBounds": {
+                "x": 578.0834350585938,
+                "y": 247.05337524414062,
+                "w": 229.8956298828125,
+                "h": 76.78387451171875
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            },
+            {
+              "fontSize": 25.5,
+              "lineHeight": 1.32,
+              "columns": 12,
+              "pocket": {
+                "x": 45,
+                "y": 560,
+                "w": 320,
+                "h": 235
+              },
+              "renderedBounds": {
+                "x": 47.00447082519531,
+                "y": 561.9990844726562,
+                "w": 294.3192138671875,
+                "h": 111.6893310546875
+              },
+              "paddingX": 0,
+              "paddingY": 0
+            }
+          ],
+          "captionOrderPassed": true,
+          "captionReadingOrder": [
+            {
+              "text": "01 / 桌边的杯碟",
+              "x": 239.70521545410156,
+              "y": 686.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "text": "02 / 一小块桌面",
+              "x": 783.706298828125,
+              "y": 878.3670043945312,
+              "w": 94.49365234375,
+              "h": 21.7347412109375
+            }
+          ],
+          "pageCounterSingleLine": true,
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "renderedCaptionCount": 2,
+          "recOverlapCount": 0,
+          "blurCinemaJournalBoxCount": 0,
+          "skyBleedJournalPhotoOverlap": false,
+          "journalBounds": [
+            {
+              "x": 578.0834350585938,
+              "y": 247.05337524414062,
+              "w": 229.8956298828125,
+              "h": 76.78387451171875
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            }
+          ],
+          "photoFrames": [
+            {
+              "x": 23.604963302612305,
+              "y": 23.249876022338867,
+              "w": 526.7900390625,
+              "h": 507.500244140625
+            },
+            {
+              "x": 408.2444152832031,
+              "y": 457.2679138183594,
+              "w": 463.5111999511719,
+              "h": 410.4641418457031
+            },
+            {
+              "x": 134.6406707763672,
+              "y": 841.947509765625,
+              "w": 626.6873779296875,
+              "h": 313.10498046875
+            }
+          ],
+          "maxPhotoAspectRatio": 2.1799450549450547,
+          "minPhotoEdgePx": 273,
+          "arrowTextCollisionCount": 0,
+          "arrowPhotoInteriorStabCount": 0,
+          "roughNotationCount": 2,
+          "uniqueStickerCount": 1,
+          "duplicateStickerCount": 0,
+          "stickerIds": [
+            "clip"
+          ],
+          "arrows": [],
+          "contrastMeasurements": [
+            {
+              "text": "今天 · 01",
+              "meanRelativeLuminance": 0.9058994877301786,
+              "luminanceStd": 1.5543122344752192e-15,
+              "sampledPixels": 297,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 17.657477037508826,
+              "lowerDecileContrast": 17.657477037508798,
+              "carrier": "bare"
+            },
+            {
+              "text": "Coffee杯碟",
+              "meanRelativeLuminance": 0.6684220306418924,
+              "luminanceStd": 0.0037464947793555653,
+              "sampledPixels": 10075,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.270768184447878,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "杯碟入了画，光线在桌面上慢了下来。",
+              "meanRelativeLuminance": 0.6686452492705758,
+              "luminanceStd": 0.0037274569563628666,
+              "sampledPixels": 3527,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.274891502705616,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "很想给这点桌边风景留个位置。12.03·当天记录·3P原片",
+              "meanRelativeLuminance": 0.6682857941477098,
+              "luminanceStd": 0.0030717049934516297,
+              "sampledPixels": 3234,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.26825160943285,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "01 / 桌边的杯碟",
+              "meanRelativeLuminance": 0.6690904324845165,
+              "luminanceStd": 0.004365504653851639,
+              "sampledPixels": 414,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 13.283114974397508,
+              "lowerDecileContrast": 13.255306551905852,
+              "carrier": "bare"
+            },
+            {
+              "text": "02 / 一小块桌面",
+              "meanRelativeLuminance": 0.6408772149534904,
+              "luminanceStd": 0.025323904763778625,
+              "sampledPixels": 432,
+              "ink": "rgb(15, 13, 11)",
+              "contrastRatio": 12.761957418500842,
+              "lowerDecileContrast": 12.117364640708043,
+              "carrier": "bare"
+            }
+          ],
+          "minTextContrastRatio": 12.761957418500842,
+          "minLowerDecileContrast": 12.117364640708043,
+          "mirror": false,
+          "paletteVariant": 0,
+          "variationSignature": "warm_paper:bare:0:0",
+          "displayTitle": "Coffee · 杯碟",
+          "theme": "warm_paper",
+          "photoCoverage": 0.512612962962963,
+          "textBlockAreaRate": 0.08518518518518518,
+          "photoCoverageDefinition": "raster union of rotated image apertures after shape and face protection; no borders or shadows",
+          "faceCount": 0,
+          "faceOcclusionRate": 0,
+          "faceCollisions": [],
+          "croppedFaceCount": 0,
+          "grayBorderCount": 0,
+          "chineseCount": 48,
+          "bodyChineseCount": 28,
+          "journalText": "杯碟入了画，光线在桌面上慢了下来。很想给这点桌边风景留个位置。",
+          "halfSentence": false,
+          "kinsokuPassed": true,
+          "rectangleTextBoxCount": 0,
+          "handArrowCount": 0,
+          "carrierStyles": [],
+          "carrierMode": "bare",
+          "handwritingFonts": [
+            "ZCOOLKuaiLe",
+            "ZCOOLKuaiLe"
+          ],
+          "fontStatus": "loaded",
+          "handwritingFontLoaded": true,
+          "annotationStyles": [
+            {
+              "text": "01 / 桌边的杯碟",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "text": "02 / 一小块桌面",
+              "color": "rgb(15, 13, 11)",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ],
+          "textPhotoOverlap": false,
+          "safePhotoEdgeOverlapAllowed": true,
+          "blocks": [
+            {
+              "x": 558.154052734375,
+              "y": 34.711669921875,
+              "w": 308.69189453125,
+              "h": 121.68603515625
+            },
+            {
+              "x": 578.0834350585938,
+              "y": 247.05337524414062,
+              "w": 229.8956298828125,
+              "h": 76.78387451171875
+            },
+            {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            },
+            {
+              "x": 239.70521545410156,
+              "y": 686.4307861328125,
+              "w": 90.83958435058594,
+              "h": 21.607177734375
+            },
+            {
+              "x": 783.706298828125,
+              "y": 878.3670043945312,
+              "w": 94.49365234375,
+              "h": 21.7347412109375
+            }
+          ],
+          "faces": [],
+          "imageApertures": [
+            {
+              "width": 492,
+              "height": 446,
+              "sourceWidth": 384,
+              "sourceHeight": 288,
+              "objectFit": "cover"
+            },
+            {
+              "width": 446,
+              "height": 391,
+              "sourceWidth": 384,
+              "sourceHeight": 384,
+              "objectFit": "cover"
+            },
+            {
+              "width": 595,
+              "height": 273,
+              "sourceWidth": 384,
+              "sourceHeight": 288,
+              "objectFit": "cover"
+            }
+          ],
+          "depthPop": {
+            "mode": "auto",
+            "enabled": true,
+            "sourceIndex": 0,
+            "model": "U2NetP",
+            "foregroundFraction": 0.3853172019675926,
+            "protrusionPx": 33,
+            "overlapPixels": 0,
+            "foregroundPixels": 37754,
+            "bounds": {
+              "x": 20.502046000000004,
+              "y": 20.146960999999997,
+              "w": 519.803897,
+              "h": 135.93627999999998
+            }
+          },
+          "horizontalOverflow": false,
+          "sceneConcepts": [
+            {
+              "id": "coffee",
+              "label": "咖啡与杯碟",
+              "confidence": 0.9860665015876293,
+              "source": "scene_tagger",
+              "support": 3
+            }
+          ],
+          "roboticBlacklistHits": 0,
+          "pageErrors": [],
+          "output": "results/plog_v4/runtime/jobs/6cc7ddf6178749c29d675fdc62151ced/warm_paper__bare__0_0.png",
+          "sourcePhotoCount": 3,
+          "sourcePhotoPaths": [
+            "results/plog_v4/runtime/sources/64cb09c95305df7136ec056acde09c2c7e460a08f7d75f43e68b883b6e4f4a33.jpg",
+            "results/plog_v4/runtime/sources/d8256d90d1930187c767ef5ea07e28053b892c795a9406fafa1de2a28fef8c99.jpg",
+            "results/plog_v4/runtime/sources/03acf0b817f62f431904ad59a4e6cdf52a2a45449f2b8dcca557f82c72619813.jpg"
+          ],
+          "deduplication": {
+            "kept": [
+              0,
+              1,
+              2
+            ],
+            "removed": [],
+            "inputCount": 3,
+            "uniqueCount": 3
+          },
+          "foregroundSourceIndices": [
+            0,
+            1,
+            2
+          ],
+          "backgroundPhotoPath": null,
+          "kinsoku": true,
+          "textTarget": [
+            0.13,
+            0.2
+          ],
+          "textTargetPassed": false,
+          "renderTimings": {
+            "loadAssetsMs": 95.00162500000079,
+            "geometryTypographyDoodlesMs": 55.63587499999994,
+            "contrastSamplingMs": 51.03416600000128,
+            "auditMs": 360.0134169999983,
+            "exportPngMs": 135.4930000000022
+          },
+          "browserLaunchMode": "darwin-native-arm64",
+          "renderMs": 697.1792910000004,
+          "htmlBytes": 10312
+        },
+        "copy": {
+          "displayTitle": "Coffee · 杯碟",
+          "lead": {
+            "long": "杯碟入了画，光线在桌面上慢了下来。",
+            "short": "杯碟入了画，光线在桌面上慢了下来。"
+          },
+          "body": "很想给这点桌边风景留个位置。",
+          "photoCaptions": [
+            "01 / 桌边的杯碟",
+            "02 / 一小块桌面"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 77,
+            "leadLongCharacters": 17,
+            "leadShortCharacters": 17,
+            "metaStripCharacters": 15
+          },
+          "long": "杯碟入了画，光线在桌面上慢了下来。很想给这点桌边风景留个位置。",
+          "short": "杯碟入了画，光线在桌面上慢了下来。很想给这点桌边风景留个位置。",
+          "notes": [
+            "01 / 桌边的杯碟",
+            "02 / 一小块桌面"
+          ],
+          "scene": "food",
+          "sceneName": "探店美食",
+          "evidence": {
+            "totalFaces": 0,
+            "faceBearingPhotos": 0,
+            "faceCounts": [
+              0,
+              0,
+              0
+            ],
+            "brightness": 0.4789724349975586,
+            "warmth": 0.18521304428577423,
+            "saturation": 0.3933906555175781,
+            "skyEligiblePhotoRate": 0,
+            "upperBluePixelRate": 0.011097494553376906,
+            "greenPixelRate": 5.425347222222222e-05,
+            "warmColourPixelRate": 0.59912109375,
+            "scenePhotos": [
+              {
+                "top": [
+                  {
+                    "label": "espresso",
+                    "probability": 0.9381743669509888
+                  },
+                  {
+                    "label": "cup",
+                    "probability": 0.03816533461213112
+                  },
+                  {
+                    "label": "coffee mug",
+                    "probability": 0.00972680002450943
+                  },
+                  {
+                    "label": "soup bowl",
+                    "probability": 0.007566546555608511
+                  },
+                  {
+                    "label": "pitcher",
+                    "probability": 0.0010993914911523461
+                  }
+                ],
+                "ms": 7.369874976575375,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0.03308823529411765,
+                  "green": 0,
+                  "brightness": 0.5910191355187908
+                },
+                "observations": [
+                  {
+                    "id": "coffee",
+                    "label": "咖啡与杯碟",
+                    "confidence": 0.9860665015876293,
+                    "source": "scene_tagger"
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "espresso",
+                    "probability": 0.9589681029319763
+                  },
+                  {
+                    "label": "cup",
+                    "probability": 0.014900343492627144
+                  },
+                  {
+                    "label": "eggnog",
+                    "probability": 0.009015141986310482
+                  },
+                  {
+                    "label": "mixing bowl",
+                    "probability": 0.002990690991282463
+                  },
+                  {
+                    "label": "soup bowl",
+                    "probability": 0.002937251701951027
+                  }
+                ],
+                "ms": 6.194334011524916,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0,
+                  "green": 0.00016276041666666666,
+                  "brightness": 0.7198784722222222
+                },
+                "observations": [
+                  {
+                    "id": "coffee",
+                    "label": "咖啡与杯碟",
+                    "confidence": 0.9738684464246035,
+                    "source": "scene_tagger"
+                  }
+                ]
+              },
+              {
+                "top": [
+                  {
+                    "label": "coffee mug",
+                    "probability": 0.8567137122154236
+                  },
+                  {
+                    "label": "espresso",
+                    "probability": 0.060819510370492935
+                  },
+                  {
+                    "label": "whiskey jug",
+                    "probability": 0.035216256976127625
+                  },
+                  {
+                    "label": "cup",
+                    "probability": 0.03370339795947075
+                  },
+                  {
+                    "label": "eggnog",
+                    "probability": 0.005813611671328545
+                  }
+                ],
+                "ms": 6.238208035938442,
+                "faces": 0,
+                "cues": {
+                  "upperBlue": 0.0002042483660130719,
+                  "green": 0,
+                  "brightness": 0.4326171875
+                },
+                "observations": [
+                  {
+                    "id": "coffee",
+                    "label": "咖啡与杯碟",
+                    "confidence": 0.9512366205453873,
+                    "source": "scene_tagger"
+                  }
+                ]
+              }
+            ],
+            "visualEvidenceScope": "YuNet, local ImageNet Top-5 and measured pixel cues",
+            "sceneConcepts": [
+              {
+                "id": "coffee",
+                "label": "咖啡与杯碟",
+                "confidence": 0.9860665015876293,
+                "source": "scene_tagger",
+                "support": 3
+              }
+            ]
+          },
+          "captureMetadata": {
+            "dateLabel": "2026.12.03",
+            "timeSpan": "",
+            "dateSource": "current_local_date",
+            "pageIndex": 0,
+            "pageCount": 1
+          },
+          "userIntentAccepted": false,
+          "userIntentRejected": false,
+          "portraitLanguageAllowed": false,
+          "vlmStatus": "local_no_key",
+          "explicitUserContext": ""
+        }
+      },
+      "offline": {
+        "depthPop": {
+          "mode": "auto",
+          "enabled": true,
+          "sourceIndex": 0,
+          "foregroundFraction": 0.384892578125,
+          "protrusionPx": 27,
+          "overlapPixels": 0,
+          "model": "U2NetP",
+          "bounds": {
+            "x": 40.34993725314287,
+            "y": 221.21941707213858,
+            "w": 513.4584674236089,
+            "h": 125.73295263633787
+          }
+        },
+        "mode": "offline_ondevice_onnx",
+        "theme": "sunny_calendar",
+        "carrierMode": "receipt",
+        "photoCount": 3,
+        "photoCoverage": 0.3511111111111111,
+        "modelForwardRan": true,
+        "deduplication": {
+          "inputCount": 3,
+          "uniqueCount": 3,
+          "removed": 0
+        },
+        "journalPhotoOverlapCount": 0,
+        "notePhotoOverlapCount": 0,
+        "contrastPaperCount": 0,
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "faces": [],
+        "portraitLanguageAllowed": false,
+        "copy": {
+          "displayTitle": "Coffee · 杯碟",
+          "lead": {
+            "long": "杯碟入了画，光线在桌面上慢了下来。",
+            "short": "杯碟入了画，光线在桌面上慢了下来。"
+          },
+          "body": "很想给这点桌边风景留个位置。",
+          "photoCaptions": [
+            "01 / 桌边的杯碟",
+            "02 / 一小块桌面"
+          ],
+          "metaTags": [],
+          "metaStrip": "12.03·当天记录·3P原片",
+          "pageLabel": "",
+          "dateLabel": "2026.12.03",
+          "timeSpan": "",
+          "rejectedClauses": [],
+          "explicitEntities": [],
+          "clicheBlacklistHits": 0,
+          "roboticBlacklistHits": 0,
+          "textStatistics": {
+            "totalCharacters": 77,
+            "leadLongCharacters": 17,
+            "leadShortCharacters": 17,
+            "metaStripCharacters": 15
+          }
+        },
+        "metaStrip": "12.03·当天记录·3P原片",
+        "pageLabel": "",
+        "minPhotoEdgePx": 240,
+        "faceProtection": "yunet_onnx_on_device",
+        "minLowerDecileContrast": 8.581404717551255,
+        "renderMs": 3392.3000000715256,
+        "sceneTaggerMs": 18.5,
+        "scenePhotos": [
+          {
+            "top": [
+              {
+                "label": "espresso",
+                "probability": 0.9418160318929165
+              },
+              {
+                "label": "cup",
+                "probability": 0.038263269330442135
+              },
+              {
+                "label": "coffee mug",
+                "probability": 0.00907482079141538
+              },
+              {
+                "label": "soup bowl",
+                "probability": 0.00614291387970737
+              },
+              {
+                "label": "pitcher",
+                "probability": 0.0008799380518743668
+              }
+            ],
+            "ms": 6.199999928474426,
+            "observations": [
+              {
+                "id": "coffee",
+                "label": "咖啡与杯碟",
+                "confidence": 0.989154122014774,
+                "source": "scene_tagger"
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "espresso",
+                "probability": 0.9601683559988026
+              },
+              {
+                "label": "cup",
+                "probability": 0.016571071433335558
+              },
+              {
+                "label": "soup bowl",
+                "probability": 0.005303498658814582
+              },
+              {
+                "label": "mixing bowl",
+                "probability": 0.004142621663634114
+              },
+              {
+                "label": "eggnog",
+                "probability": 0.00352180084632658
+              }
+            ],
+            "ms": 6.200000047683716,
+            "observations": [
+              {
+                "id": "coffee",
+                "label": "咖啡与杯碟",
+                "confidence": 0.9767394274321382,
+                "source": "scene_tagger"
+              }
+            ]
+          },
+          {
+            "top": [
+              {
+                "label": "coffee mug",
+                "probability": 0.8925881886441429
+              },
+              {
+                "label": "espresso",
+                "probability": 0.045359766091060974
+              },
+              {
+                "label": "cup",
+                "probability": 0.02759236151511529
+              },
+              {
+                "label": "whiskey jug",
+                "probability": 0.02434144361456696
+              },
+              {
+                "label": "eggnog",
+                "probability": 0.004226009609594232
+              }
+            ],
+            "ms": 6.100000023841858,
+            "observations": [
+              {
+                "id": "coffee",
+                "label": "咖啡与杯碟",
+                "confidence": 0.9655403162503191,
+                "source": "scene_tagger"
+              }
+            ]
+          }
+        ],
+        "sceneConcepts": [
+          {
+            "id": "coffee",
+            "label": "咖啡与杯碟",
+            "confidence": 0.989154122014774,
+            "source": "scene_tagger",
+            "support": 3
+          }
+        ],
+        "modelsExecuted": [
+          "face_detection_yunet_2023mar.onnx",
+          "scene_tagger_mnv3.onnx",
+          "plog_v4_critic.onnx"
+        ],
+        "yunetMs": 75.80000019073486,
+        "criticMs": 23.49999988079071,
+        "modelLoadMs": 64.80000007152557,
+        "detectedFaces": 0,
+        "sourceFaces": [
+          [],
+          [],
+          []
+        ],
+        "candidateScores": [
+          {
+            "id": "warm_paper:bare:0",
+            "theme": "warm_paper",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.4312216639518738,
+            "score": 1.1340271829352544,
+            "criticMs": 6,
+            "preprocessMs": 79.40000009536743,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "dark_chalkboard:bare:1",
+            "theme": "dark_chalkboard",
+            "carrierMode": "bare",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.31684616208076477,
+            "score": 0.20837586755366735,
+            "criticMs": 5.799999952316284,
+            "preprocessMs": 79.60000002384186,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "bw_editorial:sticky_note:2",
+            "theme": "bw_editorial",
+            "carrierMode": "sticky_note",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.144062802195549,
+            "score": 0.015924181693639444,
+            "criticMs": 5.899999976158142,
+            "preprocessMs": 76.90000009536743,
+            "guardrailsPassed": true
+          },
+          {
+            "id": "sunny_calendar:receipt:3",
+            "theme": "sunny_calendar",
+            "carrierMode": "receipt",
+            "mirror": false,
+            "paletteVariant": 0,
+            "raw": 0.4509066045284271,
+            "score": 1.5145314431732515,
+            "criticMs": 5.799999952316284,
+            "preprocessMs": 77.60000002384186,
+            "guardrailsPassed": true
+          }
+        ],
+        "selectedCriticScore": 1.5145314431732515,
+        "rejectedCandidates": []
+      },
+      "uiWidth": {
+        "scrollWidth": 412,
+        "innerWidth": 412
+      }
+    }
+  ],
+  "depthPop": {
+    "comparison": {
+      "files": [
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_000.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_004.jpg",
+        "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_011.jpg"
+      ],
+      "theme": "warm_paper",
+      "variationSignature": "warm_paper:bare:0:0",
+      "before": {
+        "journalPhotoOverlapCount": 0,
+        "notePhotoOverlapCount": 0,
+        "contrastPaperCount": 0,
+        "copyfitting": [
+          {
+            "fontSize": 28,
+            "lineHeight": 1.28,
+            "columns": 9,
+            "pocket": {
+              "x": 575,
+              "y": 245,
+              "w": 275,
+              "h": 190
+            },
+            "renderedBounds": {
+              "x": 578.0834350585938,
+              "y": 247.05337524414062,
+              "w": 229.8956298828125,
+              "h": 76.78387451171875
+            },
+            "paddingX": 0,
+            "paddingY": 0
+          },
+          {
+            "fontSize": 25.5,
+            "lineHeight": 1.32,
+            "columns": 12,
+            "pocket": {
+              "x": 45,
+              "y": 560,
+              "w": 320,
+              "h": 235
+            },
+            "renderedBounds": {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            },
+            "paddingX": 0,
+            "paddingY": 0
+          }
+        ],
+        "captionOrderPassed": true,
+        "captionReadingOrder": [
+          {
+            "text": "01 / 桌边的杯碟",
+            "x": 239.70521545410156,
+            "y": 686.4307861328125,
+            "w": 90.83958435058594,
+            "h": 21.607177734375
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "x": 783.706298828125,
+            "y": 878.3670043945312,
+            "w": 94.49365234375,
+            "h": 21.7347412109375
+          }
+        ],
+        "pageCounterSingleLine": true,
+        "metaStrip": "12.03·当天记录·3P原片",
+        "pageLabel": "",
+        "renderedCaptionCount": 2,
+        "recOverlapCount": 0,
+        "blurCinemaJournalBoxCount": 0,
+        "skyBleedJournalPhotoOverlap": false,
+        "journalBounds": [
+          {
+            "x": 578.0834350585938,
+            "y": 247.05337524414062,
+            "w": 229.8956298828125,
+            "h": 76.78387451171875
+          },
+          {
+            "x": 47.00447082519531,
+            "y": 561.9990844726562,
+            "w": 294.3192138671875,
+            "h": 111.6893310546875
+          }
+        ],
+        "photoFrames": [
+          {
+            "x": 23.604963302612305,
+            "y": 23.249876022338867,
+            "w": 526.7900390625,
+            "h": 507.500244140625
+          },
+          {
+            "x": 408.2444152832031,
+            "y": 457.2679138183594,
+            "w": 463.5111999511719,
+            "h": 410.4641418457031
+          },
+          {
+            "x": 134.6406707763672,
+            "y": 841.947509765625,
+            "w": 626.6873779296875,
+            "h": 313.10498046875
+          }
+        ],
+        "maxPhotoAspectRatio": 2.1799450549450547,
+        "minPhotoEdgePx": 273,
+        "arrowTextCollisionCount": 0,
+        "arrowPhotoInteriorStabCount": 0,
+        "roughNotationCount": 2,
+        "uniqueStickerCount": 1,
+        "duplicateStickerCount": 0,
+        "stickerIds": [
+          "clip"
+        ],
+        "arrows": [],
+        "contrastMeasurements": [
+          {
+            "text": "今天 · 01",
+            "meanRelativeLuminance": 0.9058994877301786,
+            "luminanceStd": 1.5543122344752192e-15,
+            "sampledPixels": 297,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 17.657477037508826,
+            "lowerDecileContrast": 17.657477037508798,
+            "carrier": "bare"
+          },
+          {
+            "text": "Coffee杯碟",
+            "meanRelativeLuminance": 0.6684220306418924,
+            "luminanceStd": 0.0037464947793555653,
+            "sampledPixels": 10075,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.270768184447878,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "杯碟入了画，光线在桌面上慢了下来。",
+            "meanRelativeLuminance": 0.6686452492705758,
+            "luminanceStd": 0.0037274569563628666,
+            "sampledPixels": 3527,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.274891502705616,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "很想给这点桌边风景留个位置。12.03·当天记录·3P原片",
+            "meanRelativeLuminance": 0.6682857941477098,
+            "luminanceStd": 0.0030717049934516297,
+            "sampledPixels": 3234,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.26825160943285,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "01 / 桌边的杯碟",
+            "meanRelativeLuminance": 0.6690904324845165,
+            "luminanceStd": 0.004365504653851639,
+            "sampledPixels": 414,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.283114974397508,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "meanRelativeLuminance": 0.6408772149534904,
+            "luminanceStd": 0.025323904763778625,
+            "sampledPixels": 432,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 12.761957418500842,
+            "lowerDecileContrast": 12.117364640708043,
+            "carrier": "bare"
+          }
+        ],
+        "minTextContrastRatio": 12.761957418500842,
+        "minLowerDecileContrast": 12.117364640708043,
+        "mirror": false,
+        "paletteVariant": 0,
+        "variationSignature": "warm_paper:bare:0:0",
+        "displayTitle": "Coffee · 杯碟",
+        "theme": "warm_paper",
+        "photoCoverage": 0.512612962962963,
+        "textBlockAreaRate": 0.08518518518518518,
+        "photoCoverageDefinition": "raster union of rotated image apertures after shape and face protection; no borders or shadows",
+        "faceCount": 0,
+        "faceOcclusionRate": 0,
+        "faceCollisions": [],
+        "croppedFaceCount": 0,
+        "grayBorderCount": 0,
+        "chineseCount": 48,
+        "bodyChineseCount": 28,
+        "journalText": "杯碟入了画，光线在桌面上慢了下来。很想给这点桌边风景留个位置。",
+        "halfSentence": false,
+        "kinsokuPassed": true,
+        "rectangleTextBoxCount": 0,
+        "handArrowCount": 0,
+        "carrierStyles": [],
+        "carrierMode": "bare",
+        "handwritingFonts": [
+          "ZCOOLKuaiLe",
+          "ZCOOLKuaiLe"
+        ],
+        "fontStatus": "loaded",
+        "handwritingFontLoaded": true,
+        "annotationStyles": [
+          {
+            "text": "01 / 桌边的杯碟",
+            "color": "rgb(15, 13, 11)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "color": "rgb(15, 13, 11)",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "textPhotoOverlap": false,
+        "safePhotoEdgeOverlapAllowed": true,
+        "blocks": [
+          {
+            "x": 558.154052734375,
+            "y": 34.711669921875,
+            "w": 308.69189453125,
+            "h": 121.68603515625
+          },
+          {
+            "x": 578.0834350585938,
+            "y": 247.05337524414062,
+            "w": 229.8956298828125,
+            "h": 76.78387451171875
+          },
+          {
+            "x": 47.00447082519531,
+            "y": 561.9990844726562,
+            "w": 294.3192138671875,
+            "h": 111.6893310546875
+          },
+          {
+            "x": 239.70521545410156,
+            "y": 686.4307861328125,
+            "w": 90.83958435058594,
+            "h": 21.607177734375
+          },
+          {
+            "x": 783.706298828125,
+            "y": 878.3670043945312,
+            "w": 94.49365234375,
+            "h": 21.7347412109375
+          }
+        ],
+        "faces": [],
+        "imageApertures": [
+          {
+            "width": 492,
+            "height": 446,
+            "sourceWidth": 384,
+            "sourceHeight": 288,
+            "objectFit": "cover"
+          },
+          {
+            "width": 446,
+            "height": 391,
+            "sourceWidth": 384,
+            "sourceHeight": 384,
+            "objectFit": "cover"
+          },
+          {
+            "width": 595,
+            "height": 273,
+            "sourceWidth": 384,
+            "sourceHeight": 288,
+            "objectFit": "cover"
+          }
+        ],
+        "depthPop": {
+          "mode": "off",
+          "enabled": false,
+          "reason": "disabled",
+          "overlapPixels": 0
+        },
+        "horizontalOverflow": false,
+        "sceneConcepts": [
+          {
+            "id": "coffee",
+            "label": "咖啡与杯碟",
+            "confidence": 0.9860665015876293,
+            "source": "scene_tagger",
+            "support": 3
+          }
+        ],
+        "roboticBlacklistHits": 0,
+        "pageErrors": [],
+        "output": "results/plog_v4/runtime/jobs/ea3291751fb14391a70cb028b1a690e0/warm_paper__bare__0_0.png",
+        "sourcePhotoCount": 3,
+        "sourcePhotoPaths": [
+          "results/plog_v4/runtime/sources/64cb09c95305df7136ec056acde09c2c7e460a08f7d75f43e68b883b6e4f4a33.jpg",
+          "results/plog_v4/runtime/sources/d8256d90d1930187c767ef5ea07e28053b892c795a9406fafa1de2a28fef8c99.jpg",
+          "results/plog_v4/runtime/sources/03acf0b817f62f431904ad59a4e6cdf52a2a45449f2b8dcca557f82c72619813.jpg"
+        ],
+        "deduplication": {
+          "kept": [
+            0,
+            1,
+            2
+          ],
+          "removed": [],
+          "inputCount": 3,
+          "uniqueCount": 3
+        },
+        "foregroundSourceIndices": [
+          0,
+          1,
+          2
+        ],
+        "backgroundPhotoPath": null,
+        "kinsoku": true,
+        "textTarget": [
+          0.13,
+          0.2
+        ],
+        "textTargetPassed": false,
+        "renderTimings": {
+          "loadAssetsMs": 111.7197500000002,
+          "geometryTypographyDoodlesMs": 53.1507500000007,
+          "contrastSamplingMs": 58.92291699999987,
+          "auditMs": 26.501541000001453,
+          "exportPngMs": 135.40274999999747
+        },
+        "browserLaunchMode": "darwin-native-arm64",
+        "renderMs": 385.69916699999885,
+        "htmlBytes": 10312
+      },
+      "after": {
+        "journalPhotoOverlapCount": 0,
+        "notePhotoOverlapCount": 0,
+        "contrastPaperCount": 0,
+        "copyfitting": [
+          {
+            "fontSize": 28,
+            "lineHeight": 1.28,
+            "columns": 9,
+            "pocket": {
+              "x": 575,
+              "y": 245,
+              "w": 275,
+              "h": 190
+            },
+            "renderedBounds": {
+              "x": 578.0834350585938,
+              "y": 247.05337524414062,
+              "w": 229.8956298828125,
+              "h": 76.78387451171875
+            },
+            "paddingX": 0,
+            "paddingY": 0
+          },
+          {
+            "fontSize": 25.5,
+            "lineHeight": 1.32,
+            "columns": 12,
+            "pocket": {
+              "x": 45,
+              "y": 560,
+              "w": 320,
+              "h": 235
+            },
+            "renderedBounds": {
+              "x": 47.00447082519531,
+              "y": 561.9990844726562,
+              "w": 294.3192138671875,
+              "h": 111.6893310546875
+            },
+            "paddingX": 0,
+            "paddingY": 0
+          }
+        ],
+        "captionOrderPassed": true,
+        "captionReadingOrder": [
+          {
+            "text": "01 / 桌边的杯碟",
+            "x": 239.70521545410156,
+            "y": 686.4307861328125,
+            "w": 90.83958435058594,
+            "h": 21.607177734375
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "x": 783.706298828125,
+            "y": 878.3670043945312,
+            "w": 94.49365234375,
+            "h": 21.7347412109375
+          }
+        ],
+        "pageCounterSingleLine": true,
+        "metaStrip": "12.03·当天记录·3P原片",
+        "pageLabel": "",
+        "renderedCaptionCount": 2,
+        "recOverlapCount": 0,
+        "blurCinemaJournalBoxCount": 0,
+        "skyBleedJournalPhotoOverlap": false,
+        "journalBounds": [
+          {
+            "x": 578.0834350585938,
+            "y": 247.05337524414062,
+            "w": 229.8956298828125,
+            "h": 76.78387451171875
+          },
+          {
+            "x": 47.00447082519531,
+            "y": 561.9990844726562,
+            "w": 294.3192138671875,
+            "h": 111.6893310546875
+          }
+        ],
+        "photoFrames": [
+          {
+            "x": 23.604963302612305,
+            "y": 23.249876022338867,
+            "w": 526.7900390625,
+            "h": 507.500244140625
+          },
+          {
+            "x": 408.2444152832031,
+            "y": 457.2679138183594,
+            "w": 463.5111999511719,
+            "h": 410.4641418457031
+          },
+          {
+            "x": 134.6406707763672,
+            "y": 841.947509765625,
+            "w": 626.6873779296875,
+            "h": 313.10498046875
+          }
+        ],
+        "maxPhotoAspectRatio": 2.1799450549450547,
+        "minPhotoEdgePx": 273,
+        "arrowTextCollisionCount": 0,
+        "arrowPhotoInteriorStabCount": 0,
+        "roughNotationCount": 2,
+        "uniqueStickerCount": 1,
+        "duplicateStickerCount": 0,
+        "stickerIds": [
+          "clip"
+        ],
+        "arrows": [],
+        "contrastMeasurements": [
+          {
+            "text": "今天 · 01",
+            "meanRelativeLuminance": 0.9058994877301786,
+            "luminanceStd": 1.5543122344752192e-15,
+            "sampledPixels": 297,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 17.657477037508826,
+            "lowerDecileContrast": 17.657477037508798,
+            "carrier": "bare"
+          },
+          {
+            "text": "Coffee杯碟",
+            "meanRelativeLuminance": 0.6684220306418924,
+            "luminanceStd": 0.0037464947793555653,
+            "sampledPixels": 10075,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.270768184447878,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "杯碟入了画，光线在桌面上慢了下来。",
+            "meanRelativeLuminance": 0.6686452492705758,
+            "luminanceStd": 0.0037274569563628666,
+            "sampledPixels": 3527,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.274891502705616,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "很想给这点桌边风景留个位置。12.03·当天记录·3P原片",
+            "meanRelativeLuminance": 0.6682857941477098,
+            "luminanceStd": 0.0030717049934516297,
+            "sampledPixels": 3234,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.26825160943285,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "01 / 桌边的杯碟",
+            "meanRelativeLuminance": 0.6690904324845165,
+            "luminanceStd": 0.004365504653851639,
+            "sampledPixels": 414,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 13.283114974397508,
+            "lowerDecileContrast": 13.255306551905852,
+            "carrier": "bare"
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "meanRelativeLuminance": 0.6408772149534904,
+            "luminanceStd": 0.025323904763778625,
+            "sampledPixels": 432,
+            "ink": "rgb(15, 13, 11)",
+            "contrastRatio": 12.761957418500842,
+            "lowerDecileContrast": 12.117364640708043,
+            "carrier": "bare"
+          }
+        ],
+        "minTextContrastRatio": 12.761957418500842,
+        "minLowerDecileContrast": 12.117364640708043,
+        "mirror": false,
+        "paletteVariant": 0,
+        "variationSignature": "warm_paper:bare:0:0",
+        "displayTitle": "Coffee · 杯碟",
+        "theme": "warm_paper",
+        "photoCoverage": 0.512612962962963,
+        "textBlockAreaRate": 0.08518518518518518,
+        "photoCoverageDefinition": "raster union of rotated image apertures after shape and face protection; no borders or shadows",
+        "faceCount": 0,
+        "faceOcclusionRate": 0,
+        "faceCollisions": [],
+        "croppedFaceCount": 0,
+        "grayBorderCount": 0,
+        "chineseCount": 48,
+        "bodyChineseCount": 28,
+        "journalText": "杯碟入了画，光线在桌面上慢了下来。很想给这点桌边风景留个位置。",
+        "halfSentence": false,
+        "kinsokuPassed": true,
+        "rectangleTextBoxCount": 0,
+        "handArrowCount": 0,
+        "carrierStyles": [],
+        "carrierMode": "bare",
+        "handwritingFonts": [
+          "ZCOOLKuaiLe",
+          "ZCOOLKuaiLe"
+        ],
+        "fontStatus": "loaded",
+        "handwritingFontLoaded": true,
+        "annotationStyles": [
+          {
+            "text": "01 / 桌边的杯碟",
+            "color": "rgb(15, 13, 11)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "text": "02 / 一小块桌面",
+            "color": "rgb(15, 13, 11)",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "textPhotoOverlap": false,
+        "safePhotoEdgeOverlapAllowed": true,
+        "blocks": [
+          {
+            "x": 558.154052734375,
+            "y": 34.711669921875,
+            "w": 308.69189453125,
+            "h": 121.68603515625
+          },
+          {
+            "x": 578.0834350585938,
+            "y": 247.05337524414062,
+            "w": 229.8956298828125,
+            "h": 76.78387451171875
+          },
+          {
+            "x": 47.00447082519531,
+            "y": 561.9990844726562,
+            "w": 294.3192138671875,
+            "h": 111.6893310546875
+          },
+          {
+            "x": 239.70521545410156,
+            "y": 686.4307861328125,
+            "w": 90.83958435058594,
+            "h": 21.607177734375
+          },
+          {
+            "x": 783.706298828125,
+            "y": 878.3670043945312,
+            "w": 94.49365234375,
+            "h": 21.7347412109375
+          }
+        ],
+        "faces": [],
+        "imageApertures": [
+          {
+            "width": 492,
+            "height": 446,
+            "sourceWidth": 384,
+            "sourceHeight": 288,
+            "objectFit": "cover"
+          },
+          {
+            "width": 446,
+            "height": 391,
+            "sourceWidth": 384,
+            "sourceHeight": 384,
+            "objectFit": "cover"
+          },
+          {
+            "width": 595,
+            "height": 273,
+            "sourceWidth": 384,
+            "sourceHeight": 288,
+            "objectFit": "cover"
+          }
+        ],
+        "depthPop": {
+          "mode": "on",
+          "enabled": true,
+          "sourceIndex": 0,
+          "model": "U2NetP",
+          "foregroundFraction": 0.3853172019675926,
+          "protrusionPx": 33,
+          "overlapPixels": 0,
+          "foregroundPixels": 37754,
+          "bounds": {
+            "x": 20.502046000000004,
+            "y": 20.146960999999997,
+            "w": 519.803897,
+            "h": 135.93627999999998
+          }
+        },
+        "horizontalOverflow": false,
+        "sceneConcepts": [
+          {
+            "id": "coffee",
+            "label": "咖啡与杯碟",
+            "confidence": 0.9860665015876293,
+            "source": "scene_tagger",
+            "support": 3
+          }
+        ],
+        "roboticBlacklistHits": 0,
+        "pageErrors": [],
+        "output": "results/plog_v4/runtime/jobs/0bebb48cd82349fc935f6f2d139f738a/warm_paper__bare__0_0.png",
+        "sourcePhotoCount": 3,
+        "sourcePhotoPaths": [
+          "results/plog_v4/runtime/sources/64cb09c95305df7136ec056acde09c2c7e460a08f7d75f43e68b883b6e4f4a33.jpg",
+          "results/plog_v4/runtime/sources/d8256d90d1930187c767ef5ea07e28053b892c795a9406fafa1de2a28fef8c99.jpg",
+          "results/plog_v4/runtime/sources/03acf0b817f62f431904ad59a4e6cdf52a2a45449f2b8dcca557f82c72619813.jpg"
+        ],
+        "deduplication": {
+          "kept": [
+            0,
+            1,
+            2
+          ],
+          "removed": [],
+          "inputCount": 3,
+          "uniqueCount": 3
+        },
+        "foregroundSourceIndices": [
+          0,
+          1,
+          2
+        ],
+        "backgroundPhotoPath": null,
+        "kinsoku": true,
+        "textTarget": [
+          0.13,
+          0.2
+        ],
+        "textTargetPassed": false,
+        "renderTimings": {
+          "loadAssetsMs": 116.47091699999874,
+          "geometryTypographyDoodlesMs": 57.201333000000886,
+          "contrastSamplingMs": 56.44420900000114,
+          "auditMs": 54.066124999997555,
+          "exportPngMs": 137.22520799999984
+        },
+        "browserLaunchMode": "darwin-native-arm64",
+        "renderMs": 421.409166999998,
+        "htmlBytes": 10312
+      }
+    },
+    "probes": [
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+        ],
+        "theme": "warm_paper",
+        "depthPop": {
+          "mode": "on",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 13.255306551905852
+      },
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+        ],
+        "theme": "bw_editorial",
+        "depthPop": {
+          "mode": "on",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 16.431726044763867
+      },
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+        ],
+        "theme": "dark_chalkboard",
+        "depthPop": {
+          "mode": "on",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 10.045354893282331
+      },
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+        ],
+        "theme": "sunny_calendar",
+        "depthPop": {
+          "mode": "on",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 10.141926046732952
+      },
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_019.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_001.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_pottery/wiki_sup_pottery_011.jpg"
+        ],
+        "theme": "blur_cinema",
+        "depthPop": {
+          "mode": "on",
+          "enabled": false,
+          "reason": "no_safe_top_edge",
+          "overlapPixels": 0
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 12.424247509706081
+      },
+      {
+        "files": [
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_000.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_004.jpg",
+          "dataset/multiview_social_benchmark/events/train/wiki_sup_coffee/wiki_sup_coffee_011.jpg"
+        ],
+        "theme": "warm_paper",
+        "depthPop": {
+          "mode": "on",
+          "enabled": true,
+          "sourceIndex": 0,
+          "model": "U2NetP",
+          "foregroundFraction": 0.3853172019675926,
+          "protrusionPx": 33,
+          "overlapPixels": 0,
+          "foregroundPixels": 37754,
+          "bounds": {
+            "x": 20.502046000000004,
+            "y": 20.146960999999997,
+            "w": 519.803897,
+            "h": 135.93627999999998
+          }
+        },
+        "faceOcclusionRate": 0,
+        "croppedFaceCount": 0,
+        "journalPhotoOverlapCount": 0,
+        "minLowerDecileContrast": 12.117364640708043
+      }
+    ],
+    "fullResolutionPair": [
+      "screenshots_v61/depth-off.png",
+      "screenshots_v61/depth-on.png"
+    ]
+  },
+  "coldOffline": {
+    "coldReload": true,
+    "navigatorOnline": false,
+    "modelForwardRan": true,
+    "threeModels": [
+      {
+        "name": "face_detection_yunet_2023mar.onnx",
+        "fromServiceWorker": true,
+        "requests": 3
+      },
+      {
+        "name": "scene_tagger_mnv3.onnx",
+        "fromServiceWorker": true,
+        "requests": 3
+      },
+      {
+        "name": "plog_v4_critic.onnx",
+        "fromServiceWorker": true,
+        "requests": 3
+      }
+    ],
+    "assetResponses": [
+      {
+        "path": "/models/critic_config.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.mjs",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.wasm",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/face_detection_yunet_2023mar.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/plog_v4_critic.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_mnv3.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_labels.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/depth_u2netp.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/critic_config.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.mjs",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.wasm",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/face_detection_yunet_2023mar.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/plog_v4_critic.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_mnv3.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_labels.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/depth_u2netp.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/critic_config.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.mjs",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/ort/ort-wasm-simd-threaded.wasm",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/face_detection_yunet_2023mar.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/plog_v4_critic.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_mnv3.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/scene_tagger_labels.json",
+        "fromServiceWorker": true,
+        "status": 200
+      },
+      {
+        "path": "/models/depth_u2netp.onnx",
+        "fromServiceWorker": true,
+        "status": 200
+      }
+    ],
+    "cloudUploads": [],
+    "exportDimensions": [
+      1800,
+      2400
+    ]
+  },
+  "offlineMatrix": {
+    "cases": 90,
+    "allPassed": true,
+    "minLowerDecileContrast": 7.770207021232137,
+    "depthEnabledCount": 84,
+    "evidence": "offline_matrix.json"
+  },
+  "planBRegression": {
+    "candidates": 25,
+    "allPassed": true,
+    "minLowerDecileContrast": 9.722786541446094,
+    "depthEnabledCount": 3,
+    "evidence": "plan_b/ablation_report.json"
+  },
+  "zeroHorizontalOverflow": true,
+  "viewportMeasurements": [
+    {
+      "label": "desktop",
+      "scrollWidth": 1440,
+      "innerWidth": 1440
+    },
+    {
+      "label": "mobile-393",
+      "scrollWidth": 393,
+      "innerWidth": 393
+    },
+    {
+      "label": "mobile-375",
+      "scrollWidth": 375,
+      "innerWidth": 375
+    },
+    {
+      "label": "mobile-430",
+      "scrollWidth": 430,
+      "innerWidth": 430
+    },
+    {
+      "label": "android-offline",
+      "scrollWidth": 412,
+      "innerWidth": 412
+    }
+  ],
+  "dockCanvasOverlapArea": 0,
+  "pageErrors": [],
+  "optionalVlmFixture": {
+    "mockEndpointOnly": true,
+    "acceptedLocallySupportedConcept": true,
+    "rejectedUnsupportedConcept": true,
+    "thumbnailSizes": [
+      [
+        384,
+        288
+      ],
+      [
+        384,
+        384
+      ],
+      [
+        384,
+        288
+      ],
+      [
+        384,
+        288
+      ],
+      [
+        384,
+        384
+      ],
+      [
+        384,
+        288
+      ]
+    ]
+  },
+  "showcase": "results/v6_visual_ai/v61_visual_ai_showcase.jpg",
+  "limitations": [
+    "Metrics were recorded on a local desktop Chromium with mobile viewport emulation.",
+    "Concepts are limited to supported labels and do not establish a general image-understanding benchmark.",
+    "Online VLM request format and gating were exercised against a loopback fixture only."
+  ],
+  "textSafety": {
+    "leakHits": 0,
+    "textFilesScanned": 161
+  }
+}
